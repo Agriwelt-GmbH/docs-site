@@ -57,3 +57,11 @@ While the speed is imitated, the indicator shows **“INCREASE IMITATION”** or
 1. The status screen of the speed sensor: it shows the limits in force and writes the impossible one in red — [The sensor status screen](sensor-status-screen.md).
 2. **“Min speed, km/h”** and **“Max speed, km/h”** of the speed sensor.
 3. The target rates of the products and the speed limits of the motors — [Calibrate a motor by weight](calibrate-motor-weight.md).
+
+## “Working without GPS signal!”
+
+Shown from firmware 2.2.10, on machines with a wheel sensor and GPS switched on.
+
+**What it means.** While seeding, the GPS receiver has had no valid fix for 2 seconds — jamming, forest, a shed. The panel now takes the travel speed from the wheel sensor. The alarm appears once for each loss and goes by itself when the fix has held for 3 seconds.
+
+**What to do.** Nothing — keep seeding. If it appears often, check that the wheel sensor is calibrated ([Calibrate the speed sensor](calibrate-speed.md)): it is the one measuring while the alarm is shown. How the two sources work together — [GPS reception](gps-receiver.md#wheel-sensor-and-gps-together).

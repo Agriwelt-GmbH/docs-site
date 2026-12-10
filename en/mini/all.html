@@ -16,7 +16,7 @@
 
 <script>try{var t=localStorage.getItem('aw-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/docs.css?v=2612101704">
+<link rel="stylesheet" href="../../assets/docs.css?v=2612110004">
 </head>
 <body>
 <header class="top">
@@ -926,10 +926,88 @@
 <aside class="co co-important"><div class="co-h">IMPORTANT</div>
 <p><strong>Columns under the line are not guarded.</strong> Set the level so that the columns stand above the line, or let the panel set it: <a href="#set-the-alarm-level">Set the alarm level</a>.</p>
 </aside>
-</section><section class="all-topic" id="gps-receiver"><h1>GPS reception and the GPS information screen</h1><p class="lead">How the Hectare Mini takes the travel speed from its built-in GPS receiver, what the colour of the satellite icon means, and how to read the GPS information screen.</p><p>The panel has a GPS receiver built in. It gives the travel speed where the drill has no wheel or radar sensor, or alongside one. While the receiver answers and has a valid fix, the speed comes from GPS. If it falls silent or loses the signal, the sensor set under <strong>“Speed”</strong> in the <a href="#profile">profile</a> takes over by itself — you do not have to switch anything.</p>
+</section><section class="all-topic" id="gps-receiver"><h1>GPS reception and the GPS information screen</h1><p class="lead">How the Hectare Mini takes the travel speed from its built-in GPS receiver, what the colour of the satellite icon means, and how to read the GPS information screen.</p><p>The panel has a GPS receiver built in. It gives the travel speed where the drill has no wheel or radar sensor, or alongside one. While the receiver has a valid fix, the speed comes from GPS. What happens when the fix is lost depends on whether a wheel sensor is connected and on the firmware version — see <a href="#wheel-sensor-and-gps-together">Wheel sensor and GPS together</a>.</p>
 <p>The receiver is switched on by the profile item <strong>GPS</strong>: <strong>UBX</strong> for the built-in receiver (the normal setting) or <strong>NMEA</strong>; <strong>“No”</strong> switches it off and hides the satellite icon.</p>
 <aside class="co co-important"><div class="co-h">IMPORTANT</div>
 <p><strong>GPS needs a speed sensor in the profile.</strong> Without one, the <strong>GPS</strong> item snaps back to <strong>“No”</strong> when the profile is saved. On a drill without a drive wheel it is enough to set <strong>“Speed”</strong> to <strong>“Control panel”</strong> without connecting a sensor there — this takes no place on the sensor network. Then, if the GPS signal is lost, the panel shows no travel speed until reception returns.</p>
+</aside>
+<h2 id="wheel-sensor-and-gps-together">Wheel sensor and GPS together</h2>
+<p>Two items of the <a href="#profile">profile</a> decide where the travel speed comes from, and they are set separately. <strong>“Speed”</strong> says whether a wheel sensor is connected, and where. <strong>“GPS”</strong> switches the built-in receiver on. <strong>“Control panel”</strong> under <strong>“Speed”</strong> means the speed input of the Hectare Mini itself.</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th><strong>The machine has</strong></th>
+<th><strong>“Speed”</strong></th>
+<th><strong>“GPS”</strong></th>
+<th><strong>The speed comes from</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A wheel sensor, GPS not wanted</td>
+<td><strong>“Control panel”</strong></td>
+<td><strong>“No”</strong></td>
+<td>The wheel sensor.</td>
+</tr>
+<tr>
+<td>No wheel sensor</td>
+<td><strong>“Control panel”</strong>, nothing connected to the speed input</td>
+<td><strong>“UBX”</strong></td>
+<td>GPS only.</td>
+</tr>
+<tr>
+<td>A wheel sensor and GPS</td>
+<td><strong>“Control panel”</strong></td>
+<td><strong>“UBX”</strong></td>
+<td>GPS; the wheel sensor is the reserve.</td>
+</tr>
+</tbody>
+</table></div>
+<p>A simulated speed — <strong>“Imitation, km/h”</strong> of the <a href="#imitation">speed sensor</a> — has priority over both.</p>
+<h3 id="when-the-satellites-are-lost">When the satellites are lost</h3>
+<p><strong>From firmware 2.2.10</strong> the panel changes to the wheel sensor by itself:</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th><strong>What happens</strong></th>
+<th><strong>The speed comes from</strong></th>
+<th><strong>What you see</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The receiver has a valid fix.</td>
+<td>GPS</td>
+<td>The satellite icon in grey or yellow.</td>
+</tr>
+<tr>
+<td>No fix for 2 seconds in a row — jamming, forest, a shed — or the receiver is silent.</td>
+<td>The wheel sensor</td>
+<td>The satellite icon is red. While seeding, the alarm <strong>“Working without GPS signal!”</strong> appears once for each loss — <a href="#working-without-gps-signal">Speed sensor alarms</a>.</td>
+</tr>
+<tr>
+<td>The fix holds again for 3 seconds in a row.</td>
+<td>GPS again</td>
+<td>The alarm goes by itself.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two short delays keep a flickering signal from switching the speed back and forth. Distance and area are not counted twice at the change-over.</p>
+<p>On a machine <strong>without a wheel sensor</strong> there is nothing to change to: the panel shows no travel speed until the satellites return. The alarm is not shown; the red satellite icon and the row alarms tell you.</p>
+<p><strong>In firmware up to 2.2.9</strong> the wheel sensor takes over only when the receiver falls silent altogether. While the receiver answers but has no fix, the speed is 0 although the wheel turns, and no message is shown — only the red satellite icon.</p>
+<aside class="co co-tip"><div class="co-h">TIP</div>
+<p>Where GPS reception is unreliable — jamming, wooded fields — fit a wheel sensor and switch both on. GPS does the work, the wheel sensor is the reserve, and seeding does not stop.</p>
 </aside>
 <h2 id="the-satellite-icon">The satellite icon</h2>
 <p>The icon stands at the right edge of the home screen, with the number of satellites used in its lower right corner.</p>
@@ -973,7 +1051,7 @@
 <ol class="an-legend">
 <li><strong>“GPS signal:”</strong> <strong>“Yes”</strong> if the receiver answers, otherwise <strong>“No”</strong>.</li>
 <li><strong>Satellites</strong> — the number seen and the number used in the fix.</li>
-<li><strong>Speed</strong> — the speed as the seeding uses it. Below a small standstill threshold it shows 0 km/h, so that a drill standing still does not count area.</li>
+<li><strong>Speed</strong> — the speed as the seeding uses it. Below 0.5 km/h it shows 0 km/h, so that a drill standing still does not count area.</li>
 <li><strong>raw</strong> — the unfiltered speed, and whether the fix is valid.</li>
 <li><strong>UTC</strong> — date and time from the receiver; zeros before the first valid fix.</li>
 <li><strong>Reception counters.</strong> With <strong>NMEA</strong>: bytes received, valid sentences, checksum errors and the baud rate found; with <strong>UBX</strong>: bytes, frames and errors.</li>
@@ -4201,6 +4279,10 @@
 <li><strong>“Min speed, km/h”</strong> and <strong>“Max speed, km/h”</strong> of the speed sensor.</li>
 <li>The target rates of the products and the speed limits of the motors — <a href="#calibrate-motor-weight">Calibrate a motor by weight</a>.</li>
 </ol>
+<h2 id="working-without-gps-signal">“Working without GPS signal!”</h2>
+<p>Shown from firmware 2.2.10, on machines with a wheel sensor and GPS switched on.</p>
+<p><strong>What it means.</strong> While seeding, the GPS receiver has had no valid fix for 2 seconds — jamming, forest, a shed. The panel now takes the travel speed from the wheel sensor. The alarm appears once for each loss and goes by itself when the fix has held for 3 seconds.</p>
+<p><strong>What to do.</strong> Nothing — keep seeding. If it appears often, check that the wheel sensor is calibrated (<a href="#calibrate-speed">Calibrate the speed sensor</a>): it is the one measuring while the alarm is shown. How the two sources work together — <a href="#wheel-sensor-and-gps-together">GPS reception</a>.</p>
 </section><section class="all-topic" id="alarms-seeding"><h1>Seeding alarms: rate, skips, doubles, NOT UNDER CONTROL</h1><p class="lead">What to do when a seed or fertilizer line of the Hectare Mini sows too little or too much, has too many skips or doubles, sows into a tramline — or when the panel is not controlling at all.</p><p>These alarms come from the seed sensors and the fertilizer sensors. <strong>The device line tells you which line</strong> — for example <strong>Seed sensor: #4</strong>. The limits are the settings of the group (<a href="#seed-and-fertilizer-sensors">Seed and fertilizer sensors</a>). Check the speed first in every case: a wrong travel speed makes every rate per metre wrong.</p>
 <h2 id="not-under-control">NOT UNDER CONTROL</h2>
 <p><strong>What it means.</strong> Not an alarm window: the seed diagram shows <strong>“NOT UNDER CONTROL”</strong>. Seed flows, but not through enough lines to meet the condition for control — fewer than <strong>“Percent of sowing,%”</strong> of the seed lines sow within the target. Until the condition is met the panel watches no seeding fault.</p>
@@ -5021,7 +5103,7 @@
  </div>
 </div>
 <script>window.AW={root:"../../",lang:"en",product:"mini",names:{"one": "Hectare One", "five": "Hectare 5", "mini": "Hectare Mini", "agrigate": "Agrigate", "install": "Installing the system on the seeder"}};</script>
-<script src="../../assets/search-en.js?v=2612101704" defer></script>
-<script src="../../assets/docs.js?v=2612101704" defer></script>
+<script src="../../assets/search-en.js?v=2612110004" defer></script>
+<script src="../../assets/docs.js?v=2612110004" defer></script>
 </body>
 </html>

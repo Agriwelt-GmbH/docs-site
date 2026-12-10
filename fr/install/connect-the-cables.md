@@ -46,6 +46,8 @@ Ainsi le câble, rigide, forme un arc court d’un tuyau à l’autre, et le rac
 
 Là où les tuyaux sont serrés, il n’y a pas la place de croiser les câbles. Menez alors chaque câble droit vers le haut jusqu’à son voisin, de sorte que la ligne forme des vagues régulières au-dessus des capteurs. Là où c’est possible, soutenez ces vagues avec un **collier en plastique**, pour qu’elles ne pendent pas.
 
+![Tuyaux serrés sur une tête de distribution : chaque câble monte en arc vers le tuyau voisin, le raccord repose le long de ce tuyau sous le sommet de l’arc, et un collier maintient les deux câbles contre le tuyau.](figures/sensors-close-hoses)
+
 ## Contrôlez chaque raccord
 
 - Essayez encore l’écrou à la main : il ne bouge pas.

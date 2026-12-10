@@ -57,3 +57,11 @@ Solange die Geschwindigkeit simuliert wird, zeigt die Anzeige stattdessen **„S
 1. Der Statusbildschirm des Geschwindigkeitssensors: Er zeigt die geltenden Grenzen und schreibt die unmögliche in Rot – [Der Sensor-Statusbildschirm](sensor-status-screen.md).
 2. **„Min Geschw., km/h“** und **„Max Geschw., km/h“** des Geschwindigkeitssensors.
 3. Die Sollmengen der Produkte und die Geschwindigkeitsgrenzen der Motoren – [Motor nach Gewicht kalibrieren](calibrate-motor-weight.md).
+
+## „Arbeit ohne GPS-Signal!“ {#working-without-gps-signal}
+
+Erscheint ab Firmware 2.2.10, an Maschinen mit Radsensor und eingeschaltetem GPS.
+
+**Was es bedeutet.** Während der Aussaat hat der GPS-Empfänger 2 Sekunden lang keine gültige Ortung — Störsender, Wald, Halle. Das Panel nimmt die Fahrgeschwindigkeit jetzt vom Radsensor. Der Alarm erscheint einmal je Ausfall und verschwindet von selbst, sobald die Ortung 3 Sekunden lang hält.
+
+**Was Sie tun.** Nichts — säen Sie weiter. Erscheint er häufig, prüfen Sie, ob der Radsensor kalibriert ist ([Geschwindigkeitssensor kalibrieren](calibrate-speed.md)): Er misst, solange der Alarm angezeigt wird. Wie die beiden Quellen zusammenarbeiten — [GPS-Empfang](gps-receiver.md#wheel-sensor-and-gps-together).

@@ -16,7 +16,7 @@
 
 <script>try{var t=localStorage.getItem('aw-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/docs.css?v=2612101704">
+<link rel="stylesheet" href="../../assets/docs.css?v=2612110004">
 </head>
 <body>
 <header class="top">
@@ -930,10 +930,88 @@
 <aside class="co co-important"><div class="co-h">WICHTIG</div>
 <p><strong>Säulen unter der Linie werden nicht überwacht.</strong> Stellen Sie die Schwelle so ein, dass die Säulen über der Linie stehen, oder lassen Sie das Panel sie setzen: <a href="#set-the-alarm-level">Alarmschwelle einstellen</a>.</p>
 </aside>
-</section><section class="all-topic" id="gps-receiver"><h1>GPS-Empfang und der Informationsbildschirm GPS</h1><p class="lead">Wie der Hectare Mini die Fahrgeschwindigkeit aus seinem eingebauten GPS-Empfänger nimmt, was die Farbe des Satellitensymbols bedeutet und wie Sie den Informationsbildschirm GPS lesen.</p><p>Im Panel ist ein GPS-Empfänger eingebaut. Er liefert die Fahrgeschwindigkeit dort, wo die Drillmaschine keinen Rad- oder Radarsensor hat, oder zusätzlich zu einem. Solange der Empfänger antwortet und eine gültige Ortung hat, kommt die Geschwindigkeit vom GPS. Verstummt er oder verliert er das Signal, übernimmt der unter <strong>„Geschw.“</strong> im <a href="#profile">Profil</a> eingestellte Sensor von selbst — Sie müssen nichts umschalten.</p>
+</section><section class="all-topic" id="gps-receiver"><h1>GPS-Empfang und der Informationsbildschirm GPS</h1><p class="lead">Wie der Hectare Mini die Fahrgeschwindigkeit aus seinem eingebauten GPS-Empfänger nimmt, was die Farbe des Satellitensymbols bedeutet und wie Sie den Informationsbildschirm GPS lesen.</p><p>Im Panel ist ein GPS-Empfänger eingebaut. Er liefert die Fahrgeschwindigkeit dort, wo die Drillmaschine keinen Rad- oder Radarsensor hat, oder zusätzlich zu einem. Solange der Empfänger eine gültige Ortung hat, kommt die Geschwindigkeit vom GPS. Was beim Verlust der Ortung geschieht, hängt davon ab, ob ein Radsensor angeschlossen ist, und von der Firmware-Version — siehe <a href="#wheel-sensor-and-gps-together">Radsensor und GPS zusammen</a>.</p>
 <p>Eingeschaltet wird der Empfänger über den Profilpunkt <strong>GPS</strong>: <strong>UBX</strong> für den eingebauten Empfänger (die normale Einstellung) oder <strong>NMEA</strong>; <strong>„Nein“</strong> schaltet ihn aus und blendet das Satellitensymbol aus.</p>
 <aside class="co co-important"><div class="co-h">WICHTIG</div>
 <p><strong>GPS braucht einen Geschwindigkeitssensor im Profil.</strong> Ohne ihn springt der Punkt <strong>GPS</strong> beim Speichern des Profils auf <strong>„Nein“</strong> zurück. An einer Drillmaschine ohne Antriebsrad genügt es, <strong>„Geschw.“</strong> auf <strong>„Bedienpanel“</strong> zu stellen, ohne dort einen Sensor anzuschließen — das belegt keinen Platz im Sensornetz. Geht dann das GPS-Signal verloren, zeigt das Panel keine Fahrgeschwindigkeit an, bis der Empfang zurückkehrt.</p>
+</aside>
+<h2 id="wheel-sensor-and-gps-together">Radsensor und GPS zusammen</h2>
+<p>Zwei Punkte des <a href="#profile">Profils</a> bestimmen, woher die Fahrgeschwindigkeit kommt; sie werden getrennt eingestellt. <strong>„Geschw.“</strong> sagt, ob ein Radsensor angeschlossen ist und wo. <strong>„GPS“</strong> schaltet den eingebauten Empfänger ein. <strong>„Bedienpanel“</strong> unter <strong>„Geschw.“</strong> bedeutet den Geschwindigkeitseingang des Hectare Mini selbst.</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th><strong>Die Maschine hat</strong></th>
+<th><strong>„Geschw.“</strong></th>
+<th><strong>„GPS“</strong></th>
+<th><strong>Die Geschwindigkeit kommt von</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Einen Radsensor, GPS nicht gewünscht</td>
+<td><strong>„Bedienpanel“</strong></td>
+<td><strong>„Nein“</strong></td>
+<td>Dem Radsensor.</td>
+</tr>
+<tr>
+<td>Keinen Radsensor</td>
+<td><strong>„Bedienpanel“</strong>, am Geschwindigkeitseingang nichts angeschlossen</td>
+<td><strong>„UBX“</strong></td>
+<td>Nur vom GPS.</td>
+</tr>
+<tr>
+<td>Einen Radsensor und GPS</td>
+<td><strong>„Bedienpanel“</strong></td>
+<td><strong>„UBX“</strong></td>
+<td>Vom GPS; der Radsensor ist die Reserve.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Eine simulierte Geschwindigkeit — <strong>„Simulation,km/h“</strong> des <a href="#imitation">Geschwindigkeitssensors</a> — hat Vorrang vor beiden.</p>
+<h3 id="when-the-satellites-are-lost">Wenn die Satelliten verloren gehen</h3>
+<p><strong>Ab Firmware 2.2.10</strong> wechselt das Panel von selbst auf den Radsensor:</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th><strong>Was geschieht</strong></th>
+<th><strong>Die Geschwindigkeit kommt von</strong></th>
+<th><strong>Was Sie sehen</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Der Empfänger hat eine gültige Ortung.</td>
+<td>GPS</td>
+<td>Das Satellitensymbol in Grau oder Gelb.</td>
+</tr>
+<tr>
+<td>2 Sekunden lang keine Ortung — Störsender, Wald, Halle — oder der Empfänger schweigt.</td>
+<td>Radsensor</td>
+<td>Das Satellitensymbol ist rot. Während der Aussaat erscheint der Alarm <strong>„Arbeit ohne GPS-Signal!“</strong>, einmal je Ausfall — <a href="#working-without-gps-signal">Alarme des Geschwindigkeitssensors</a>.</td>
+</tr>
+<tr>
+<td>Die Ortung hält wieder 3 Sekunden lang.</td>
+<td>Wieder GPS</td>
+<td>Der Alarm verschwindet von selbst.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Die zwei kurzen Wartezeiten verhindern, dass ein flackerndes Signal die Geschwindigkeit hin- und herschaltet. Weg und Fläche werden beim Wechsel nicht doppelt gezählt.</p>
+<p>An einer Maschine <strong>ohne Radsensor</strong> gibt es nichts, worauf gewechselt werden kann: Das Panel zeigt keine Fahrgeschwindigkeit, bis die Satelliten zurück sind. Der Alarm erscheint nicht; das rote Satellitensymbol und die Reihenalarme zeigen den Ausfall.</p>
+<p><strong>In Firmware bis 2.2.9</strong> übernimmt der Radsensor nur, wenn der Empfänger ganz verstummt. Antwortet der Empfänger, hat aber keine Ortung, ist die Geschwindigkeit 0, obwohl sich das Rad dreht, und es erscheint keine Meldung — nur das rote Satellitensymbol.</p>
+<aside class="co co-tip"><div class="co-h">TIPP</div>
+<p>Wo der GPS-Empfang unzuverlässig ist — Störsender, Felder am Wald —, bauen Sie einen Radsensor an und schalten Sie beides ein. Das GPS misst, der Radsensor ist die Reserve, und die Aussaat bleibt nicht stehen.</p>
 </aside>
 <h2 id="the-satellite-icon">Das Satellitensymbol</h2>
 <p>Das Symbol steht am rechten Rand des Startbildschirms, mit der Zahl der genutzten Satelliten in seiner unteren rechten Ecke.</p>
@@ -977,7 +1055,7 @@
 <ol class="an-legend">
 <li><strong>„GPS-Signal:“</strong> <strong>„Ja“</strong>, wenn der Empfänger antwortet, sonst <strong>„Nein“</strong>.</li>
 <li><strong>Satelliten</strong> — die Zahl der gesehenen und die Zahl der in der Ortung genutzten.</li>
-<li><strong>Geschwindigkeit</strong> — die Geschwindigkeit, wie die Aussaat sie verwendet. Unter einer kleinen Stillstandsschwelle zeigt sie 0 km/h, damit eine stehende Drillmaschine keine Fläche zählt.</li>
+<li><strong>Geschwindigkeit</strong> — die Geschwindigkeit, wie die Aussaat sie verwendet. Unter 0,5 km/h zeigt sie 0 km/h, damit eine stehende Drillmaschine keine Fläche zählt.</li>
 <li><strong>raw</strong> — die ungefilterte Geschwindigkeit und ob die Ortung gültig ist.</li>
 <li><strong>UTC</strong> — Datum und Uhrzeit vom Empfänger; Nullen vor der ersten gültigen Ortung.</li>
 <li><strong>Empfangszähler.</strong> Bei <strong>NMEA</strong>: empfangene Bytes, gültige Sätze, Prüfsummenfehler und die gefundene Baudrate; bei <strong>UBX</strong>: Bytes, Rahmen und Fehler.</li>
@@ -4208,6 +4286,10 @@
 <li><strong>„Min Geschw., km/h“</strong> und <strong>„Max Geschw., km/h“</strong> des Geschwindigkeitssensors.</li>
 <li>Die Sollmengen der Produkte und die Geschwindigkeitsgrenzen der Motoren – <a href="#calibrate-motor-weight">Motor nach Gewicht kalibrieren</a>.</li>
 </ol>
+<h2 id="working-without-gps-signal">„Arbeit ohne GPS-Signal!“</h2>
+<p>Erscheint ab Firmware 2.2.10, an Maschinen mit Radsensor und eingeschaltetem GPS.</p>
+<p><strong>Was es bedeutet.</strong> Während der Aussaat hat der GPS-Empfänger 2 Sekunden lang keine gültige Ortung — Störsender, Wald, Halle. Das Panel nimmt die Fahrgeschwindigkeit jetzt vom Radsensor. Der Alarm erscheint einmal je Ausfall und verschwindet von selbst, sobald die Ortung 3 Sekunden lang hält.</p>
+<p><strong>Was Sie tun.</strong> Nichts — säen Sie weiter. Erscheint er häufig, prüfen Sie, ob der Radsensor kalibriert ist (<a href="#calibrate-speed">Geschwindigkeitssensor kalibrieren</a>): Er misst, solange der Alarm angezeigt wird. Wie die beiden Quellen zusammenarbeiten — <a href="#wheel-sensor-and-gps-together">GPS-Empfang</a>.</p>
 </section><section class="all-topic" id="alarms-seeding"><h1>Aussaatalarme: Menge, Fehlstellen, Doppelablagen, NICHT ÜBERWACHT</h1><p class="lead">Was zu tun ist, wenn eine Saat- oder Düngerleitung des Hectare Mini zu wenig oder zu viel sät, zu viele Fehlstellen oder Doppelablagen hat, in eine Fahrgasse sät – oder wenn das Panel gar nicht überwacht.</p><p>Diese Alarme kommen von den Kornsensoren und den Düngersensoren. <strong>Die Gerätezeile sagt Ihnen, welche Leitung</strong> – zum Beispiel <strong>Kornsensor: #4</strong>. Die Grenzen sind die Einstellungen der Gruppe (<a href="#seed-and-fertilizer-sensors">Korn- und Düngersensoren</a>). Prüfen Sie in jedem Fall zuerst die Geschwindigkeit: Eine falsche Fahrgeschwindigkeit macht jede Menge je Meter falsch.</p>
 <h2 id="not-under-control">NICHT ÜBERWACHT</h2>
 <p><strong>Was es bedeutet.</strong> Kein Alarmfenster: Das Saatdiagramm zeigt <strong>„NICHT ÜBERWACHT“</strong>. Saatgut fließt, aber nicht durch genügend Leitungen, um die Bedingung für die Überwachung zu erfüllen – weniger als <strong>„Anteil säend,%“</strong> der Saatleitungen säen innerhalb der Sollmenge. Bis die Bedingung erfüllt ist, überwacht das Panel keine Aussaatstörung.</p>
@@ -5028,7 +5110,7 @@
  </div>
 </div>
 <script>window.AW={root:"../../",lang:"de",product:"mini",names:{"one": "Hectare One", "five": "Hectare 5", "mini": "Hectare Mini", "agrigate": "Agrigate", "install": "Montage des Systems an der Sämaschine"}};</script>
-<script src="../../assets/search-de.js?v=2612101704" defer></script>
-<script src="../../assets/docs.js?v=2612101704" defer></script>
+<script src="../../assets/search-de.js?v=2612110004" defer></script>
+<script src="../../assets/docs.js?v=2612110004" defer></script>
 </body>
 </html>

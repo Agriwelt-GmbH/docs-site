@@ -18,7 +18,7 @@
 <link rel="alternate" hreflang="en" href="https://docs.agriwelt.com/en/mini/alarms-speed-sensor.html"><link rel="alternate" hreflang="de" href="https://docs.agriwelt.com/de/mini/alarms-speed-sensor.html"><link rel="alternate" hreflang="fr" href="https://docs.agriwelt.com/fr/mini/alarms-speed-sensor.html">
 <script>try{var t=localStorage.getItem('aw-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/docs.css?v=2612101704">
+<link rel="stylesheet" href="../../assets/docs.css?v=2612110004">
 </head>
 <body>
 <header class="top">
@@ -70,7 +70,11 @@
 <li><strong>„Min Geschw., km/h“</strong> und <strong>„Max Geschw., km/h“</strong> des Geschwindigkeitssensors.</li>
 <li>Die Sollmengen der Produkte und die Geschwindigkeitsgrenzen der Motoren – <a href="calibrate-motor-weight.html">Motor nach Gewicht kalibrieren</a>.</li>
 </ol>
-<nav class="pn"><a class="pn-p" href="alarms-any-device.html"><small>Zurück</small><span>Gerät antwortet nicht: Verbindung weg, Falscher Gerätetyp!</span></a><a class="pn-n" href="alarms-seeding.html"><small>Weiter</small><span>Aussaatalarme: Menge, Fehlstellen, Doppelablagen, NICHT ÜBERWACHT</span></a></nav><p class="help">Ihre Maschine tut etwas, das diese Seite nicht beantwortet? Schreiben Sie an <a href="mailto:support@agriwelt.com">support@agriwelt.com</a> — es antwortet ein Ingenieur.</p></article></main><aside class="toc"><div class="toc-in"><div class="toc-h">Auf dieser Seite</div><ul><li class="l2"><a href="#slower">„LANGSAMER“</a></li><li class="l2"><a href="#faster">„SCHNELLER“</a></li><li class="l2"><a href="#speed-sensor-1-failed-speed-sensor-2-failed">„Geschw.Sensor 1 defekt“ / „Geschw.Sensor 2 defekt“</a></li><li class="l2"><a href="#error-in-settings-of-minmax">„Fehler in Min/Max-Einstell.“</a></li></ul></div></aside></div>
+<h2 id="working-without-gps-signal">„Arbeit ohne GPS-Signal!“</h2>
+<p>Erscheint ab Firmware 2.2.10, an Maschinen mit Radsensor und eingeschaltetem GPS.</p>
+<p><strong>Was es bedeutet.</strong> Während der Aussaat hat der GPS-Empfänger 2 Sekunden lang keine gültige Ortung — Störsender, Wald, Halle. Das Panel nimmt die Fahrgeschwindigkeit jetzt vom Radsensor. Der Alarm erscheint einmal je Ausfall und verschwindet von selbst, sobald die Ortung 3 Sekunden lang hält.</p>
+<p><strong>Was Sie tun.</strong> Nichts — säen Sie weiter. Erscheint er häufig, prüfen Sie, ob der Radsensor kalibriert ist (<a href="calibrate-speed.html">Geschwindigkeitssensor kalibrieren</a>): Er misst, solange der Alarm angezeigt wird. Wie die beiden Quellen zusammenarbeiten — <a href="gps-receiver.html#wheel-sensor-and-gps-together">GPS-Empfang</a>.</p>
+<nav class="pn"><a class="pn-p" href="alarms-any-device.html"><small>Zurück</small><span>Gerät antwortet nicht: Verbindung weg, Falscher Gerätetyp!</span></a><a class="pn-n" href="alarms-seeding.html"><small>Weiter</small><span>Aussaatalarme: Menge, Fehlstellen, Doppelablagen, NICHT ÜBERWACHT</span></a></nav><p class="help">Ihre Maschine tut etwas, das diese Seite nicht beantwortet? Schreiben Sie an <a href="mailto:support@agriwelt.com">support@agriwelt.com</a> — es antwortet ein Ingenieur.</p></article></main><aside class="toc"><div class="toc-in"><div class="toc-h">Auf dieser Seite</div><ul><li class="l2"><a href="#slower">„LANGSAMER“</a></li><li class="l2"><a href="#faster">„SCHNELLER“</a></li><li class="l2"><a href="#speed-sensor-1-failed-speed-sensor-2-failed">„Geschw.Sensor 1 defekt“ / „Geschw.Sensor 2 defekt“</a></li><li class="l2"><a href="#error-in-settings-of-minmax">„Fehler in Min/Max-Einstell.“</a></li><li class="l2"><a href="#working-without-gps-signal">„Arbeit ohne GPS-Signal!“</a></li></ul></div></aside></div>
 <footer class="foot noprint"><p>&copy; Agriwelt GmbH<span class="foot-sep" aria-hidden="true">·</span><a href="https://agriwelt.com">agriwelt.com</a><span class="foot-sep" aria-hidden="true">·</span><a href="https://agriwelt.com/policies/legal-notice">Impressum</a><span class="foot-sep" aria-hidden="true">·</span><a href="https://agriwelt.com/policies/privacy-policy">Datenschutz</a></p></footer>
 <div class="search" hidden>
  <div class="search-box" role="dialog" aria-label="Suche">
@@ -80,7 +84,7 @@
  </div>
 </div>
 <script>window.AW={root:"../../",lang:"de",product:"mini",names:{"one": "Hectare One", "five": "Hectare 5", "mini": "Hectare Mini", "agrigate": "Agrigate", "install": "Montage des Systems an der Sämaschine"}};</script>
-<script src="../../assets/search-de.js?v=2612101704" defer></script>
-<script src="../../assets/docs.js?v=2612101704" defer></script>
+<script src="../../assets/search-de.js?v=2612110004" defer></script>
+<script src="../../assets/docs.js?v=2612110004" defer></script>
 </body>
 </html>

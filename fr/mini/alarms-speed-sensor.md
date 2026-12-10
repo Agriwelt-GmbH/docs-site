@@ -57,3 +57,11 @@ Tant que la vitesse est simulée, l'indicateur affiche à la place **« INCREAS
 1. L'écran d'état du capteur de vitesse : il affiche les limites en vigueur et écrit en rouge celle qui est impossible — [L'écran d'état d'un capteur](sensor-status-screen.md).
 2. **« Min speed, km/h »** et **« Max speed, km/h »** du capteur de vitesse.
 3. Les doses de consigne des produits et les limites de vitesse des moteurs — [Étalonner un moteur au poids](calibrate-motor-weight.md).
+
+## « Travail sans signal GPS! » {#working-without-gps-signal}
+
+Apparaît à partir du micrologiciel 2.2.10, sur les machines avec capteur de roue et GPS activé.
+
+**Ce que cela signifie.** Pendant le semis, le récepteur GPS n'a pas eu de position valide pendant 2 secondes — brouillage, forêt, hangar. Le boîtier prend maintenant la vitesse d'avancement sur le capteur de roue. L'alarme apparaît une fois par perte et disparaît d'elle-même quand la position a tenu 3 secondes.
+
+**Ce qu'il faut faire.** Rien — continuez à semer. Si elle apparaît souvent, vérifiez que le capteur de roue est étalonné ([Étalonner le capteur de vitesse](calibrate-speed.md)) : c'est lui qui mesure tant que l'alarme est affichée. Comment les deux sources travaillent ensemble — [Réception GPS](gps-receiver.md#wheel-sensor-and-gps-together).

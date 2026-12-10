@@ -46,6 +46,8 @@ So steht das steife Kabel in einem kurzen Bogen von Schlauch zu Schlauch, und di
 
 Wo die Schläuche dicht stehen, ist kein Platz zum Kreuzen. Führen Sie dort jedes Kabel gerade nach oben zum Nachbarn, sodass die Leitung in gleichmäßigen Wellen über den Sensoren verläuft. Wo es geht, halten Sie die Wellen mit einem **Kabelbinder aus Kunststoff** oben, damit sie nicht durchhängen.
 
+![Dicht stehende Schläuche an einem Verteilerkopf: Jedes Kabel führt in einem Bogen nach oben zum Nachbarschlauch, die Verbindung liegt an diesem Schlauch unterhalb des Bogenscheitels, und ein Kabelbinder hält beide Kabel am Schlauch.](figures/sensors-close-hoses)
+
 ## Jede Verbindung prüfen
 
 - Prüfen Sie die Mutter noch einmal mit den Fingern: Sie bewegt sich nicht.

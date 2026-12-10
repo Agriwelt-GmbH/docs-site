@@ -16,7 +16,7 @@
 
 <script>try{var t=localStorage.getItem('aw-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/docs.css?v=2612101704">
+<link rel="stylesheet" href="../../assets/docs.css?v=2612110004">
 </head>
 <body>
 <header class="top">
@@ -930,10 +930,88 @@
 <aside class="co co-important"><div class="co-h">IMPORTANT</div>
 <p><strong>Les colonnes sous la ligne ne sont pas gardées.</strong> Réglez le seuil de façon que les colonnes dépassent la ligne, ou laissez le panneau le régler : <a href="#set-the-alarm-level">Régler le seuil d'alarme</a>.</p>
 </aside>
-</section><section class="all-topic" id="gps-receiver"><h1>Réception GPS et écran d&#x27;information GPS</h1><p class="lead">Comment le Hectare Mini prend la vitesse d&#x27;avancement sur son récepteur GPS intégré, ce que signifie la couleur de l&#x27;icône de satellite et comment lire l&#x27;écran d&#x27;information GPS.</p><p>Le panneau est équipé d'un récepteur GPS intégré. Il fournit la vitesse d'avancement lorsque le semoir n'a ni capteur de roue ni radar, ou en complément d'un tel capteur. Tant que le récepteur répond et a une position valide, la vitesse vient du GPS. S'il se tait ou perd le signal, le capteur réglé sous <strong>« Speed »</strong> (vitesse) dans le <a href="#profile">profil</a> prend le relais de lui-même — vous n'avez rien à commuter.</p>
+</section><section class="all-topic" id="gps-receiver"><h1>Réception GPS et écran d&#x27;information GPS</h1><p class="lead">Comment le Hectare Mini prend la vitesse d&#x27;avancement sur son récepteur GPS intégré, ce que signifie la couleur de l&#x27;icône de satellite et comment lire l&#x27;écran d&#x27;information GPS.</p><p>Le panneau est équipé d'un récepteur GPS intégré. Il fournit la vitesse d'avancement lorsque le semoir n'a ni capteur de roue ni radar, ou en complément d'un tel capteur. Tant que le récepteur a une position valide, la vitesse vient du GPS. Ce qui se passe quand la position est perdue dépend de la présence d'un capteur de roue et de la version du micrologiciel — voir <a href="#wheel-sensor-and-gps-together">Capteur de roue et GPS ensemble</a>.</p>
 <p>Le récepteur est activé par l'élément de profil <strong>GPS</strong> : <strong>UBX</strong> pour le récepteur intégré (réglage normal) ou <strong>NMEA</strong> ; <strong>« No »</strong> (non) le désactive et masque l'icône de satellite.</p>
 <aside class="co co-important"><div class="co-h">IMPORTANT</div>
 <p><strong>Le GPS demande un capteur de vitesse dans le profil.</strong> Sans capteur, l'élément <strong>GPS</strong> revient à <strong>« No »</strong> lorsque le profil est enregistré. Sur un semoir sans roue d'entraînement, il suffit de régler <strong>« Speed »</strong> sur <strong>« Control panel »</strong> (panneau de commande) sans raccorder de capteur à cet endroit — cela n'occupe aucune place sur le réseau de capteurs. Dans ce cas, si le signal GPS est perdu, le panneau n'affiche aucune vitesse d'avancement jusqu'au retour de la réception.</p>
+</aside>
+<h2 id="wheel-sensor-and-gps-together">Capteur de roue et GPS ensemble</h2>
+<p>Deux éléments du <a href="#profile">profil</a> décident d'où vient la vitesse d'avancement ; ils se règlent séparément. <strong>« Speed »</strong> indique si un capteur de roue est raccordé, et où. <strong>« GPS »</strong> met en marche le récepteur intégré. <strong>« Control panel »</strong> sous <strong>« Speed »</strong> désigne l'entrée de vitesse du Hectare Mini lui-même.</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th><strong>La machine a</strong></th>
+<th><strong>« Speed »</strong></th>
+<th><strong>« GPS »</strong></th>
+<th><strong>La vitesse vient</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Un capteur de roue, GPS non souhaité</td>
+<td><strong>« Control panel »</strong></td>
+<td><strong>« No »</strong></td>
+<td>Du capteur de roue.</td>
+</tr>
+<tr>
+<td>Pas de capteur de roue</td>
+<td><strong>« Control panel »</strong>, rien de raccordé à l'entrée de vitesse</td>
+<td><strong>« UBX »</strong></td>
+<td>Du GPS seul.</td>
+</tr>
+<tr>
+<td>Un capteur de roue et le GPS</td>
+<td><strong>« Control panel »</strong></td>
+<td><strong>« UBX »</strong></td>
+<td>Du GPS ; le capteur de roue est la réserve.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Une vitesse simulée — <strong>« Imitation, km/h »</strong> du <a href="#imitation">capteur de vitesse</a> — est prioritaire sur les deux.</p>
+<h3 id="when-the-satellites-are-lost">Quand les satellites sont perdus</h3>
+<p><strong>À partir du micrologiciel 2.2.10</strong>, le panneau passe de lui-même au capteur de roue :</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th><strong>Ce qui se passe</strong></th>
+<th><strong>La vitesse vient</strong></th>
+<th><strong>Ce que vous voyez</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Le récepteur a une position valide.</td>
+<td>Du GPS</td>
+<td>L'icône de satellite en gris ou en jaune.</td>
+</tr>
+<tr>
+<td>Pas de position pendant 2 secondes de suite — brouillage, forêt, hangar — ou le récepteur se tait.</td>
+<td>Du capteur de roue</td>
+<td>L'icône de satellite est rouge. Pendant le semis, l'alarme <strong>« Travail sans signal GPS! »</strong> apparaît une fois par perte — <a href="#working-without-gps-signal">Alarmes du capteur de vitesse</a>.</td>
+</tr>
+<tr>
+<td>La position tient de nouveau 3 secondes de suite.</td>
+<td>De nouveau du GPS</td>
+<td>L'alarme disparaît d'elle-même.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Les deux courts délais évitent qu'un signal instable ne fasse basculer la vitesse sans cesse. La distance et la surface ne sont pas comptées deux fois au changement.</p>
+<p>Sur une machine <strong>sans capteur de roue</strong>, il n'y a rien vers quoi basculer : le panneau n'affiche aucune vitesse d'avancement jusqu'au retour des satellites. L'alarme n'apparaît pas ; l'icône de satellite rouge et les alarmes des rangs signalent la perte.</p>
+<p><strong>Dans les micrologiciels jusqu'à 2.2.9</strong>, le capteur de roue ne prend le relais que si le récepteur se tait complètement. Si le récepteur répond mais n'a pas de position, la vitesse est 0 alors que la roue tourne, et aucun message n'apparaît — seulement l'icône de satellite rouge.</p>
+<aside class="co co-tip"><div class="co-h">CONSEIL</div>
+<p>Là où la réception GPS est incertaine — brouillage, parcelles en bordure de forêt —, montez un capteur de roue et activez les deux. Le GPS mesure, le capteur de roue est la réserve, et le semis ne s'arrête pas.</p>
 </aside>
 <h2 id="the-satellite-icon">L'icône de satellite</h2>
 <p>L'icône se trouve au bord droit de l'écran d'accueil, avec le nombre de satellites utilisés dans son coin inférieur droit.</p>
@@ -977,7 +1055,7 @@
 <ol class="an-legend">
 <li><strong>« GPS signal: »</strong> (signal GPS) <strong>« Yes »</strong> (oui) si le récepteur répond, sinon <strong>« No »</strong>.</li>
 <li><strong>Satellites</strong> — le nombre vus et le nombre utilisés pour la position.</li>
-<li><strong>Speed</strong> — la vitesse telle que le semis l'utilise. Sous un petit seuil d'arrêt, elle affiche 0 km/h, afin qu'un semoir à l'arrêt ne compte pas de surface.</li>
+<li><strong>Speed</strong> — la vitesse telle que le semis l'utilise. En dessous de 0,5 km/h, elle affiche 0 km/h, afin qu'un semoir à l'arrêt ne compte pas de surface.</li>
 <li><strong>raw</strong> — la vitesse non filtrée, et si la position est valide.</li>
 <li><strong>UTC</strong> — date et heure du récepteur ; des zéros avant la première position valide.</li>
 <li><strong>Compteurs de réception.</strong> En <strong>NMEA</strong> : octets reçus, phrases valides, erreurs de somme de contrôle et débit en bauds détecté ; en <strong>UBX</strong> : octets, trames et erreurs.</li>
@@ -4208,6 +4286,10 @@
 <li><strong>« Min speed, km/h »</strong> et <strong>« Max speed, km/h »</strong> du capteur de vitesse.</li>
 <li>Les doses de consigne des produits et les limites de vitesse des moteurs — <a href="#calibrate-motor-weight">Étalonner un moteur au poids</a>.</li>
 </ol>
+<h2 id="working-without-gps-signal">« Travail sans signal GPS! »</h2>
+<p>Apparaît à partir du micrologiciel 2.2.10, sur les machines avec capteur de roue et GPS activé.</p>
+<p><strong>Ce que cela signifie.</strong> Pendant le semis, le récepteur GPS n'a pas eu de position valide pendant 2 secondes — brouillage, forêt, hangar. Le boîtier prend maintenant la vitesse d'avancement sur le capteur de roue. L'alarme apparaît une fois par perte et disparaît d'elle-même quand la position a tenu 3 secondes.</p>
+<p><strong>Ce qu'il faut faire.</strong> Rien — continuez à semer. Si elle apparaît souvent, vérifiez que le capteur de roue est étalonné (<a href="#calibrate-speed">Étalonner le capteur de vitesse</a>) : c'est lui qui mesure tant que l'alarme est affichée. Comment les deux sources travaillent ensemble — <a href="#wheel-sensor-and-gps-together">Réception GPS</a>.</p>
 </section><section class="all-topic" id="alarms-seeding"><h1>Alarmes de semis : dose, manques, doubles, NOT UNDER CONTROL</h1><p class="lead">Que faire quand une ligne de semence ou d&#x27;engrais du Hectare Mini sème trop peu ou trop, présente trop de manques ou de doubles, sème dans un jalonnage — ou quand le boîtier ne surveille rien du tout.</p><p>Ces alarmes viennent des capteurs de graines et des capteurs d'engrais. <strong>La ligne d'appareil vous indique de quelle ligne il s'agit</strong> — par exemple <strong>Seed sensor: #4</strong>. Les limites sont les réglages du groupe (<a href="#seed-and-fertilizer-sensors">Capteurs de graines et d'engrais</a>). Contrôlez toujours la vitesse en premier : une vitesse d'avancement erronée fausse toutes les doses au mètre.</p>
 <h2 id="not-under-control">NOT UNDER CONTROL — semis non surveillé</h2>
 <p><strong>Ce que cela signifie.</strong> Ce n'est pas une fenêtre d'alarme : le schéma de semis affiche <strong>« NOT UNDER CONTROL »</strong>. De la semence s'écoule, mais pas par assez de lignes pour remplir la condition de surveillance — moins de <strong>« Percent of sowing,% »</strong> (pourcentage de semis) des lignes de semis sèment dans la consigne. Tant que la condition n'est pas remplie, le boîtier ne surveille aucun défaut de semis.</p>
@@ -5032,7 +5114,7 @@
  </div>
 </div>
 <script>window.AW={root:"../../",lang:"fr",product:"mini",names:{"one": "Hectare One", "five": "Hectare 5", "mini": "Hectare Mini", "agrigate": "Agrigate", "install": "Montage du système sur le semoir"}};</script>
-<script src="../../assets/search-fr.js?v=2612101704" defer></script>
-<script src="../../assets/docs.js?v=2612101704" defer></script>
+<script src="../../assets/search-fr.js?v=2612110004" defer></script>
+<script src="../../assets/docs.js?v=2612110004" defer></script>
 </body>
 </html>

@@ -18,7 +18,7 @@
 <link rel="alternate" hreflang="en" href="https://docs.agriwelt.com/en/mini/alarms-speed-sensor.html"><link rel="alternate" hreflang="de" href="https://docs.agriwelt.com/de/mini/alarms-speed-sensor.html"><link rel="alternate" hreflang="fr" href="https://docs.agriwelt.com/fr/mini/alarms-speed-sensor.html">
 <script>try{var t=localStorage.getItem('aw-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/docs.css?v=2612101704">
+<link rel="stylesheet" href="../../assets/docs.css?v=2612110004">
 </head>
 <body>
 <header class="top">
@@ -70,7 +70,11 @@
 <li><strong>« Min speed, km/h »</strong> et <strong>« Max speed, km/h »</strong> du capteur de vitesse.</li>
 <li>Les doses de consigne des produits et les limites de vitesse des moteurs — <a href="calibrate-motor-weight.html">Étalonner un moteur au poids</a>.</li>
 </ol>
-<nav class="pn"><a class="pn-p" href="alarms-any-device.html"><small>Précédent</small><span>L&#x27;appareil ne répond pas : Connection lost, Wrong device type!</span></a><a class="pn-n" href="alarms-seeding.html"><small>Suivant</small><span>Alarmes de semis : dose, manques, doubles, NOT UNDER CONTROL</span></a></nav><p class="help">Votre machine fait quelque chose que cette page n’explique pas ? Écrivez à <a href="mailto:support@agriwelt.com">support@agriwelt.com</a> — un ingénieur vous répond.</p></article></main><aside class="toc"><div class="toc-in"><div class="toc-h">Sur cette page</div><ul><li class="l2"><a href="#slower">« SLOWER » — plus lentement</a></li><li class="l2"><a href="#faster">« FASTER » — plus vite</a></li><li class="l2"><a href="#speed-sensor-1-failed-speed-sensor-2-failed">« Speed sensor #1 failed » / « Speed sensor #2 failed » — capteur de vitesse en panne</a></li><li class="l2"><a href="#error-in-settings-of-minmax">« Error in settings of Min/Max » — erreur dans les réglages Min/Max</a></li></ul></div></aside></div>
+<h2 id="working-without-gps-signal">« Travail sans signal GPS! »</h2>
+<p>Apparaît à partir du micrologiciel 2.2.10, sur les machines avec capteur de roue et GPS activé.</p>
+<p><strong>Ce que cela signifie.</strong> Pendant le semis, le récepteur GPS n'a pas eu de position valide pendant 2 secondes — brouillage, forêt, hangar. Le boîtier prend maintenant la vitesse d'avancement sur le capteur de roue. L'alarme apparaît une fois par perte et disparaît d'elle-même quand la position a tenu 3 secondes.</p>
+<p><strong>Ce qu'il faut faire.</strong> Rien — continuez à semer. Si elle apparaît souvent, vérifiez que le capteur de roue est étalonné (<a href="calibrate-speed.html">Étalonner le capteur de vitesse</a>) : c'est lui qui mesure tant que l'alarme est affichée. Comment les deux sources travaillent ensemble — <a href="gps-receiver.html#wheel-sensor-and-gps-together">Réception GPS</a>.</p>
+<nav class="pn"><a class="pn-p" href="alarms-any-device.html"><small>Précédent</small><span>L&#x27;appareil ne répond pas : Connection lost, Wrong device type!</span></a><a class="pn-n" href="alarms-seeding.html"><small>Suivant</small><span>Alarmes de semis : dose, manques, doubles, NOT UNDER CONTROL</span></a></nav><p class="help">Votre machine fait quelque chose que cette page n’explique pas ? Écrivez à <a href="mailto:support@agriwelt.com">support@agriwelt.com</a> — un ingénieur vous répond.</p></article></main><aside class="toc"><div class="toc-in"><div class="toc-h">Sur cette page</div><ul><li class="l2"><a href="#slower">« SLOWER » — plus lentement</a></li><li class="l2"><a href="#faster">« FASTER » — plus vite</a></li><li class="l2"><a href="#speed-sensor-1-failed-speed-sensor-2-failed">« Speed sensor #1 failed » / « Speed sensor #2 failed » — capteur de vitesse en panne</a></li><li class="l2"><a href="#error-in-settings-of-minmax">« Error in settings of Min/Max » — erreur dans les réglages Min/Max</a></li><li class="l2"><a href="#working-without-gps-signal">« Travail sans signal GPS! »</a></li></ul></div></aside></div>
 <footer class="foot noprint"><p>&copy; Agriwelt GmbH<span class="foot-sep" aria-hidden="true">·</span><a href="https://agriwelt.com">agriwelt.com</a><span class="foot-sep" aria-hidden="true">·</span><a href="https://agriwelt.com/policies/legal-notice">Mentions légales</a><span class="foot-sep" aria-hidden="true">·</span><a href="https://agriwelt.com/policies/privacy-policy">Confidentialité</a></p></footer>
 <div class="search" hidden>
  <div class="search-box" role="dialog" aria-label="Recherche">
@@ -80,7 +84,7 @@
  </div>
 </div>
 <script>window.AW={root:"../../",lang:"fr",product:"mini",names:{"one": "Hectare One", "five": "Hectare 5", "mini": "Hectare Mini", "agrigate": "Agrigate", "install": "Montage du système sur le semoir"}};</script>
-<script src="../../assets/search-fr.js?v=2612101704" defer></script>
-<script src="../../assets/docs.js?v=2612101704" defer></script>
+<script src="../../assets/search-fr.js?v=2612110004" defer></script>
+<script src="../../assets/docs.js?v=2612110004" defer></script>
 </body>
 </html>

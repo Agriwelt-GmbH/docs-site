@@ -46,6 +46,8 @@ Led this way, the stiff cable stands in a short arc from hose to hose, and the j
 
 Where the hoses stand close together, there is no room to cross the cables. Lead each cable straight up to its neighbour instead, so that the line runs in even waves above the sensors. Where you can, hold the waves up with a **plastic cable tie**, so that they do not sag.
 
+![Hoses close together at a distributor head: each cable leads up in an arch to the neighbouring hose, the joint lies along that hose below the top of the arch, and a cable tie holds both cables to the hose.](figures/sensors-close-hoses)
+
 ## Check each joint
 
 - Try the nut once more with your fingers: it does not move.
