@@ -1,0 +1,218 @@
+# Montage an der Sämaschine — Firmware 
+
+# Bevor Sie beginnen
+
+Dieser Abschnitt behandelt die Arbeit an der Drillmaschine: Sensoren anbringen, Kabel verbinden, das Leitungsende abschließen und alles befestigen. Sie ist dieselbe, egal welcher Agriwelt-Monitor in der Kabine sitzt.
+
+Was auf dem Bildschirm steht — Menüs, Einstellungen, Alarme — finden Sie in der Anleitung Ihres Monitors.
+
+## Zuerst der Systempass
+
+Jedes System wird mit einem **Systempass** geliefert. Er listet die Teile im Karton auf und enthält den **Anschlussplan, der für Ihre Maschine gezeichnet ist**: welches Kabel wohin geht und in welcher Reihenfolge die Sensoren verbunden werden.
+
+Die Reihenfolge der Verbindungen ist von Maschine zu Maschine verschieden. Dieser Abschnitt sagt Ihnen, **wie** Sie jede Verbindung herstellen. Der Systempass sagt Ihnen, **welche** als Nächste kommt. Bewahren Sie ihn bei der Maschine auf.
+
+## Was Sie brauchen
+
+| Aus dem Karton | Eigenes Werkzeug |
+| --- | --- |
+| Kornsensoren, einer je Reihe | Schraubendreher oder Steckschlüssel für die Schlauchschellen |
+| Kabel und T-Verteiler, wenn Ihr Anschlussplan einen zeigt | Schraubenschlüssel für die Masseschraube |
+| ESD-Abschluss mit Massekabel | Drahtbürste oder Schleifpapier, um den Massepunkt zu reinigen |
+| Montagesatz: Schlauchschellen, Schutzkappen | Kabelbinder |
+|  | Scharfes Messer zum Durchschneiden des Saatschlauchs |
+
+Die Steckverbinder brauchen **kein Werkzeug**. Sie werden von Hand festgezogen.
+
+## Bevor Sie an die Maschine gehen
+
+Senken Sie die Maschine ab oder sichern Sie sie gegen Absenken. Stellen Sie den Traktormotor ab und ziehen Sie den Schlüssel. Niemand arbeitet unter einer angehobenen, ungesicherten Maschine.
+
+## Reihenfolge der Arbeit
+
+![Kornsensoren in den Saatschläuchen, einer mit dem nächsten verbunden; der ESD-Abschluss schließt die Leitung ab.](figures/sensor-line)
+
+1. [Montieren Sie an jedem Saatrohr einen Sensor](mount-the-seed-sensor.md).
+2. [Verbinden Sie Sensoren und Kabel](connect-the-cables.md), wie Ihr Anschlussplan es zeigt.
+3. [Schließen Sie das Leitungsende ab](end-of-the-line.md) und erden Sie es am Rahmen.
+4. [Verlegen und befestigen Sie die Kabel](route-and-fasten-cables.md).
+5. Montieren Sie den Monitor in der Kabine und führen Sie die Kontrolle nach der Installation aus seiner Anleitung durch: [Hectare Mini](../mini/check-after-installation.html), [Hectare One](../one/check-after-installation.html), [Hectare 5](../five/check-after-installation.html).
+
+
+# Einen Kornsensor am Saatrohr montieren
+
+Diese Seite behandelt den **Rohrsensor**: den Sensor, der im Saatschlauch einer Drillmaschine sitzt. Sensoren für Einzelkornsägeräte werden am Säaggregat montiert, je nach Fabrikat anders; sie sind hier nicht beschrieben.
+
+Jede Reihe bekommt einen eigenen Sensor. Der Sensor sitzt **im** Saatschlauch dieser Reihe: Der Schlauch wird durchgeschnitten, das Stahlrohr des Sensors kommt dazwischen, und **eine Schlauchschelle an jedem Ende** hält ihn. Die Schellen liegen im Montagesatz.
+
+## Welcher Sensor an welche Reihe kommt
+
+Jeder Sensor eines Satzes hat seine Reihennummer schon. Sie steht auf dem **kleinen Nummernaufkleber** auf dem Etikett des Sensors. Sensor **1** kommt an Reihe 1, Sensor **2** an Reihe 2 und so weiter: Der Monitor zeigt jeden Sensor unter dieser Nummer.
+
+![Das Etikett eines Kornsensors mit dem kleinen Aufkleber, der seine Reihennummer trägt.](figures/sensor-label-number)
+
+Legen Sie die Sensoren in der Reihenfolge ihrer Nummern an der Maschine aus, bevor Sie den ersten montieren.
+
+## Den Sensor montieren
+
+::: steps
+1. **Stelle wählen** am Saatschlauch der Reihe, deren Nummer der Sensor trägt. Sensor und Kabel müssen frei von beweglichen Teilen bleiben.
+
+2. **Schlauch durchschneiden**, gerade, an dieser Stelle.
+
+3. **Je ein Schlauchende auf jedes Ende des Stahlrohrs** des Sensors schieben, bis zum Anschlag.
+
+   ![Ein Kornsensor im Saatschlauch, eine Schlauchschelle an jedem Ende.](figures/sensor-on-tube)
+
+4. **An jedem Ende eine Schlauchschelle aufsetzen** und beide anziehen, bis sich der Sensor von Hand weder drehen noch herausziehen lässt.
+
+5. Lassen Sie die beiden Kabelenden des Sensors frei hängen. Sie werden im nächsten Schritt verbunden.
+:::
+
+Machen Sie das an jeder Reihe, bevor Sie mit den Kabeln beginnen: Den Kabelverlauf sehen Sie leichter, wenn alle Sensoren sitzen.
+
+> **WICHTIG**
+>
+> **Ein Sensor, der sich im Schlauch drehen kann, zieht an seinen Kabeln.** Prüfen Sie jede Schelle noch einmal, wenn alle Sensoren montiert sind.
+
+Weiter: [Sensoren und Kabel verbinden](connect-the-cables.md).
+
+
+# Sensoren und Kabel verbinden
+
+Jeder Sensor hat zwei Kabelenden: eines mit **Stecker**, eines mit **Buchse**. Der Stecker des einen Sensors kommt in die Buchse des nächsten. Die Kabel des Systems werden genauso verbunden. Alle sind 5-polige Schraubsteckverbinder, und alle werden mit denselben vier Handgriffen verbunden.
+
+**Welcher Steckverbinder zu welchem kommt**, zeigt der Anschlussplan in Ihrem Systempass.
+
+## Eine Verbindung, vier Handgriffe
+
+Die Reihenfolge zählt: **erst Pfeile, dann stecken, zuletzt die Mutter.** Eine Mutter, die vor dem vollständigen Stecken gedreht wird, zieht ins Leere — die Verbindung sieht geschlossen aus und ist es nicht.
+
+::: steps
+1. **Innen prüfen.** Beide Hälften müssen sauber und trocken sein. Blasen Sie Staub aus, wischen Sie Wasser ab.
+
+2. **Pfeil auf Pfeil.** Jede Hälfte trägt einen kleinen Pfeil am Gehäuse. Halten Sie beide Hälften in einer geraden Linie und drehen Sie eine, bis die Pfeile zueinander zeigen. Nur in dieser Stellung geht der Stecker hinein.
+
+   ![Stecker und Buchse in einer geraden Linie, Pfeil auf Pfeil, kurz vor dem Verbinden.](figures/joint-open)
+
+3. **Bis zum Anschlag zusammenstecken — bevor Sie die Mutter berühren.** Der Stecker gleitet ohne Kraft hinein. Tut er es nicht, stehen die Pfeile nicht in einer Linie: Nicht drücken, drehen und neu ansetzen.
+
+4. **Jetzt die Mutter von Hand bis zum Anschlag drehen.** Anfangs läuft sie leicht. Gegen Ende spüren Sie, wie sie greift und unter den Fingern klickt — drehen Sie weiter, bis es nicht mehr geht. Das genügt.
+
+   ![Dieselbe Verbindung geschlossen, die Mutter bis zum Anschlag gedreht.](figures/joint-closed)
+:::
+
+> **WICHTIG**
+>
+> **Von Hand, aber ganz.** Eine Mutter, die nur halb sitzt, lässt Wasser herein, und die Erschütterung der Maschine dreht sie los. Eine Mutter, die mit Zange oder Schraubenschlüssel angezogen wird, quetscht die Dichtung innen. Die Finger sind das richtige Werkzeug.
+
+## Jede Verbindung prüfen
+
+- Prüfen Sie die Mutter noch einmal mit den Fingern: Sie bewegt sich nicht.
+- Ziehen Sie die beiden Kabel leicht auseinander: In der Verbindung bewegt sich nichts.
+
+Gehen Sie so die ganze Leitung ab, bevor Sie die Kabel befestigen.
+
+## Ein Steckverbinder, der frei bleibt
+
+Jeder Steckverbinder, der mit nichts verbunden ist, bekommt eine **Schutzkappe** aus dem Montagesatz, aufgeschraubt wie die Mutter. Ein offener Steckverbinder füllt sich mit Staub und Wasser, und die Reihe dahinter fällt später aus.
+
+## Nach dem ersten Tag im Feld
+
+Gehen Sie die Leitung einmal ab und prüfen Sie jede Mutter mit den Fingern. Eine Mutter, die nicht bis zum Anschlag gedreht wurde, zeigt sich nach den ersten Arbeitsstunden.
+
+> **HINWEIS**
+>
+> Verwenden Sie die Kabel, die mit Ihrem System geliefert wurden. Länge und Aderquerschnitt sind für Ihre Maschine gewählt; ein Kabel, das nur gleich aussieht, kann für die Leitung zu dünn sein.
+
+Weiter: [Das Leitungsende abschließen](end-of-the-line.md).
+
+
+# Das Leitungsende abschließen und erden
+
+Die Sensorleitung endet nicht mit einem offenen Steckverbinder. Sie endet mit dem **ESD-Abschluss** aus dem Lieferumfang, und der Abschluss ist am Rahmen der Maschine geerdet.
+
+Wo das Leitungsende liegt, zeigt Ihr Anschlussplan.
+
+::: steps
+1. Verbinden Sie den Abschluss mit der letzten freien Buchse der Leitung. Er ist ein Schraubsteckverbinder wie alle anderen: [gerade hinein, Mutter von Hand bis zum Anschlag](connect-the-cables.md).
+
+   ![Der ESD-Abschluss am Ende der Leitung. Das dünne Kabel mit dem Ring ist sein Massekabel.](figures/terminator-earth)
+
+2. Wählen Sie am **Rahmen** nahe beim Abschluss einen Punkt mit einer Schraube oder einem Gewindeloch. Reinigen Sie ihn bis auf **blankes Metall**: Lack und Rost leiten nicht.
+
+3. Befestigen Sie den Ring des Massekabels an diesem Punkt mit einer **Edelstahlschraube** und ziehen Sie sie mit dem Schraubenschlüssel fest.
+
+4. Verschließen Sie jeden anderen Steckverbinder, der frei bleibt, mit einer Schutzkappe.
+:::
+
+> **WICHTIG**
+>
+> **Das Massekabel ist Pflicht.** Ohne Abschluss, oder mit dem Kabel auf Lack oder Rost, können einzelne Reihen zwischendurch ausfallen — und der Fehler ist später schwer zu finden.
+
+Weiter: [Die Kabel verlegen und befestigen](route-and-fasten-cables.md).
+
+
+# Die Kabel verlegen und befestigen
+
+Ein Kabel, das frei hängt, wird in der ersten Saison abgerissen. Befestigen Sie jedes Kabel auf der ganzen Länge.
+
+## An der Maschine
+
+- **Am Rahmen entlang**, mit Kabelbindern in kurzen Abständen befestigt.
+- **Weg von beweglichen Teilen**: Ketten, Wellen, Räder, Scharträger, Klappzylinder.
+- **Weg von scharfen Kanten.** Muss ein Kabel eine Kante passieren, schützen Sie es oder verlegen Sie es anders.
+- **Spiel an jedem Gelenk und jeder Klappstelle.** Lassen Sie eine Schlaufe, die für die ganze Bewegung reicht.
+- **Keine Verbindung trägt Gewicht.** Befestigen Sie das Kabel auf beiden Seiten eines Steckverbinders, sodass der Steckverbinder in keine Richtung hängt.
+
+Klappen Sie dann die Maschine einmal ein und aus, heben und senken Sie sie einmal und beobachten Sie jedes Kabel. Nichts darf gespannt, eingeklemmt oder durchgescheuert werden.
+
+## Zwischen Traktor und Drillmaschine
+
+Das Kabel aus der Kabine wird an der Anhängung mit der Drillmaschine verbunden.
+
+- **Stecken Sie es ab, bevor Sie abkuppeln.** Ein vom Traktor herausgerissenes Kabel beschädigt beide Steckverbinder.
+- **Verschließen Sie beide Hälften**, wenn sie getrennt sind. Die Kappen liegen im Montagesatz.
+
+Weiter: Montieren Sie den Monitor in der Kabine und führen Sie die Kontrolle nach der Installation aus seiner Anleitung durch — [Hectare Mini](../mini/check-after-installation.html), [Hectare One](../one/check-after-installation.html), [Hectare 5](../five/check-after-installation.html).
+
+
+# Einen Kornsensor ersetzen
+
+In einem neuen Satz hat jeder Sensor seine Reihennummer schon; sie steht auf dem kleinen Nummernaufkleber auf seinem Etikett. Eine Nummer vergeben Sie nur, wenn Sie einen Sensor **ersetzen**: Der neue übernimmt die Reihennummer des alten.
+
+::: steps
+1. **Alten Sensor ausbauen.** Schrauben Sie seine beiden Steckverbinder ab, öffnen Sie beide Schlauchschellen, ziehen Sie den Schlauch von beiden Enden des Sensors ab.
+
+2. **Neuen Sensor allein anschließen.** Ziehen Sie die Sensorleitung vom Kabel aus der Kabine ab und stecken Sie nur den neuen Sensor an. Alle anderen Sensoren bleiben abgesteckt. Der Monitor kann eingeschaltet bleiben.
+
+3. **Reihennummer am Monitor vergeben.** Die Schritte stehen in der Anleitung Ihres Monitors:
+   [Hectare Mini](../mini/configure-seed-sensor.html) · [Hectare One](../one/configure-seed-sensor.html) · [Hectare 5](../five/configure-seed-sensor.html).
+
+4. **Neuen Sensor montieren** an der Stelle des alten: [Schlauch auf beide Enden, je eine Schlauchschelle](mount-the-seed-sensor.md).
+
+5. **Die ganze Leitung wieder verbinden**, der neue Sensor an seinem Platz: [gerade hinein, Mutter von Hand bis zum Anschlag](connect-the-cables.md).
+
+6. Sehen Sie auf den Startbildschirm: Die Reihe ist wieder an ihrem Platz. Schreiben Sie die Reihennummer auf das Etikett des neuen Sensors.
+:::
+
+> **WICHTIG**
+>
+> **Nur ein Sensor am Kabel, während Sie die Nummer vergeben.** Sind zwei angeschlossen, kann jeder von beiden sie übernehmen — und dann sind zwei Reihen falsch statt einer.
+
+
+# Eine Reihe fehlt auf dem Bildschirm
+
+Der Monitor zeigt jeden Sensor als eine Reihe. Meldet er eine Reihe als nicht verbunden, liegt die Ursache fast immer an der Maschine: an einer Steckverbindung, an einem Kabel oder an der Masse. Beginnen Sie mit dem, was Sie sehen.
+
+| Sie sehen | Meist die Ursache | Was Sie tun |
+| --- | --- | --- |
+| Eine Reihe hat keine Verbindung | Eine Steckverbindung dieses Sensors ist lose oder nass, oder sein Kabel ist beschädigt | Prüfen Sie beide Muttern dieses Sensors mit den Fingern. Öffnen Sie die Verbindungen: [sauber, trocken, gerade hinein, Mutter bis zum Anschlag](connect-the-cables.md). Fahren Sie das Kabel entlang ab: Suchen Sie einen Schnitt oder eine Quetschstelle. |
+| Mehrere benachbarte Reihen haben keine Verbindung | Eine Verbindung zwischen ihnen und dem Rest der Leitung ist offen, oder ein Kabel dort ist beschädigt | Prüfen Sie die Verbindungen und das Kabel an beiden Enden der fehlenden Gruppe, wie oben. |
+| Alle Reihen haben keine Verbindung | Das Kabel aus der Kabine, die Verbindung an der Anhängung oder die Stromversorgung des Monitors | Ist das Kabel an der Anhängung eingesteckt und fest verschraubt? Prüfen Sie das Kabel aus der Kabine auf Schäden und die Stromversorgung des Monitors. |
+| Reihen fallen zwischendurch aus | Der ESD-Abschluss fehlt oder ist schlecht geerdet, oder eine Mutter hat sich gelöst | [Abschluss aufstecken, Massekabel auf blankes Metall, Schraube fest](end-of-the-line.md). Gehen Sie dann die Leitung ab und prüfen Sie jede Mutter. |
+| Eine Reihe kam nach einem Sensortausch mit falscher Nummer zurück | Der neue Sensor hat noch keine Reihennummer, oder er hat sie bekommen, während ein anderer Sensor angeschlossen war | [Vergeben Sie die Nummer neu](replace-a-seed-sensor.md), mit diesem Sensor allein am Kabel. |
+
+Was ein Alarm auf dem Bildschirm bedeutet, steht in der Anleitung Ihres Monitors im Abschnitt über Alarme.
+
+Fehlt die Reihe weiterhin, schreiben Sie an **support@agriwelt.com**. Senden Sie ein Foto vom Bildschirm, ein Foto der Verbindung und die Systemnummer aus Ihrem Systempass mit.

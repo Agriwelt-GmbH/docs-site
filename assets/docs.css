@@ -10,7 +10,7 @@
 :root[data-theme="dark"]{color-scheme:dark;--surface-0:#1E1E1E;--surface-1:#2C2C2C;--surface-2:#383838;--surface-3:#464646;--bg-gradient:linear-gradient(180deg,#2C2C2C 0%,#1E1E1E 100%);--hairline:rgba(255,255,255,0.08);--hairline-strong:rgba(255,255,255,0.14);--text-primary:rgba(255,255,255,0.96);--text-secondary:rgba(255,255,255,0.62);--text-tertiary:rgba(255,255,255,0.38);--text-on-accent:#FFFFFF;--status-ok:#61CC98;--status-warning:#FFCC00;--status-alarm:#FF3B30;--accent-blue:#0A84FF;--accent-teal:#00C7BE;--histogram-ok:linear-gradient(180deg,#5E5E5E 0%,rgba(0,0,0,0.04) 100%);--histogram-warning:linear-gradient(180deg,#FFCC00 0%,rgba(0,0,0,0.04) 100%);--histogram-alarm:linear-gradient(180deg,#FF2D55 0%,rgba(0,0,0,0.04) 100%);--gradient-br:linear-gradient(135deg,rgba(120,120,128,0.32),#00C7BE);--button-stroke:linear-gradient(180deg,rgba(0,0,0,0.5),#666666);--surface-app:var(--surface-0);--surface-card:var(--surface-2);--surface-card-alt:var(--surface-3);--surface-raised:var(--surface-3);}
 @media print{:root:is([data-theme],:not([data-theme])){color-scheme:light;--surface-0:#F5F5F7;--surface-1:#FFFFFF;--surface-2:#FFFFFF;--surface-3:#F0F0F2;--bg-gradient:linear-gradient(180deg,#FFFFFF 0%,#F5F5F7 100%);--hairline:rgba(0,0,0,0.08);--hairline-strong:rgba(0,0,0,0.14);--text-primary:rgba(0,0,0,0.92);--text-secondary:rgba(0,0,0,0.56);--text-tertiary:rgba(0,0,0,0.36);--text-on-accent:#FFFFFF;--status-ok:#61CC98;--status-warning:#FFCC00;--status-alarm:#FF3B30;--accent-blue:#007AFF;--accent-teal:#00C7BE;--histogram-ok:linear-gradient(180deg,#5E5E5E 0%,rgba(0,0,0,0.04) 100%);--histogram-warning:linear-gradient(180deg,#FFCC00 0%,rgba(0,0,0,0.04) 100%);--histogram-alarm:linear-gradient(180deg,#FF2D55 0%,rgba(0,0,0,0.04) 100%);--gradient-br:linear-gradient(135deg,rgba(120,120,128,0.32),#00C7BE);--button-stroke:linear-gradient(180deg,rgba(0,0,0,0.5),#666666);--surface-app:var(--surface-0);--surface-card:var(--surface-1);--surface-card-alt:var(--surface-3);--surface-raised:var(--surface-1);}}
 /* end of design system tokens */
-/* Agriwelt Docs. Source: Work/06-Assets/hectare-docs/tools/site/docs.css
+/* Agriwelt Docs. Source: Work/07-Agrigate-Help/tools/site/docs.css
    The design-system tokens (colours, type, spacing, effects) are NOT in this file: tools/make_docs.py generates them
    from tools/site/ds/ and puts them ahead of these rules in the published assets/docs.css. No colour literal and no
    font name here, except the black of the device screen frames (--scr, --bezel); the build refuses otherwise. */
@@ -149,6 +149,7 @@ img.scr{display:block;background:var(--scr);border:7px solid var(--bezel);border
 img.scr-320,.an-pic.scr-320 img{image-rendering:pixelated}
 img.scr-320{width:min(100%,560px)}
 img.scr-800{width:100%}
+img.scr-phone{width:min(100%,300px)}
 figure>img:not(.scr){border-radius:var(--radius-sm)}
 img.scr,figure>img{cursor:zoom-in}
 img.ico{display:inline-block;height:1.9em;width:auto;vertical-align:middle;image-rendering:pixelated;background:var(--scr);border-radius:5px;padding:3px}
@@ -348,7 +349,7 @@ ol.an-legend a{white-space:nowrap}
   table{font-size:9.2pt} th,td{padding:4.5pt 7pt} th{font-size:8.4pt}
   .tw{overflow:visible}
   .co{padding:7pt 10pt 1pt;margin:10pt 0;font-size:9.6pt}
-  img.scr-800{width:118mm} img.scr-320{width:78mm}
+  img.scr-800{width:118mm} img.scr-320{width:78mm} img.scr-phone{width:50mm}
   img.scr{border-width:3pt;border-radius:6pt;margin:0 auto}
   figure>img:not(.scr){max-height:88mm;width:auto;max-width:100%;margin:0 auto;display:block}
   .anatomy{margin:10pt 0 12pt}

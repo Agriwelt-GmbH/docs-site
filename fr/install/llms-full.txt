@@ -1,0 +1,218 @@
+# Montage sur le semoir — Firmware 
+
+# Avant de commencer
+
+Cette section traite du travail sur le semoir : poser les capteurs, raccorder les câbles, fermer le bout de la ligne et tout fixer. Ce travail est le même quel que soit le moniteur Agriwelt en cabine.
+
+Ce qui s’affiche à l’écran — menus, réglages, alarmes — est dans le manuel de votre moniteur.
+
+## Le passeport du système d’abord
+
+Chaque système est livré avec un **passeport du système**. Il liste les pièces de la boîte et contient le **schéma de câblage tracé pour votre machine** : quel câble va où, et dans quel ordre les capteurs sont raccordés.
+
+L’ordre des raccords change d’une machine à l’autre. Cette section vous dit **comment** se fait chaque raccord. Le passeport vous dit **lequel** vient ensuite. Gardez-le avec la machine.
+
+## Ce qu’il vous faut
+
+| Dans la boîte | De votre côté |
+| --- | --- |
+| Capteurs de graines, un par rang | Tournevis ou clé à douille pour les colliers de serrage |
+| Câbles et répartiteur en T, si votre schéma en montre un | Clé pour le boulon de masse |
+| Terminaison ESD avec son fil de masse | Brosse métallique ou papier abrasif, pour nettoyer le point de masse |
+| Kit d’installation : colliers de serrage, bouchons de protection | Colliers de câblage (rilsan) |
+|  | Couteau bien affûté, pour couper le tuyau de descente |
+
+Les connecteurs ne demandent **aucun outil**. Ils se serrent à la main.
+
+## Avant de toucher la machine
+
+Posez la machine au sol ou bloquez-la contre toute descente. Coupez le moteur du tracteur et retirez la clé. Personne ne travaille sous une machine levée et non bloquée.
+
+## L’ordre du travail
+
+![Des capteurs de graines posés dans les tuyaux de descente et raccordés l’un à l’autre ; la terminaison ESD ferme la ligne.](figures/sensor-line)
+
+1. [Posez un capteur sur chaque tube de descente](mount-the-seed-sensor.md).
+2. [Raccordez les capteurs et les câbles](connect-the-cables.md) comme le montre votre schéma de câblage.
+3. [Fermez le bout de la ligne](end-of-the-line.md) et reliez-le à la masse du châssis.
+4. [Posez et fixez les câbles](route-and-fasten-cables.md).
+5. Montez le moniteur en cabine et faites le contrôle après installation décrit dans son manuel : [Hectare Mini](../mini/check-after-installation.html), [Hectare One](../one/check-after-installation.html), [Hectare 5](../five/check-after-installation.html).
+
+
+# Poser un capteur sur le tube de descente
+
+Cette page concerne le **capteur de tube** : celui qui se place dans le tuyau de descente d’un semoir en ligne. Les capteurs pour semoirs monograines se montent sur l’élément semeur, différemment selon la marque de la machine ; ils ne sont pas décrits ici.
+
+Chaque rang a son propre capteur. Le capteur se place **dans** le tuyau de descente de ce rang : on coupe le tuyau, le tube en acier du capteur vient entre les deux, et **un collier de serrage à chaque bout** le tient. Les colliers sont dans le kit d’installation.
+
+## Quel capteur va sur quel rang
+
+Chaque capteur d’un kit a déjà son numéro de rang. Il est imprimé sur la **petite pastille numérotée** collée sur l’étiquette du capteur. Le capteur **1** va sur le rang 1, le capteur **2** sur le rang 2, et ainsi de suite : le moniteur affiche chaque capteur sous ce numéro.
+
+![L’étiquette d’un capteur de graines avec la petite pastille qui porte son numéro de rang.](figures/sensor-label-number)
+
+Avant de poser le premier, alignez les capteurs le long de la machine dans l’ordre de leurs numéros.
+
+## Poser le capteur
+
+::: steps
+1. **Choisissez l’endroit** sur le tuyau de descente du rang dont le capteur porte le numéro. Le capteur et ses câbles doivent rester à l’écart des pièces en mouvement.
+
+2. **Coupez le tuyau** bien droit à cet endroit.
+
+3. **Enfilez un bout du tuyau sur chaque extrémité du tube en acier** du capteur, jusqu’au fond.
+
+   ![Un capteur de graines monté dans le tuyau de descente, un collier de serrage à chaque bout.](figures/sensor-on-tube)
+
+4. **Mettez un collier de serrage à chaque bout** et serrez les deux, jusqu’à ce que vous ne puissiez plus tourner ni retirer le capteur à la main.
+
+5. Laissez pendre librement les deux bouts de câble du capteur. Ils se raccordent à l’étape suivante.
+:::
+
+Faites de même sur chaque rang avant de passer aux câbles : on voit mieux le trajet du câble quand tous les capteurs sont en place.
+
+> **IMPORTANT**
+>
+> **Un capteur qui tourne dans le tuyau tire sur ses câbles.** Contrôlez encore chaque collier quand tous les capteurs sont posés.
+
+Suite : [Raccorder les capteurs et les câbles](connect-the-cables.md).
+
+
+# Raccorder les capteurs et les câbles
+
+Chaque capteur a deux bouts de câble : un avec une **fiche**, un avec une **prise**. La fiche d’un capteur va dans la prise du suivant. Les câbles du kit se raccordent de la même façon. Ce sont tous des connecteurs à vis 5 broches, et tous se font en quatre gestes.
+
+**Quel connecteur va dans lequel** est tracé dans le schéma de câblage de votre passeport du système.
+
+## Un raccord, quatre gestes
+
+L’ordre compte : **flèches d’abord, enfoncer ensuite, écrou en dernier.** Un écrou tourné avant que la fiche soit entrée à fond se serre dans le vide — le raccord semble fermé et ne l’est pas.
+
+::: steps
+1. **Regardez dedans.** Les deux moitiés doivent être propres et sèches. Soufflez la poussière ; essuyez l’eau.
+
+2. **Flèche contre flèche.** Chaque moitié porte une petite flèche sur son corps. Tenez les deux moitiés bien dans l’axe et tournez-en une jusqu’à ce que les flèches se fassent face. La fiche n’entre que dans cette position.
+
+   ![Fiche et prise tenues bien dans l’axe, flèche contre flèche, juste avant le raccordement.](figures/joint-open)
+
+3. **Enfoncez jusqu’au fond — avant de toucher l’écrou.** La fiche entre sans forcer. Si elle n’entre pas, les flèches ne sont pas alignées : ne poussez pas, tournez et réessayez.
+
+4. **Tournez maintenant l’écrou à la main jusqu’à la butée.** Il tourne facilement au début. Vers la fin, vous sentez qu’il accroche et clique sous les doigts — continuez jusqu’à ce qu’il ne tourne plus. C’est suffisant.
+
+   ![Le même raccord fermé, écrou serré à fond.](figures/joint-closed)
+:::
+
+> **IMPORTANT**
+>
+> **À la main, mais à fond.** Un écrou à moitié vissé laisse entrer l’eau, et les secousses de la machine le desserrent. Un écrou serré à la pince ou à la clé écrase le joint intérieur. Les doigts suffisent.
+
+## Contrôlez chaque raccord
+
+- Essayez encore l’écrou à la main : il ne bouge pas.
+- Tirez doucement sur les deux câbles pour les écarter : rien ne bouge dans le raccord.
+
+Faites ainsi toute la ligne avant de fixer les câbles.
+
+## Un connecteur resté libre
+
+Tout connecteur qui n’est raccordé à rien reçoit un **bouchon de protection** du kit d’installation, vissé de la même façon. Un connecteur ouvert se remplit de poussière et d’eau, et le rang qui est derrière tombe en panne plus tard.
+
+## Après la première journée aux champs
+
+Longez la ligne une fois et essayez chaque écrou à la main. Un écrou qui n’a pas été serré à fond se trahit après les premières heures de travail.
+
+> **REMARQUE**
+>
+> Utilisez les câbles livrés avec votre système. Leur longueur et la section des fils sont choisies pour votre machine ; un câble qui leur ressemble peut être trop fin pour la ligne.
+
+Suite : [Fermer le bout de la ligne](end-of-the-line.md).
+
+
+# Fermer le bout de la ligne et le relier à la masse
+
+La ligne des capteurs ne se termine pas par un connecteur ouvert. Elle se termine par la **terminaison ESD** fournie avec votre système, et la terminaison est reliée à la masse du châssis de la machine.
+
+Votre schéma de câblage indique où se trouve le bout de la ligne.
+
+::: steps
+1. Raccordez la terminaison à la dernière prise libre de la ligne. C’est un connecteur à vis comme les autres : [bien droit, écrou à la main jusqu’à la butée](connect-the-cables.md).
+
+   ![La terminaison ESD au bout de la ligne. Le fil fin avec l’œillet est son fil de masse.](figures/terminator-earth)
+
+2. Choisissez sur le **châssis**, près de la terminaison, un point avec un boulon ou un trou taraudé. Nettoyez-le jusqu’au **métal nu** : la peinture et la rouille ne conduisent pas.
+
+3. Fixez l’œillet du fil de masse à ce point avec un **boulon en acier inoxydable** et serrez-le à la clé.
+
+4. Fermez chaque autre connecteur resté libre avec un bouchon de protection.
+:::
+
+> **IMPORTANT**
+>
+> **Le fil de masse n’est pas facultatif.** Sans la terminaison, ou avec son fil sur de la peinture ou de la rouille, des rangs isolés peuvent sauter de temps en temps — et le défaut est difficile à trouver ensuite.
+
+Suite : [Poser et fixer les câbles](route-and-fasten-cables.md).
+
+
+# Poser et fixer les câbles
+
+Un câble qui pend est arraché dès la première saison. Fixez chaque câble sur toute sa longueur.
+
+## Sur la machine
+
+- **Le long du châssis**, fixé avec des colliers de câblage à intervalles courts.
+- **Loin des pièces mobiles** : chaînes, arbres, roues, bras de socs, vérins de repliage.
+- **Loin des arêtes vives.** Quand un câble doit passer une arête, protégez-le ou déplacez-le.
+- **Du mou à chaque articulation et à chaque point de pliage.** Laissez une boucle assez longue pour tout le mouvement.
+- **Aucun raccord ne porte de poids.** Fixez le câble des deux côtés d’un connecteur, pour que le connecteur ne tire dans aucun sens.
+
+Repliez et dépliez ensuite la machine une fois, levez-la et baissez-la une fois, et surveillez chaque câble. Rien ne doit être tendu, pincé ou frotté.
+
+## Entre le tracteur et le semoir
+
+Le câble de la cabine se raccorde au semoir à l’attelage.
+
+- **Débranchez-le avant de dételer.** Un câble arraché par le tracteur abîme les deux connecteurs.
+- **Bouchez les deux moitiés** quand elles sont séparées. Les bouchons sont dans le kit d’installation.
+
+Suite : montez le moniteur en cabine et faites le contrôle après installation décrit dans son manuel — [Hectare Mini](../mini/check-after-installation.html), [Hectare One](../one/check-after-installation.html), [Hectare 5](../five/check-after-installation.html).
+
+
+# Remplacer un capteur
+
+Dans un kit neuf, chaque capteur a déjà son numéro de rang ; il est sur la petite pastille numérotée de son étiquette. Vous ne donnez un numéro vous-même que pour **remplacer** un capteur : le nouveau prend le numéro de rang de l’ancien.
+
+::: steps
+1. **Déposez l’ancien capteur.** Dévissez ses deux connecteurs, ouvrez les deux colliers de serrage, retirez le tuyau des deux extrémités du capteur.
+
+2. **Branchez le nouveau capteur seul.** Débranchez la ligne des capteurs du câble qui vient de la cabine et branchez uniquement le nouveau capteur. Tous les autres capteurs restent débranchés. Le moniteur peut rester allumé.
+
+3. **Donnez-lui le numéro de rang depuis le moniteur.** Les étapes sont dans le manuel de votre moniteur :
+   [Hectare Mini](../mini/configure-seed-sensor.html) · [Hectare One](../one/configure-seed-sensor.html) · [Hectare 5](../five/configure-seed-sensor.html).
+
+4. **Posez le nouveau capteur** à la place de l’ancien : [tuyau sur les deux extrémités, un collier à chaque bout](mount-the-seed-sensor.md).
+
+5. **Raccordez de nouveau toute la ligne**, le nouveau capteur à sa place : [bien droit, écrou à la main jusqu’à la butée](connect-the-cables.md).
+
+6. Regardez l’écran d’accueil : le rang est de retour à sa place. Écrivez le numéro de rang sur l’étiquette du nouveau capteur.
+:::
+
+> **IMPORTANT**
+>
+> **Un seul capteur sur le câble pendant que vous donnez le numéro.** Avec deux capteurs branchés, l’un ou l’autre peut le prendre — et vous avez alors deux rangs faux au lieu d’un.
+
+
+# Un rang manque à l’écran
+
+Le moniteur affiche chaque capteur comme un rang. Quand un rang est signalé comme non connecté, la cause est presque toujours sur la machine : un raccord, un câble ou la masse. Commencez par ce que vous voyez.
+
+| Ce que vous voyez | Cause la plus probable | Que faire |
+| --- | --- | --- |
+| Un rang n’a pas de connexion | Un raccord de ce capteur est desserré ou mouillé, ou son câble est abîmé | Essayez les deux écrous de ce capteur à la main. Ouvrez les raccords : [propres, secs, bien droits, écrou à fond](connect-the-cables.md). Suivez le câble des yeux : cherchez une coupure ou un endroit écrasé. |
+| Plusieurs rangs voisins n’ont pas de connexion | Un raccord entre eux et le reste de la ligne est ouvert, ou un câble est abîmé à cet endroit | Contrôlez les raccords et le câble aux deux bouts du groupe de rangs manquants, comme ci-dessus. |
+| Aucun rang n’a de connexion | Le câble de la cabine, le raccord de l’attelage ou l’alimentation du moniteur | Le câble d’attelage est-il branché et vissé à fond ? Contrôlez que le câble de la cabine n’est pas abîmé, puis l’alimentation du moniteur. |
+| Des rangs sautent de temps en temps | La terminaison ESD manque ou sa masse est mauvaise, ou un écrou s’est desserré | [Terminaison en place, fil de masse sur le métal nu, boulon serré](end-of-the-line.md). Longez ensuite la ligne et essayez chaque écrou. |
+| Un rang est revenu avec un mauvais numéro après le changement d’un capteur | Le nouveau capteur n’a pas encore de numéro de rang, ou il l’a pris pendant qu’un autre capteur était branché | [Redonnez-lui son numéro](replace-a-seed-sensor.md), ce capteur seul sur le câble. |
+
+La signification d’une alarme à l’écran se trouve dans le manuel de votre moniteur, à la section sur les alarmes.
+
+Si le rang manque toujours, écrivez à **support@agriwelt.com**. Joignez une photo de l’écran, une photo du raccord et le numéro du système indiqué sur votre passeport.

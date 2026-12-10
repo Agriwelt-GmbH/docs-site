@@ -1,4 +1,4 @@
-/* Agriwelt Docs. Source: Work/06-Assets/hectare-docs/tools/site/docs.js */
+/* Agriwelt Docs. Source: Work/07-Agrigate-Help/tools/site/docs.js */
 (function () {
   var d = document, AW = window.AW || { root: '', lang: 'en', product: '' };
   function $(s, r) { return (r || d).querySelector(s); }

@@ -1,0 +1,218 @@
+# Installation on the seeder — Firmware 
+
+# Before you start
+
+This section is about the work on the seeder: fitting the sensors, joining the cables, closing the end of the line and fastening everything. It is the same whichever Agriwelt monitor is in the cab.
+
+What is on the screen — menus, settings, alarms — is in the manual of your monitor.
+
+## Your system passport comes first
+
+Every system is supplied with a **system passport**. It lists the parts in the box and holds the **wiring diagram drawn for your machine**: which cable goes where and in which order the sensors are joined.
+
+The order of the joints is different from machine to machine. This section tells you **how** each joint is made. The passport tells you **which** joint comes next. Keep it with the machine.
+
+## What you need
+
+| From the box | Your own |
+| --- | --- |
+| Seed sensors, one per row | Screwdriver or nut driver for the hose clamps |
+| Cables and the T-splitter, if your diagram shows one | Spanner for the earth bolt |
+| ESD terminator with its earth wire | Wire brush or abrasive paper, to clean the earth point |
+| Installation kit: hose clamps, protective caps | Cable ties |
+|  | Sharp knife, to cut the seed hose |
+
+The connectors need **no tool**. They are tightened by hand.
+
+## Before you touch the machine
+
+Lower the machine or secure it against lowering. Stop the tractor engine and take the key out. Nobody works under a raised, unsecured machine.
+
+## The order of the work
+
+![Seed sensors set into the seed hoses and joined one to the next; the ESD terminator closes the line.](figures/sensor-line)
+
+1. [Fit a sensor on every seed tube](mount-the-seed-sensor.md).
+2. [Join the sensors and cables](connect-the-cables.md) as your wiring diagram shows.
+3. [Close the end of the line](end-of-the-line.md) and earth it to the frame.
+4. [Lay and fasten the cables](route-and-fasten-cables.md).
+5. Mount the monitor in the cab and run the check after installation from its manual: [Hectare Mini](../mini/check-after-installation.html), [Hectare One](../one/check-after-installation.html), [Hectare 5](../five/check-after-installation.html).
+
+
+# Fit a seed sensor on the seed tube
+
+This page is about the **tube sensor**: the sensor that sits in the seed hose of a seed drill. Sensors for precision planters are fitted on the row unit, differently on each make of machine; they are not described here.
+
+Every row gets its own sensor. The sensor sits **in** the seed hose of that row: the hose is cut, the steel tube of the sensor goes in between, and **one hose clamp on each end** holds it. The clamps are in the installation kit.
+
+## Which sensor goes on which row
+
+Every sensor of a kit already has its row number. It is printed on the **small number sticker** on the label of the sensor. Sensor **1** goes on row 1, sensor **2** on row 2, and so on: the monitor shows each sensor under that number.
+
+![The label of a seed sensor with the small sticker that carries its row number.](figures/sensor-label-number)
+
+Lay the sensors out along the machine in the order of their numbers before you fit the first one.
+
+## Fit the sensor
+
+::: steps
+1. **Choose the place** on the seed hose of the row whose number the sensor carries. The sensor and its cables must stay clear of moving parts.
+
+2. **Cut the hose** straight across at that place.
+
+3. **Push one end of the hose onto each end of the steel tube** of the sensor, as far as it goes.
+
+   ![A seed sensor set into the seed hose, one hose clamp on each end.](figures/sensor-on-tube)
+
+4. **Put one hose clamp on each end** and tighten both, until the sensor can no longer be turned or pulled out by hand.
+
+5. Leave the two cable ends of the sensor hanging free. They are joined in the next step.
+:::
+
+Do the same on every row before you start with the cables: it is easier to see how the cable runs when all sensors are in place.
+
+> **IMPORTANT**
+>
+> **A sensor that can turn in the hose pulls on its cables.** Check every clamp once more when all sensors are fitted.
+
+Next: [Join the sensors and cables](connect-the-cables.md).
+
+
+# Join the sensors and cables
+
+Every sensor has two cable ends: one with a **plug**, one with a **socket**. The plug of one sensor goes into the socket of the next. The cables of the kit are joined in the same way. All of them are 5-pin screw connectors, and all are made in the same four moves.
+
+**Which connector goes into which** is drawn in the wiring diagram of your system passport.
+
+## One joint, four moves
+
+The order matters: **arrows first, push second, nut last.** A nut turned before the plug is fully in tightens on nothing — the joint looks closed and is not.
+
+::: steps
+1. **Look inside.** Both halves must be clean and dry. Blow out dust; wipe off water.
+
+2. **Arrow to arrow.** Each half has a small arrow on its body. Hold the two halves in one straight line and turn one of them until the arrows face each other. Only in this position does the plug go in.
+
+   ![Plug and socket held in one straight line, arrow facing arrow, just before they are joined.](figures/joint-open)
+
+3. **Push together to the end — before you touch the nut.** The plug slides in without force. If it does not, the arrows are not in line: do not press, turn and try again.
+
+4. **Now turn the nut by hand until it stops.** It runs easily at first. Near the end you feel it catch and click under your fingers — keep turning until it will not go further. That is enough.
+
+   ![The same joint closed, the nut turned home.](figures/joint-closed)
+:::
+
+> **IMPORTANT**
+>
+> **By hand, but all the way.** A nut that is only half on lets water in, and the shaking of the machine turns it loose. A nut tightened with pliers or a spanner crushes the seal inside. Fingers are the right tool.
+
+## Check each joint
+
+- Try the nut once more with your fingers: it does not move.
+- Pull the two cables gently apart: nothing moves in the joint.
+
+Go along the whole line this way before you fasten the cables.
+
+## A connector that stays free
+
+Any connector that is not joined to anything gets a **protective cap** from the installation kit, screwed on in the same way. An open connector fills with dust and water, and the row behind it fails later.
+
+## After the first day in the field
+
+Walk along the line once and try every nut with your fingers. A nut that was not turned home shows itself after the first hours of work.
+
+> **NOTE**
+>
+> Use the cables supplied with your system. Their length and wire size are chosen for your machine; a cable that only looks the same may be too thin for the line.
+
+Next: [Close the end of the line](end-of-the-line.md).
+
+
+# Close the end of the line and earth it
+
+The sensor line does not end with an open connector. It ends with the **ESD terminator** supplied with your system, and the terminator is earthed to the frame of the machine.
+
+Your wiring diagram shows where the end of the line is.
+
+::: steps
+1. Join the terminator to the last free socket of the line. It is a screw connector like all others: [straight in, nut by hand until it stops](connect-the-cables.md).
+
+   ![The ESD terminator joined to the end of the line. The thin wire with the ring is its earth wire.](figures/terminator-earth)
+
+2. Choose a point on the **frame** near the terminator, with a bolt or a threaded hole. Clean it down to **bare metal**: paint and rust do not conduct.
+
+3. Fasten the ring of the earth wire to that point with a **stainless steel bolt** and tighten it with a spanner.
+
+4. Close every other connector that stays free with a protective cap.
+:::
+
+> **IMPORTANT**
+>
+> **The earth wire is not optional.** Without the terminator, or with its wire on paint or rust, single rows can drop out now and then — and the fault is hard to find later.
+
+Next: [Lay and fasten the cables](route-and-fasten-cables.md).
+
+
+# Lay and fasten the cables
+
+A cable that hangs free is torn off in the first season. Fasten every cable along its whole length.
+
+## On the machine
+
+- **Along the frame**, fastened with cable ties at short intervals.
+- **Away from moving parts**: chains, shafts, wheels, coulter arms, folding cylinders.
+- **Away from sharp edges.** Where a cable has to pass an edge, protect it or move it.
+- **Slack at every hinge and folding point.** Leave a loop long enough for the full movement.
+- **No joint carries weight.** Fasten the cable on both sides of a connector, so that the connector hangs in neither direction.
+
+Then fold and unfold the machine once, lift and lower it once, and watch every cable. Nothing may be stretched, pinched or rubbed.
+
+## Between tractor and seeder
+
+The cable from the cab is joined to the seeder at the hitch.
+
+- **Unplug it before you unhitch.** A cable torn out by the tractor damages both connectors.
+- **Cap both halves** when they are apart. The caps are in the installation kit.
+
+Next: mount the monitor in the cab and run the check after installation from its manual — [Hectare Mini](../mini/check-after-installation.html), [Hectare One](../one/check-after-installation.html), [Hectare 5](../five/check-after-installation.html).
+
+
+# Replace a seed sensor
+
+In a new kit every sensor already has its row number; it is on the small number sticker on its label. You give a number yourself only when you **replace** a sensor: the new one takes the row number of the old one.
+
+::: steps
+1. **Take the old sensor out.** Unscrew its two connectors, open both hose clamps, pull the hose off both ends of the sensor.
+
+2. **Connect the new sensor alone.** Unplug the sensor line from the cable that comes from the cab and plug in only the new sensor. All other sensors stay unplugged. The monitor can stay on.
+
+3. **Give it the row number from the monitor.** The steps are in the manual of your monitor:
+   [Hectare Mini](../mini/configure-seed-sensor.html) · [Hectare One](../one/configure-seed-sensor.html) · [Hectare 5](../five/configure-seed-sensor.html).
+
+4. **Fit the new sensor** in the place of the old one: [hose onto both ends, one hose clamp on each](mount-the-seed-sensor.md).
+
+5. **Join the whole line again**, the new sensor in its place: [straight in, nut by hand until it stops](connect-the-cables.md).
+
+6. Look at the home screen: the row is back in its place. Write the row number on the label of the new sensor.
+:::
+
+> **IMPORTANT**
+>
+> **Only one sensor on the cable while you give the number.** With two connected, either of them may take it — and then two rows are wrong instead of one.
+
+
+# A row is missing on the screen
+
+The monitor shows every sensor as one row. When a row is reported as not connected, the cause is nearly always on the machine: a joint, a cable or the earth. Start with what you can see.
+
+| You see | Most likely | What to do |
+| --- | --- | --- |
+| One row has no connection | A joint of this sensor is loose or wet, or its cable is damaged | Try both nuts of this sensor with your fingers. Open the joints: [clean, dry, straight in, nut home](connect-the-cables.md). Look along the cable for a cut or a crushed spot. |
+| Several rows next to each other have no connection | A joint between them and the rest of the line is open, or a cable there is damaged | Check the joints and the cable at both ends of the missing group, as above. |
+| All rows have no connection | The cable from the cab, the joint at the hitch, or the power of the monitor | Is the hitch cable plugged in and screwed home? Check the cable from the cab for damage, and the power of the monitor. |
+| Rows drop out now and then | The ESD terminator is missing or badly earthed, or a nut has worked loose | [Terminator on, earth wire on bare metal, bolt tight](end-of-the-line.md). Then walk along the line and try every nut. |
+| A row came back with the wrong number after a sensor was changed | The new sensor has no row number yet, or took it while another sensor was connected | [Give it its number again](replace-a-seed-sensor.md), with this sensor alone on the cable. |
+
+What an alarm on the screen means is in the manual of your monitor, in the section on alarms.
+
+If the row is still missing, write to **support@agriwelt.com**. Add a photo of the screen, a photo of the joint, and the system number from your passport.

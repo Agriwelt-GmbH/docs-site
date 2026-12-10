@@ -238,3 +238,14 @@
 - [Buttons on every screen](https://docs.agriwelt.com/en/mini/buttons-and-gestures.md): What each of the seven buttons does with a short and a long press — and where the screen takes touches — on the home screen, in menus, in windows and on every working screen.
 - [Terms used in this manual](https://docs.agriwelt.com/en/mini/terms.md): The words of the Hectare Mini manual in one place — from active field and alarm level to singulation, spacing and tramline rhythm.
 - [Before you contact support](https://docs.agriwelt.com/en/mini/before-you-contact-us.md): What to check, what to write down and which photos to take before you ask for help with a Hectare Mini — and whom to ask first.
+
+## Installation on the seeder
+
+- [Whole manual as one file](https://docs.agriwelt.com/en/install/llms-full.txt)
+- [Before you start](https://docs.agriwelt.com/en/install/before-you-start.md): What this section covers, what you need at the machine, and the order of the work — the same for every Agriwelt monitor.
+- [Fit a seed sensor on the seed tube](https://docs.agriwelt.com/en/install/mount-the-seed-sensor.md): One sensor on every seed tube, each on the row whose number is on its label, set into a cut of the seed hose with one hose clamp on each end, its two cable ends left free for the next step.
+- [Join the sensors and cables](https://docs.agriwelt.com/en/install/connect-the-cables.md): How one screw connector is joined so that it stays tight and dry — straight in, nut by hand until it stops, no tools — and what to do with every connector that stays free.
+- [Close the end of the line and earth it](https://docs.agriwelt.com/en/install/end-of-the-line.md): The ESD terminator goes on the last free socket of the line, and its earth wire goes onto bare metal of the frame — a poor contact here is a common reason for rows dropping out.
+- [Lay and fasten the cables](https://docs.agriwelt.com/en/install/route-and-fasten-cables.md): Where the cables run on the seeder, how they are fastened, and what to leave free at hinges, folding points and the hitch.
+- [Replace a seed sensor](https://docs.agriwelt.com/en/install/replace-a-seed-sensor.md): A new sensor goes in the place of the old one and is given the number of its row from the monitor, while it is the only sensor connected.
+- [A row is missing on the screen](https://docs.agriwelt.com/en/install/a-row-is-missing.md): What to check on the machine when the monitor does not hear one sensor, all sensors, or loses rows now and then.
