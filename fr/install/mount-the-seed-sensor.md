@@ -35,7 +35,7 @@ Les rangs se comptent **de gauche à droite, vu dans le sens d’avancement** 
 
 4. **Mettez un collier de serrage à chaque bout** et serrez les deux, jusqu’à ce que vous ne puissiez plus tourner ni retirer le capteur à la main.
 
-5. Laissez pendre librement les deux bouts de câble du capteur. Ils se raccordent à l’étape suivante.
+5. Laissez pour l’instant libres les deux bouts de câble du capteur. Ils se raccordent à l’étape suivante.
 :::
 
 Faites de même sur chaque rang avant de passer aux câbles : on voit mieux le trajet du câble quand tous les capteurs sont en place.

@@ -35,7 +35,7 @@ Die Reihen werden **von links nach rechts gezählt, in Fahrtrichtung gesehen**: 
 
 4. **An jedem Ende eine Schlauchschelle aufsetzen** und beide anziehen, bis sich der Sensor von Hand weder drehen noch herausziehen lässt.
 
-5. Lassen Sie die beiden Kabelenden des Sensors frei hängen. Sie werden im nächsten Schritt verbunden.
+5. Lassen Sie die beiden Kabelenden des Sensors vorerst frei. Sie werden im nächsten Schritt verbunden.
 :::
 
 Machen Sie das an jeder Reihe, bevor Sie mit den Kabeln beginnen: Den Kabelverlauf sehen Sie leichter, wenn alle Sensoren sitzen.

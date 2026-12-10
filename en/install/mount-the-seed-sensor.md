@@ -35,7 +35,7 @@ Rows are counted **from left to right, seen in the direction of travel**: sensor
 
 4. **Put one hose clamp on each end** and tighten both, until the sensor can no longer be turned or pulled out by hand.
 
-5. Leave the two cable ends of the sensor hanging free. They are joined in the next step.
+5. Leave the two cable ends of the sensor free for now. They are joined in the next step.
 :::
 
 Do the same on every row before you start with the cables: it is easier to see how the cable runs when all sensors are in place.

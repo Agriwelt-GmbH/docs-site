@@ -36,6 +36,14 @@ Die Reihenfolge zählt: **erst Pfeile, dann stecken, zuletzt die Mutter.** Eine 
 >
 > **Von Hand, aber ganz.** Eine Mutter, die nur halb sitzt, lässt Wasser herein, und die Erschütterung der Maschine dreht sie los. Eine Mutter, die mit Zange oder Schraubenschlüssel angezogen wird, quetscht die Dichtung innen. Die Finger sind das richtige Werkzeug.
 
+## Von Sensor zu Sensor
+
+![Von hinten gesehen: Die beiden Kabel eines Sensors kreuzen sich über dem Schlauch, und jede Verbindung liegt oben auf dem Bogen zwischen zwei Schläuchen.](figures/sensor-tails-crossed)
+
+Die beiden Kabel eines Sensors treten nebeneinander aus. **Verbinden Sie ein Kabel nicht mit dem Nachbarn auf seiner eigenen Seite.** Führen Sie es hinter dem Schlauch hinüber zum Nachbarn auf der anderen Seite. Die beiden Kabel eines Sensors kreuzen sich dann direkt über ihm.
+
+So steht das steife Kabel in einem kurzen Bogen von Schlauch zu Schlauch, und die Verbindung liegt **oben auf dem Bogen**. Das Wasser läuft auf beiden Seiten von der Verbindung weg, und nichts hängt durch.
+
 ## Jede Verbindung prüfen
 
 - Prüfen Sie die Mutter noch einmal mit den Fingern: Sie bewegt sich nicht.

@@ -36,6 +36,14 @@ L’ordre compte : **flèches d’abord, enfoncer ensuite, écrou en dernier.*
 >
 > **À la main, mais à fond.** Un écrou à moitié vissé laisse entrer l’eau, et les secousses de la machine le desserrent. Un écrou serré à la pince ou à la clé écrase le joint intérieur. Les doigts suffisent.
 
+## D’un capteur au suivant
+
+![Vu de derrière : les deux câbles d’un capteur se croisent au-dessus du tuyau, et chaque raccord repose en haut de l’arc entre deux tuyaux.](figures/sensor-tails-crossed)
+
+Les deux câbles d’un capteur sortent côte à côte. **Ne raccordez pas un câble au voisin de son propre côté.** Faites-le passer derrière le tuyau, vers le voisin de l’autre côté. Les deux câbles d’un capteur se croisent alors juste au-dessus de lui.
+
+Ainsi le câble, rigide, forme un arc court d’un tuyau à l’autre, et le raccord repose **en haut de l’arc**. L’eau s’écoule des deux côtés en s’éloignant du raccord, et rien ne pend.
+
 ## Contrôlez chaque raccord
 
 - Essayez encore l’écrou à la main : il ne bouge pas.

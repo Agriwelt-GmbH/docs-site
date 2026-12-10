@@ -36,6 +36,14 @@ The order matters: **arrows first, push second, nut last.** A nut turned before 
 >
 > **By hand, but all the way.** A nut that is only half on lets water in, and the shaking of the machine turns it loose. A nut tightened with pliers or a spanner crushes the seal inside. Fingers are the right tool.
 
+## From one sensor to the next
+
+![Seen from behind: the two cables of a sensor cross over the hose, and each joint lies on top of the arc between two hoses.](figures/sensor-tails-crossed)
+
+The two cables of a sensor leave it side by side. **Do not join a cable to the neighbour on its own side.** Lead it across, behind the hose, to the neighbour on the other side. The two cables of a sensor then cross just above it.
+
+Led this way, the stiff cable stands in a short arc from hose to hose, and the joint lies **on top of the arc**. Water runs away from the joint on both sides, and nothing hangs down.
+
 ## Check each joint
 
 - Try the nut once more with your fingers: it does not move.
