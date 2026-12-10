@@ -44,7 +44,7 @@ Les deux courts délais évitent qu'un signal instable ne fasse basculer la vite
 
 Sur une machine **sans capteur de roue**, il n'y a rien vers quoi basculer : le panneau n'affiche aucune vitesse d'avancement jusqu'au retour des satellites. L'alarme n'apparaît pas ; l'icône de satellite rouge et les alarmes des rangs signalent la perte.
 
-**Dans le micrologiciel 2.2.9**, le capteur de roue ne prend le relais que si le récepteur se tait complètement. Si le récepteur répond mais n'a pas de position, la vitesse est 0 alors que la roue tourne, et aucun message n'apparaît — seulement l'icône de satellite rouge.
+**Dans les micrologiciels jusqu'à 2.2.9**, le capteur de roue ne prend le relais que si le récepteur se tait complètement. Si le récepteur répond mais n'a pas de position, la vitesse est 0 alors que la roue tourne, et aucun message n'apparaît — seulement l'icône de satellite rouge.
 
 > **CONSEIL**
 >

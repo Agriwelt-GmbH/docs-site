@@ -44,7 +44,7 @@ Die zwei kurzen Wartezeiten verhindern, dass ein flackerndes Signal die Geschwin
 
 An einer Maschine **ohne Radsensor** gibt es nichts, worauf gewechselt werden kann: Das Panel zeigt keine Fahrgeschwindigkeit, bis die Satelliten zurück sind. Der Alarm erscheint nicht; das rote Satellitensymbol und die Reihenalarme zeigen den Ausfall.
 
-**In Firmware 2.2.9** übernimmt der Radsensor nur, wenn der Empfänger ganz verstummt. Antwortet der Empfänger, hat aber keine Ortung, ist die Geschwindigkeit 0, obwohl sich das Rad dreht, und es erscheint keine Meldung — nur das rote Satellitensymbol.
+**In Firmware bis 2.2.9** übernimmt der Radsensor nur, wenn der Empfänger ganz verstummt. Antwortet der Empfänger, hat aber keine Ortung, ist die Geschwindigkeit 0, obwohl sich das Rad dreht, und es erscheint keine Meldung — nur das rote Satellitensymbol.
 
 > **TIPP**
 >

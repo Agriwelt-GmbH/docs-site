@@ -44,7 +44,7 @@ The two short delays keep a flickering signal from switching the speed back and 
 
 On a machine **without a wheel sensor** there is nothing to change to: the panel shows no travel speed until the satellites return. The alarm is not shown; the red satellite icon and the row alarms tell you.
 
-**In firmware 2.2.9** the wheel sensor takes over only when the receiver falls silent altogether. While the receiver answers but has no fix, the speed is 0 although the wheel turns, and no message is shown — only the red satellite icon.
+**In firmware up to 2.2.9** the wheel sensor takes over only when the receiver falls silent altogether. While the receiver answers but has no fix, the speed is 0 although the wheel turns, and no message is shown — only the red satellite icon.
 
 > **TIP**
 >
