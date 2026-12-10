@@ -40,7 +40,7 @@ Jeder Punkt erfordert wie das Menü selbst die Ebene **„Service“**.
 | **„Behälter“** | Anzahl der Behälterfüllstandsensoren. | 0 … 9 |
 | **„Dosierer“** | Anzahl der Dosierwellensensoren. | 0 … 9 |
 | **„Geschw.“** | Ob es einen Fahrgeschwindigkeitssensor gibt und wo er angeschlossen ist: **„Nein“**; **„Bedienpanel“** – ein Sensor am Panel; **„Eingangsmod.“** – ein Sensor an einem Eingangsmodul; **„Eingangsmodul(2)“** – zwei Sensoren an einem Eingangsmodul. | siehe links |
-| **„GPS“** | Der eingebaute GPS-Empfänger als Geschwindigkeitsquelle: **„Nein“**; **„UBX“** – die normale Einstellung; **„NMEA“** – der Empfänger liefert seine Daten im Format NMEA 0183. Solange er einen gültigen Fix hat, hat GPS Vorrang vor dem Sensor unter **„Geschw.“**; ohne Fix übernimmt der Sensor von selbst. [GPS-Empfang](gps-receiver.md) | siehe links |
+| **„GPS“** | Der eingebaute GPS-Empfänger als Geschwindigkeitsquelle: **„Nein“**; **„UBX“** – die normale Einstellung; **„NMEA“** – der Empfänger liefert seine Daten im Format NMEA 0183. Solange er einen gültigen Fix hat, hat GPS Vorrang vor dem Sensor unter **„Geschw.“**. Was ohne Fix geschieht, hängt von der Firmware-Version ab – [GPS-Empfang](gps-receiver.md#wheel-sensor-and-gps-together) | siehe links |
 | **„Gebläse“** | Anzahl der Gebläsedrehzahlsensoren. | 0 … 2 |
 | **„Drucksensoren“** | Anzahl der Drucksensoren (Unterdruck). | 0 … 3 |
 | **„Arbeitsstell.-Sensor“** | Ob es einen Sensor für Arbeits- und Transportstellung des Geräts gibt. | **„Nein“** / **„Ja“** |

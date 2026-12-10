@@ -40,7 +40,7 @@ Every item needs the **“Service”** level, like the menu itself.
 | **“Hoppers”** | Number of hopper level sensors. | 0 … 9 |
 | **“Dispensers”** | Number of dispenser shaft sensors. | 0 … 9 |
 | **“Speed”** | Whether there is a travel speed sensor and where it is connected: **“No”**; **“Control panel”** — one sensor on the panel; **“Input device”** — one sensor on an input device; **“Input device (2)”** — two sensors on an input device. | see left |
-| **“GPS”** | The built-in GPS receiver as a speed source: **“No”**; **“UBX”** — the normal setting; **“NMEA”** — the receiver delivers its data in the NMEA 0183 format. While it has a valid fix, GPS takes priority over the sensor under **“Speed”**; without a fix the sensor takes over by itself. [GPS reception](gps-receiver.md) | see left |
+| **“GPS”** | The built-in GPS receiver as a speed source: **“No”**; **“UBX”** — the normal setting; **“NMEA”** — the receiver delivers its data in the NMEA 0183 format. While it has a valid fix, GPS takes priority over the sensor under **“Speed”**. What happens without a fix depends on the firmware version — [GPS reception](gps-receiver.md#wheel-sensor-and-gps-together) | see left |
 | **“Fans”** | Number of fan speed sensors. | 0 … 2 |
 | **“Pressure sensors”** | Number of pressure (vacuum) sensors. | 0 … 3 |
 | **“Work position sensor”** | Whether there is a sensor for the working and transport position of the implement. | **“No”** / **“Yes”** |

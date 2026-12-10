@@ -36,7 +36,7 @@ Eine simulierte Geschwindigkeit — **„Simulation,km/h“** des [Geschwindigke
 
 | **Was geschieht** | **Die Geschwindigkeit kommt von** | **Was Sie sehen** |
 | --- | --- | --- |
-| Der Empfänger hat eine gültige Ortung. | GPS | Das Satellitensymbol in Grau oder Gelb. |
+| Der Empfänger hat eine gültige Ortung. | GPS | Das Satellitensymbol mit der Zahl der Satelliten. |
 | 2 Sekunden lang keine Ortung — Störsender, Wald, Halle — oder der Empfänger schweigt. | Radsensor | Das Satellitensymbol ist rot. Während der Aussaat erscheint der Alarm **„Arbeit ohne GPS-Signal!“**, einmal je Ausfall — [Alarme des Geschwindigkeitssensors](alarms-speed-sensor.md#working-without-gps-signal). |
 | Die Ortung hält wieder 3 Sekunden lang. | Wieder GPS | Der Alarm verschwindet von selbst. |
 
@@ -44,7 +44,7 @@ Die zwei kurzen Wartezeiten verhindern, dass ein flackerndes Signal die Geschwin
 
 An einer Maschine **ohne Radsensor** gibt es nichts, worauf gewechselt werden kann: Das Panel zeigt keine Fahrgeschwindigkeit, bis die Satelliten zurück sind. Der Alarm erscheint nicht; das rote Satellitensymbol und die Reihenalarme zeigen den Ausfall.
 
-**In Firmware bis 2.2.9** übernimmt der Radsensor nur, wenn der Empfänger ganz verstummt. Antwortet der Empfänger, hat aber keine Ortung, ist die Geschwindigkeit 0, obwohl sich das Rad dreht, und es erscheint keine Meldung — nur das rote Satellitensymbol.
+**In Firmware 2.2.9** übernimmt der Radsensor nur, wenn der Empfänger ganz verstummt. Antwortet der Empfänger, hat aber keine Ortung, ist die Geschwindigkeit 0, obwohl sich das Rad dreht, und es erscheint keine Meldung — nur das rote Satellitensymbol.
 
 > **TIPP**
 >

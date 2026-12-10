@@ -16,7 +16,7 @@
 
 <script>try{var t=localStorage.getItem('aw-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/docs.css?v=2612110004">
+<link rel="stylesheet" href="../../assets/docs.css?v=2612110011">
 </head>
 <body>
 <header class="top">
@@ -993,7 +993,7 @@
 <tr>
 <td>Le récepteur a une position valide.</td>
 <td>Du GPS</td>
-<td>L'icône de satellite en gris ou en jaune.</td>
+<td>L'icône de satellite avec le nombre de satellites.</td>
 </tr>
 <tr>
 <td>Pas de position pendant 2 secondes de suite — brouillage, forêt, hangar — ou le récepteur se tait.</td>
@@ -1009,7 +1009,7 @@
 </table></div>
 <p>Les deux courts délais évitent qu'un signal instable ne fasse basculer la vitesse sans cesse. La distance et la surface ne sont pas comptées deux fois au changement.</p>
 <p>Sur une machine <strong>sans capteur de roue</strong>, il n'y a rien vers quoi basculer : le panneau n'affiche aucune vitesse d'avancement jusqu'au retour des satellites. L'alarme n'apparaît pas ; l'icône de satellite rouge et les alarmes des rangs signalent la perte.</p>
-<p><strong>Dans les micrologiciels jusqu'à 2.2.9</strong>, le capteur de roue ne prend le relais que si le récepteur se tait complètement. Si le récepteur répond mais n'a pas de position, la vitesse est 0 alors que la roue tourne, et aucun message n'apparaît — seulement l'icône de satellite rouge.</p>
+<p><strong>Dans le micrologiciel 2.2.9</strong>, le capteur de roue ne prend le relais que si le récepteur se tait complètement. Si le récepteur répond mais n'a pas de position, la vitesse est 0 alors que la roue tourne, et aucun message n'apparaît — seulement l'icône de satellite rouge.</p>
 <aside class="co co-tip"><div class="co-h">CONSEIL</div>
 <p>Là où la réception GPS est incertaine — brouillage, parcelles en bordure de forêt —, montez un capteur de roue et activez les deux. Le GPS mesure, le capteur de roue est la réserve, et le semis ne s'arrête pas.</p>
 </aside>
@@ -2550,7 +2550,7 @@
 </tr>
 <tr>
 <td><strong>« GPS »</strong></td>
-<td>Le récepteur GPS intégré comme source de vitesse : <strong>« No »</strong> ; <strong>« UBX »</strong> — le réglage normal ; <strong>« NMEA »</strong> — le récepteur fournit ses données au format NMEA 0183. Tant qu'il a un fix valide, le GPS est prioritaire sur le capteur de <strong>« Speed »</strong> ; sans fix, le capteur reprend de lui-même. <a href="#gps-receiver">Réception GPS</a></td>
+<td>Le récepteur GPS intégré comme source de vitesse : <strong>« No »</strong> ; <strong>« UBX »</strong> — le réglage normal ; <strong>« NMEA »</strong> — le récepteur fournit ses données au format NMEA 0183. Tant qu'il a un fix valide, le GPS est prioritaire sur le capteur de <strong>« Speed »</strong>. Ce qui se passe sans fix dépend de la version du micrologiciel — <a href="#wheel-sensor-and-gps-together">Réception GPS</a></td>
 <td>voir à gauche</td>
 </tr>
 <tr>
@@ -5114,7 +5114,7 @@
  </div>
 </div>
 <script>window.AW={root:"../../",lang:"fr",product:"mini",names:{"one": "Hectare One", "five": "Hectare 5", "mini": "Hectare Mini", "agrigate": "Agrigate", "install": "Montage du système sur le semoir"}};</script>
-<script src="../../assets/search-fr.js?v=2612110004" defer></script>
-<script src="../../assets/docs.js?v=2612110004" defer></script>
+<script src="../../assets/search-fr.js?v=2612110011" defer></script>
+<script src="../../assets/docs.js?v=2612110011" defer></script>
 </body>
 </html>

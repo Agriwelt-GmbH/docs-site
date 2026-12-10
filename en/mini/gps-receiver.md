@@ -36,7 +36,7 @@ A simulated speed — **“Imitation, km/h”** of the [speed sensor](speed-sens
 
 | **What happens** | **The speed comes from** | **What you see** |
 | --- | --- | --- |
-| The receiver has a valid fix. | GPS | The satellite icon in grey or yellow. |
+| The receiver has a valid fix. | GPS | The satellite icon with the number of satellites. |
 | No fix for 2 seconds in a row — jamming, forest, a shed — or the receiver is silent. | The wheel sensor | The satellite icon is red. While seeding, the alarm **“Working without GPS signal!”** appears once for each loss — [Speed sensor alarms](alarms-speed-sensor.md#working-without-gps-signal). |
 | The fix holds again for 3 seconds in a row. | GPS again | The alarm goes by itself. |
 
@@ -44,7 +44,7 @@ The two short delays keep a flickering signal from switching the speed back and 
 
 On a machine **without a wheel sensor** there is nothing to change to: the panel shows no travel speed until the satellites return. The alarm is not shown; the red satellite icon and the row alarms tell you.
 
-**In firmware up to 2.2.9** the wheel sensor takes over only when the receiver falls silent altogether. While the receiver answers but has no fix, the speed is 0 although the wheel turns, and no message is shown — only the red satellite icon.
+**In firmware 2.2.9** the wheel sensor takes over only when the receiver falls silent altogether. While the receiver answers but has no fix, the speed is 0 although the wheel turns, and no message is shown — only the red satellite icon.
 
 > **TIP**
 >

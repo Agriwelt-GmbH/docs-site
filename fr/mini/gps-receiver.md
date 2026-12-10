@@ -36,7 +36,7 @@ Une vitesse simulée — **« Imitation, km/h »** du [capteur de vitesse](spe
 
 | **Ce qui se passe** | **La vitesse vient** | **Ce que vous voyez** |
 | --- | --- | --- |
-| Le récepteur a une position valide. | Du GPS | L'icône de satellite en gris ou en jaune. |
+| Le récepteur a une position valide. | Du GPS | L'icône de satellite avec le nombre de satellites. |
 | Pas de position pendant 2 secondes de suite — brouillage, forêt, hangar — ou le récepteur se tait. | Du capteur de roue | L'icône de satellite est rouge. Pendant le semis, l'alarme **« Travail sans signal GPS! »** apparaît une fois par perte — [Alarmes du capteur de vitesse](alarms-speed-sensor.md#working-without-gps-signal). |
 | La position tient de nouveau 3 secondes de suite. | De nouveau du GPS | L'alarme disparaît d'elle-même. |
 
@@ -44,7 +44,7 @@ Les deux courts délais évitent qu'un signal instable ne fasse basculer la vite
 
 Sur une machine **sans capteur de roue**, il n'y a rien vers quoi basculer : le panneau n'affiche aucune vitesse d'avancement jusqu'au retour des satellites. L'alarme n'apparaît pas ; l'icône de satellite rouge et les alarmes des rangs signalent la perte.
 
-**Dans les micrologiciels jusqu'à 2.2.9**, le capteur de roue ne prend le relais que si le récepteur se tait complètement. Si le récepteur répond mais n'a pas de position, la vitesse est 0 alors que la roue tourne, et aucun message n'apparaît — seulement l'icône de satellite rouge.
+**Dans le micrologiciel 2.2.9**, le capteur de roue ne prend le relais que si le récepteur se tait complètement. Si le récepteur répond mais n'a pas de position, la vitesse est 0 alors que la roue tourne, et aucun message n'apparaît — seulement l'icône de satellite rouge.
 
 > **CONSEIL**
 >

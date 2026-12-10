@@ -619,7 +619,7 @@ Eine simulierte Geschwindigkeit — **„Simulation,km/h“** des [Geschwindigke
 
 | **Was geschieht** | **Die Geschwindigkeit kommt von** | **Was Sie sehen** |
 | --- | --- | --- |
-| Der Empfänger hat eine gültige Ortung. | GPS | Das Satellitensymbol in Grau oder Gelb. |
+| Der Empfänger hat eine gültige Ortung. | GPS | Das Satellitensymbol mit der Zahl der Satelliten. |
 | 2 Sekunden lang keine Ortung — Störsender, Wald, Halle — oder der Empfänger schweigt. | Radsensor | Das Satellitensymbol ist rot. Während der Aussaat erscheint der Alarm **„Arbeit ohne GPS-Signal!“**, einmal je Ausfall — [Alarme des Geschwindigkeitssensors](alarms-speed-sensor.md#working-without-gps-signal). |
 | Die Ortung hält wieder 3 Sekunden lang. | Wieder GPS | Der Alarm verschwindet von selbst. |
 
@@ -627,7 +627,7 @@ Die zwei kurzen Wartezeiten verhindern, dass ein flackerndes Signal die Geschwin
 
 An einer Maschine **ohne Radsensor** gibt es nichts, worauf gewechselt werden kann: Das Panel zeigt keine Fahrgeschwindigkeit, bis die Satelliten zurück sind. Der Alarm erscheint nicht; das rote Satellitensymbol und die Reihenalarme zeigen den Ausfall.
 
-**In Firmware bis 2.2.9** übernimmt der Radsensor nur, wenn der Empfänger ganz verstummt. Antwortet der Empfänger, hat aber keine Ortung, ist die Geschwindigkeit 0, obwohl sich das Rad dreht, und es erscheint keine Meldung — nur das rote Satellitensymbol.
+**In Firmware 2.2.9** übernimmt der Radsensor nur, wenn der Empfänger ganz verstummt. Antwortet der Empfänger, hat aber keine Ortung, ist die Geschwindigkeit 0, obwohl sich das Rad dreht, und es erscheint keine Meldung — nur das rote Satellitensymbol.
 
 > **TIPP**
 >
@@ -1746,7 +1746,7 @@ Jeder Punkt erfordert wie das Menü selbst die Ebene **„Service“**.
 | **„Behälter“** | Anzahl der Behälterfüllstandsensoren. | 0 … 9 |
 | **„Dosierer“** | Anzahl der Dosierwellensensoren. | 0 … 9 |
 | **„Geschw.“** | Ob es einen Fahrgeschwindigkeitssensor gibt und wo er angeschlossen ist: **„Nein“**; **„Bedienpanel“** – ein Sensor am Panel; **„Eingangsmod.“** – ein Sensor an einem Eingangsmodul; **„Eingangsmodul(2)“** – zwei Sensoren an einem Eingangsmodul. | siehe links |
-| **„GPS“** | Der eingebaute GPS-Empfänger als Geschwindigkeitsquelle: **„Nein“**; **„UBX“** – die normale Einstellung; **„NMEA“** – der Empfänger liefert seine Daten im Format NMEA 0183. Solange er einen gültigen Fix hat, hat GPS Vorrang vor dem Sensor unter **„Geschw.“**; ohne Fix übernimmt der Sensor von selbst. [GPS-Empfang](gps-receiver.md) | siehe links |
+| **„GPS“** | Der eingebaute GPS-Empfänger als Geschwindigkeitsquelle: **„Nein“**; **„UBX“** – die normale Einstellung; **„NMEA“** – der Empfänger liefert seine Daten im Format NMEA 0183. Solange er einen gültigen Fix hat, hat GPS Vorrang vor dem Sensor unter **„Geschw.“**. Was ohne Fix geschieht, hängt von der Firmware-Version ab – [GPS-Empfang](gps-receiver.md#wheel-sensor-and-gps-together) | siehe links |
 | **„Gebläse“** | Anzahl der Gebläsedrehzahlsensoren. | 0 … 2 |
 | **„Drucksensoren“** | Anzahl der Drucksensoren (Unterdruck). | 0 … 3 |
 | **„Arbeitsstell.-Sensor“** | Ob es einen Sensor für Arbeits- und Transportstellung des Geräts gibt. | **„Nein“** / **„Ja“** |

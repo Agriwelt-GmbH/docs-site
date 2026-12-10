@@ -40,7 +40,7 @@ Chaque rubrique exige le niveau **« Service »**, comme le menu lui-même.
 | **« Hoppers »** | Nombre de capteurs de niveau de trémie. | 0 … 9 |
 | **« Dispensers »** | Nombre de capteurs d'arbre de doseur. | 0 … 9 |
 | **« Speed »** | Présence d'un capteur de vitesse d'avancement et lieu de son raccordement : **« No »** ; **« Control panel »** — un capteur sur le boîtier ; **« Input device »** — un capteur sur un module d'entrée ; **« Input device (2) »** — deux capteurs sur un module d'entrée. | voir à gauche |
-| **« GPS »** | Le récepteur GPS intégré comme source de vitesse : **« No »** ; **« UBX »** — le réglage normal ; **« NMEA »** — le récepteur fournit ses données au format NMEA 0183. Tant qu'il a un fix valide, le GPS est prioritaire sur le capteur de **« Speed »** ; sans fix, le capteur reprend de lui-même. [Réception GPS](gps-receiver.md) | voir à gauche |
+| **« GPS »** | Le récepteur GPS intégré comme source de vitesse : **« No »** ; **« UBX »** — le réglage normal ; **« NMEA »** — le récepteur fournit ses données au format NMEA 0183. Tant qu'il a un fix valide, le GPS est prioritaire sur le capteur de **« Speed »**. Ce qui se passe sans fix dépend de la version du micrologiciel — [Réception GPS](gps-receiver.md#wheel-sensor-and-gps-together) | voir à gauche |
 | **« Fans »** | Nombre de capteurs de vitesse de turbine. | 0 … 2 |
 | **« Pressure sensors »** | Nombre de capteurs de pression (dépression). | 0 … 3 |
 | **« Work position sensor »** | Présence d'un capteur de position de travail et de transport de l'outil. | **« No »** / **« Yes »** |
