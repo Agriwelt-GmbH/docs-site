@@ -29,7 +29,7 @@ Les rangs se comptent **de gauche à droite, vu dans le sens d’avancement** 
 
 2. **Coupez le tuyau** bien droit à cet endroit.
 
-3. **Enfilez un bout du tuyau sur chaque extrémité du tube en acier** du capteur, jusqu’au fond.
+3. **Enfilez un bout du tuyau sur chaque extrémité du tube en acier** du capteur, jusqu’au fond. Tournez le capteur pour que **ses câbles pointent vers le haut**.
 
    ![Un capteur de graines monté dans le tuyau de descente, un collier de serrage à chaque bout.](figures/sensor-on-tube)
 
@@ -39,6 +39,10 @@ Les rangs se comptent **de gauche à droite, vu dans le sens d’avancement** 
 :::
 
 Faites de même sur chaque rang avant de passer aux câbles : on voit mieux le trajet du câble quand tous les capteurs sont en place.
+
+> **CONSEIL**
+>
+> **Câbles vers le haut, connecteurs au sec.** Le capteur fonctionne de la même façon câbles vers le haut ou vers le bas. Câbles vers le haut, l’eau s’écoule en s’éloignant des connecteurs, et ils durent plus longtemps. S’il n’y a pas de place au-dessus du capteur, les câbles peuvent pointer vers le bas.
 
 > **IMPORTANT**
 >

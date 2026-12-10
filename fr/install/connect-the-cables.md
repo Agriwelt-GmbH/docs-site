@@ -40,6 +40,7 @@ L’ordre compte : **flèches d’abord, enfoncer ensuite, écrou en dernier.*
 
 - Essayez encore l’écrou à la main : il ne bouge pas.
 - Tirez doucement sur les deux câbles pour les écarter : rien ne bouge dans le raccord.
+- Regardez où se trouve le raccord : il n’est **jamais le point le plus bas de son câble**. L’eau doit s’écouler en s’éloignant du raccord, pas vers lui.
 
 Faites ainsi toute la ligne avant de fixer les câbles.
 

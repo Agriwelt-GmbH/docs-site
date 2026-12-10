@@ -29,7 +29,7 @@ Die Reihen werden **von links nach rechts gezählt, in Fahrtrichtung gesehen**: 
 
 2. **Schlauch durchschneiden**, gerade, an dieser Stelle.
 
-3. **Je ein Schlauchende auf jedes Ende des Stahlrohrs** des Sensors schieben, bis zum Anschlag.
+3. **Je ein Schlauchende auf jedes Ende des Stahlrohrs** des Sensors schieben, bis zum Anschlag. Den Sensor so drehen, dass **seine Kabel nach oben zeigen**.
 
    ![Ein Kornsensor im Saatschlauch, eine Schlauchschelle an jedem Ende.](figures/sensor-on-tube)
 
@@ -39,6 +39,10 @@ Die Reihen werden **von links nach rechts gezählt, in Fahrtrichtung gesehen**: 
 :::
 
 Machen Sie das an jeder Reihe, bevor Sie mit den Kabeln beginnen: Den Kabelverlauf sehen Sie leichter, wenn alle Sensoren sitzen.
+
+> **TIPP**
+>
+> **Kabel nach oben halten die Steckverbinder trocken.** Der Sensor arbeitet mit den Kabeln nach oben genauso wie nach unten. Zeigen die Kabel nach oben, läuft das Wasser von den Steckverbindern weg, und sie halten länger. Wo über dem Sensor kein Platz ist, dürfen die Kabel nach unten zeigen.
 
 > **WICHTIG**
 >

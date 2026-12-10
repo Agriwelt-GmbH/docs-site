@@ -26,7 +26,9 @@ Die Steckverbinder brauchen **kein Werkzeug**. Sie werden von Hand festgezogen.
 
 ## Bevor Sie an die Maschine gehen
 
-Senken Sie die Maschine ab oder sichern Sie sie gegen Absenken. Stellen Sie den Traktormotor ab und ziehen Sie den Schlüssel. Niemand arbeitet unter einer angehobenen, ungesicherten Maschine.
+> **WARNUNG**
+>
+> **Zuerst die Maschine sichern.** Senken Sie die Maschine ab oder sichern Sie sie gegen Absenken. Stellen Sie den Traktormotor ab und ziehen Sie den Schlüssel. Niemand arbeitet unter einer angehobenen, ungesicherten Maschine.
 
 ## Reihenfolge der Arbeit
 
@@ -60,7 +62,7 @@ Die Reihen werden **von links nach rechts gezählt, in Fahrtrichtung gesehen**: 
 
 2. **Schlauch durchschneiden**, gerade, an dieser Stelle.
 
-3. **Je ein Schlauchende auf jedes Ende des Stahlrohrs** des Sensors schieben, bis zum Anschlag.
+3. **Je ein Schlauchende auf jedes Ende des Stahlrohrs** des Sensors schieben, bis zum Anschlag. Den Sensor so drehen, dass **seine Kabel nach oben zeigen**.
 
    ![Ein Kornsensor im Saatschlauch, eine Schlauchschelle an jedem Ende.](figures/sensor-on-tube)
 
@@ -70,6 +72,10 @@ Die Reihen werden **von links nach rechts gezählt, in Fahrtrichtung gesehen**: 
 :::
 
 Machen Sie das an jeder Reihe, bevor Sie mit den Kabeln beginnen: Den Kabelverlauf sehen Sie leichter, wenn alle Sensoren sitzen.
+
+> **TIPP**
+>
+> **Kabel nach oben halten die Steckverbinder trocken.** Der Sensor arbeitet mit den Kabeln nach oben genauso wie nach unten. Zeigen die Kabel nach oben, läuft das Wasser von den Steckverbindern weg, und sie halten länger. Wo über dem Sensor kein Platz ist, dürfen die Kabel nach unten zeigen.
 
 > **WICHTIG**
 >
@@ -110,6 +116,7 @@ Die Reihenfolge zählt: **erst Pfeile, dann stecken, zuletzt die Mutter.** Eine 
 
 - Prüfen Sie die Mutter noch einmal mit den Fingern: Sie bewegt sich nicht.
 - Ziehen Sie die beiden Kabel leicht auseinander: In der Verbindung bewegt sich nichts.
+- Sehen Sie, wo die Verbindung liegt: Sie ist **nie der tiefste Punkt ihres Kabels**. Wasser muss von einer Verbindung weglaufen, nicht zu ihr hin.
 
 Gehen Sie so die ganze Leitung ab, bevor Sie die Kabel befestigen.
 

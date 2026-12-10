@@ -34,7 +34,9 @@ Die Steckverbinder brauchen **kein Werkzeug**. Sie werden von Hand festgezogen.
 
 ## Bevor Sie an die Maschine gehen
 
-Senken Sie die Maschine ab oder sichern Sie sie gegen Absenken. Stellen Sie den Traktormotor ab und ziehen Sie den Schlüssel. Niemand arbeitet unter einer angehobenen, ungesicherten Maschine.
+> **WARNUNG**
+>
+> **Zuerst die Maschine sichern.** Senken Sie die Maschine ab oder sichern Sie sie gegen Absenken. Stellen Sie den Traktormotor ab und ziehen Sie den Schlüssel. Niemand arbeitet unter einer angehobenen, ungesicherten Maschine.
 
 ## Reihenfolge der Arbeit
 

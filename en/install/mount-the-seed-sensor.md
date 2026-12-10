@@ -29,7 +29,7 @@ Rows are counted **from left to right, seen in the direction of travel**: sensor
 
 2. **Cut the hose** straight across at that place.
 
-3. **Push one end of the hose onto each end of the steel tube** of the sensor, as far as it goes.
+3. **Push one end of the hose onto each end of the steel tube** of the sensor, as far as it goes. Turn the sensor so that **its cables point up**.
 
    ![A seed sensor set into the seed hose, one hose clamp on each end.](figures/sensor-on-tube)
 
@@ -39,6 +39,10 @@ Rows are counted **from left to right, seen in the direction of travel**: sensor
 :::
 
 Do the same on every row before you start with the cables: it is easier to see how the cable runs when all sensors are in place.
+
+> **TIP**
+>
+> **Cables up keep the connectors dry.** The sensor works the same with its cables up or down. With the cables up, water runs away from the connectors, and they last longer. Where there is no room above the sensor, cables down are allowed.
 
 > **IMPORTANT**
 >

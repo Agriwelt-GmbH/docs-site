@@ -34,7 +34,9 @@ Les connecteurs ne demandent **aucun outil**. Ils se serrent à la main.
 
 ## Avant de toucher la machine
 
-Posez la machine au sol ou bloquez-la contre toute descente. Coupez le moteur du tracteur et retirez la clé. Personne ne travaille sous une machine levée et non bloquée.
+> **AVERTISSEMENT**
+>
+> **Sécurisez d’abord la machine.** Posez la machine au sol ou bloquez-la contre toute descente. Coupez le moteur du tracteur et retirez la clé. Personne ne travaille sous une machine levée et non bloquée.
 
 ## L’ordre du travail
 

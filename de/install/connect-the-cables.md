@@ -40,6 +40,7 @@ Die Reihenfolge zählt: **erst Pfeile, dann stecken, zuletzt die Mutter.** Eine 
 
 - Prüfen Sie die Mutter noch einmal mit den Fingern: Sie bewegt sich nicht.
 - Ziehen Sie die beiden Kabel leicht auseinander: In der Verbindung bewegt sich nichts.
+- Sehen Sie, wo die Verbindung liegt: Sie ist **nie der tiefste Punkt ihres Kabels**. Wasser muss von einer Verbindung weglaufen, nicht zu ihr hin.
 
 Gehen Sie so die ganze Leitung ab, bevor Sie die Kabel befestigen.
 

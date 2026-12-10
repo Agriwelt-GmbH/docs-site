@@ -34,7 +34,9 @@ The connectors need **no tool**. They are tightened by hand.
 
 ## Before you touch the machine
 
-Lower the machine or secure it against lowering. Stop the tractor engine and take the key out. Nobody works under a raised, unsecured machine.
+> **WARNING**
+>
+> **Secure the machine first.** Lower the machine or secure it against lowering. Stop the tractor engine and take the key out. Nobody works under a raised, unsecured machine.
 
 ## The order of the work
 

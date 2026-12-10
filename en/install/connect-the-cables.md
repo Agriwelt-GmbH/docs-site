@@ -40,6 +40,7 @@ The order matters: **arrows first, push second, nut last.** A nut turned before 
 
 - Try the nut once more with your fingers: it does not move.
 - Pull the two cables gently apart: nothing moves in the joint.
+- Look where the joint lies: it is **never the lowest point of its cable**. Water must run away from a joint, not towards it.
 
 Go along the whole line this way before you fasten the cables.
 
