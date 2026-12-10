@@ -88,6 +88,6 @@ Tap the screen with **two fingers**.
 | **“Save to SD-card”** | Writes one field, or all of them, to the memory card. Shown while a card is ready. |
 | **“Zero statistics”** | Erases the statistics of the field. At the Operator level the panel asks for the PIN of a higher level first; above Operator it asks **“Are you sure?”**. |
 
-> **IMPORTANT**
+> **CAUTION**
 >
 > **The statistics are also erased by something else.** Changing the seeding control mode to or from “Precise”, or changing **“Width, cm”**, asks for confirmation and, if you confirm, **erases the statistics of every field**. Save what you need to the memory card first.

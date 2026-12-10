@@ -28,7 +28,7 @@ Un **long glissement vers la gauche** — un doigt, sur plus d'un tiers de l'éc
 
 Sans moteurs ni actionneurs de jalonnage dans le profil, il n'y a pas d'écran Motors et Statistics ramène directement à l'écran d'accueil.
 
-> **IMPORTANT**
+> **REMARQUE**
 >
 > **Table et Statistics n'ont pas de retour en arrière.** Un glissement vers la droite n'y fait rien, pas plus qu'un toucher à trois doigts. Pour revenir à l'écran d'accueil, continuez à glisser vers la gauche : de Table, par Statistics (et Motors), jusqu'à l'écran d'accueil.
 

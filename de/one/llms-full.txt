@@ -123,7 +123,7 @@ Das Panel ist nicht nur eine Anzeige. Die Elektromotoren der Dosierer, die Flüs
 
 **Bevor Sie sich dem Gerät nähern,** halten Sie die Maschine an, schalten Sie die Zündung des Traktors aus und nehmen Sie den Schlüssel mit. Verlassen Sie sich nicht auf die Anzeige des Panels: Ein Gerät, dessen Überwachung ausgeschaltet wurde, meldet nichts über seinen Zustand.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Oberhalb der Zugriffsebene „Fahrer“ zeigt das Panel keine Alarmmeldungen an.** Ein verstopftes Saatrohr, ein leerer Behälter oder eine ausgefallene Sektion werden nicht gemeldet. Stellen Sie die Zugriffsebene vor der Arbeit auf **„Fahrer“** zurück oder schalten Sie das Panel aus und wieder ein. Siehe [Zugriffsebenen](access-levels.md).
 
@@ -296,7 +296,7 @@ Ein Alarmfenster sagt, **was geschehen ist**, **an welcher Art von Gerät** und 
 
 Die übrigen sechs Tasten sind dunkel und bewirken nichts, solange ein Alarmfenster offen ist.
 
-> **WICHTIG**
+> **HINWEIS**
 >
 > **Das Schließen des Fensters beendet den Ton, nicht die Störung.** Alarme kommen einzeln und werden einzeln geschlossen. Was jeder Alarm bedeutet, steht unter [So arbeiten Alarme](how-alarms-work.md).
 
@@ -327,7 +327,7 @@ Ihre Maschine hat möglicherweise nicht jeden Schritt — überspringen Sie, was
 
 Die Schritte 1 und 2 liegen nicht auf derselben Ebene. **„Sämaschinen-Parameter“** und die Geschwindigkeitskalibrierung darunter gehören zur Ebene **„Agronom“**; die Massekalibrierungen in den Kontextmenüs zur Ebene **„Fahrer“**. Üblicher Ablauf: die Ebene auf „Agronom“ anheben ([Ebene „Agronom“ freischalten](enable-agronomist-level.md)), Schritt 1 ausführen, auf „Fahrer“ zurückgehen, den Rest erledigen.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Schritt 8 ist der, der einen Arbeitstag ruiniert.** Ab der Ebene „Agronom“ unterdrückt das Panel **jeden Alarm bis auf einen**: Ein verstopftes Saatrohr wird nicht gemeldet. Der eine, der noch durchkommt, ist **„Benutzer ist Agronom! Alarme nicht sichtbar!“** — **einmal** ausgelöst, wenn auf dieser Ebene die Aussaat beginnt. Die Rückkehr auf „Fahrer“ löst die unterdrückten Alarme wieder aus. Prüfen Sie die Ebene vor jedem Start, nicht einmal pro Saison.
 
@@ -579,7 +579,7 @@ Reihen unter der Linie werden absichtlich nicht überwacht: Das Panel weigert si
 
 Ob die Maschine überhaupt sät, entscheidet das Panel anhand des **Anteils der säenden Reihen** — eine Sensoreinstellung, ab Werk 20 %. Am Vorgewende fallen die Reihen aus der Überwachung; beim nächsten Durchgang kommen sie zurück, mit oder ohne Arbeitsstellungssensor. Das Panel meldet es mit Ton: **drei kurze Signale**, wenn die Aussaat aufhört, **ein kurzes Signal**, wenn sie wieder beginnt.
 
-> **WICHTIG**
+> **HINWEIS**
 >
 > **Lesen Sie die Säulen gegen die Linie, nicht gegeneinander.** Über der Linie arbeitet die Sektion. Unten an der Linie arbeitet sie nicht — ganz gleich, was die Nachbarn tun.
 
@@ -704,7 +704,7 @@ Fast jede Anzeige folgt derselben Regel. Lernen Sie sie einmal, und Sie können 
 | Symbol im Wechsel mit einem roten **?** | Ein Gerät der falschen Art antwortet an seiner Stelle. Der Wert wird als **????** angezeigt. |
 | ![](figures/icons/work-blocked.png){height=32px} **Gelbes** Symbol | Keine Störung. Ein Zustand, den Sie gewählt haben oder der Ihre Aufmerksamkeit verlangt: Gerät angehoben, Spuranzeiger oben, Zündung aus, Ausbringung von Hand gesperrt. |
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Eine ausgeschaltete Anzeige ist keine ruhige — sie ist eine blinde.** Weiß mit **!!!!** bedeutet, dass das Panel dieses Gerät überhaupt nicht überwacht. Es wird nichts über das Gerät gemeldet, so falsch es auch läuft.
 
@@ -790,7 +790,7 @@ Die Sensoren des Motors, der das Gebläse antreibt.
 | Kraftstoffstand | Normal | **Rot:** Im Tank ist nur noch wenig Kraftstoff. |
 | Luftfilter | Normal | **Rot:** Der Luftfilter ist verstopft; reinigen oder ersetzen Sie ihn. |
 
-> **WICHTIG**
+> **HINWEIS**
 >
 > **Öldruck und Batterieladung werden nur bei eingeschalteter Zündung überwacht.** Bei ausgeschalteter Zündung werden ihre Störungen nicht gemeldet. Siehe [Alarme von Traktor und Motor](alarms-tractor.md).
 
@@ -1159,7 +1159,7 @@ Drücken Sie **„MENU“** oder tippen Sie mit zwei Fingern.
 | **„Auf SD-Karte sichern“** | Schreibt ein Feld oder alle auf die Speicherkarte. Wird angezeigt, solange eine Karte im Steckplatz steckt. |
 | **„Statistik zurücksetzen“** | Löscht die Statistik. |
 
-> **WICHTIG**
+> **VORSICHT**
 >
 > **Die Statistik wird auch durch etwas anderes gelöscht.** Wenn Sie den Überwachungsmodus der Aussaat zwischen „Einzelkorn“ und den anderen wechseln, wird eine Bestätigung verlangt und, wenn Sie bestätigen, die **Statistik jedes Feldes gelöscht**. Speichern Sie vorher auf die Speicherkarte, was Sie brauchen.
 
@@ -1269,7 +1269,7 @@ Die Handsperre hält **die gesamte Produktausbringung** an: Die Dosiermotoren un
 
 Auf dem zweiten Startbildschirm funktioniert dasselbe mit **„HOME“** oder durch Berühren und Halten der Hand.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Die Sperre wird nur auf dem Bildschirm angezeigt.** Suchen Sie die gelbe Hand, bevor Sie einen Durchgang beginnen. Eine gesperrte Maschine fährt ein ganzes Feld und sät nichts.
 
@@ -1334,7 +1334,7 @@ Ein Sensor **außerhalb der Überwachung** wird nicht überwacht: Das Panel lös
 
 Gehen Sie ebenso vor und wählen Sie **„Überwachung ein“**. Das Panel fragt **„Überwachung wirklich einschalten?“**; bestätigen Sie mit **„Ja“**. Ein Kornsensor, der wieder in die Überwachung genommen wurde, zeigt einige Sekunden lang ein gelbes **?**, während er seine Einstellungen erhält.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Ein ausgeschalteter Sensor ist blind, nicht ruhig.** Es wird nichts über ihn gemeldet, so falsch er auch läuft.
 
@@ -1363,7 +1363,7 @@ Der Bildschirm Tabelle zählt von dem Moment an weiter, in dem seine Werte zulet
 
 **Nur die Zähler des Bildschirms Tabelle werden zurückgesetzt.** Die [Feldstatistik](statistics-screen.md) wird nicht angetastet; sie wird mit **„Statistik zurücksetzen“** im Menü des Bildschirms Statistik gelöscht.
 
-> **WICHTIG**
+> **VORSICHT**
 >
 > **Das Zurücksetzen lässt sich nicht rückgängig machen.** Tun Sie es, wenn Sie etwas Neues beginnen, nicht um den Bildschirm aufzuräumen.
 
@@ -1629,7 +1629,7 @@ Die Ebene wird im Menü **„Einstellungen“** beim Punkt **„Benutzer“** ge
 
 Die PIN ist für jedes Panel eine andere. Sie steht im Gerätepass, oder Sie erfragen sie beim Service-Support.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Auf den Ebenen „Agronom“ und „Service“ werden keine Alarmfenster angezeigt.** Das Panel weist in einem roten Fenster darauf hin – siehe [Benutzer ist Agronom](alarms-access-level.md). Kehren Sie vor der Arbeit auf **„Fahrer“** zurück – oder schalten Sie das Panel aus und wieder ein.
 
@@ -1664,7 +1664,7 @@ Sie brauchen die PIN dieses Panels. Sie ist für jedes Panel eine andere; Sie st
 5. Das Menü **„Einstellungen“** erscheint wieder, nun mit den Punkten der neuen Ebene – zum Beispiel **„Sämaschinen-Parameter“**. Drücken Sie **„BACK“**, um es zu verlassen.
 :::
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Auf den Ebenen „Agronom“ und „Service“ werden keine Alarmfenster angezeigt.** Kehren Sie nach der Arbeit auf **„Fahrer“** zurück: Wiederholen Sie die Schritte 1–3, wählen Sie mit **„MINUS“** den Wert **„Fahrer“** und drücken Sie **„MENU“** – nach unten wird keine PIN abgefragt. Auch Aus- und Einschalten des Panels bewirkt dasselbe.
 
@@ -1802,7 +1802,7 @@ Das Menü **„Einstellungen“** enthält die Einstellungen des Panels selbst. 
 Das Menü **„Einstellungen“** einer Drillmaschine mit Geschwindigkeitssensor auf der Ebene **„Agronom“**.
 :::
 
-> **WICHTIG**
+> **HINWEIS**
 >
 > **Das Menü hat nicht immer dieselben Punkte.** Die Zugriffsebene, die Maschine im Profil und der Darstellungsmodus der Diagramme verändern es. Fehlt ein hier genannter Punkt, prüfen Sie zuerst diese drei, bevor Sie nach einer Störung suchen.
 
@@ -1882,7 +1882,7 @@ Je drei Modi:
 | **„Hybrid“** | Körner pro Meter | Drillmaschinen – empfohlen |
 | **„Einzelkorn“** | Körner pro Meter, mit gezählten Fehlstellen und Doppeln | Einzelkornsämaschinen |
 
-> **WICHTIG**
+> **VORSICHT**
 >
 > **Der Wechsel zwischen „Einzelkorn“ und den beiden anderen Modi verlangt ein Zurücksetzen der Statistik**, wenn in einem Feld bereits Arbeit aufgezeichnet ist.
 
@@ -2688,7 +2688,7 @@ Das Menü **„Parameter“** des Universal-Controllers:
 | **„I_hilo,A“** / **„I_hilo,Sec“** | die Schwelle des Dauerstroms und ihre Zeit |
 | **„Einstellen“** | schreibt alles, in der gewählten Adressgruppe |
 
-> **WICHTIG**
+> **VORSICHT**
 >
 > **Die Strom- und Temperaturgrenzen schützen den Motor.** Es sind die eigenen Schutzschwellen des Controllers: Stellen Sie sie nach dem Datenblatt des Motors ein, nicht durch Ausprobieren von Werten, bis die Alarme aufhören.
 

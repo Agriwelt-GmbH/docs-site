@@ -42,7 +42,7 @@ If the statistics already hold work, the panel first asks to erase them — the 
 
 The fertilizers can be set to **“Precise”** only while the seeding is **“Precise”**. On a machine with two groups of seed sensors the two items read **“Mode of seeding gr.A”** and **“Mode of seeding gr.B”**; group B can be **“Precise”** only while group A is, so set group B to **“Flow”** or **“Hybrid”** before you take group A out of **“Precise”**.
 
-> **IMPORTANT**
+> **CAUTION**
 >
 > **Switching between “Precise” and the other two modes demands a reset of the statistics** if any field has work recorded in it. The panel asks first; **“No”** keeps the old mode.
 

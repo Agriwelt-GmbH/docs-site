@@ -28,7 +28,7 @@ Die Ebene wird im Menü **„Einstellungen“** beim Punkt **„Benutzer“** ge
 
 Die PIN ist für jedes Panel eine andere. Sie steht im Gerätepass, oder Sie erfragen sie beim Service-Support.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Auf den Ebenen „Agronom“ und „Service“ werden keine Alarmfenster angezeigt.** Das Panel weist in einem roten Fenster darauf hin – siehe [Benutzer ist Agronom](alarms-access-level.md). Kehren Sie vor der Arbeit auf **„Fahrer“** zurück – oder schalten Sie das Panel aus und wieder ein.
 

@@ -16,7 +16,7 @@
 
 <script>try{var t=localStorage.getItem('aw-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/docs.css?v=2612101340">
+<link rel="stylesheet" href="../../assets/docs.css?v=2612101704">
 </head>
 <body>
 <header class="top">
@@ -1549,7 +1549,7 @@
 <p><strong>An einem Prüfstand mit Geschwindigkeitssimulation</strong> und Dosiermotoren startet das Panel mit gesperrter Ausbringung, und die simulierte Geschwindigkeit bleibt bei 0. Erst das Aufheben der Sperre mit <strong>„HOME“</strong> startet die simulierte Fahrt.</p>
 </aside>
 </section><section class="all-topic" id="sensor-in-and-out-of-control"><h1>Sensor in die Überwachung nehmen oder aus ihr nehmen</h1><p class="lead">Schalten Sie die Überwachung eines einzelnen Sensors, Motors oder Aktuators im Sensoreinstellmodus aus und ein — was das Panel fragt und wann es verlangt, die Statistik zu löschen.</p><p>Ein Sensor, der <strong>aus der Überwachung</strong> genommen ist, wird nicht mehr überwacht: Er löst keine Alarme aus, und seine Anzeige zeigt das blinkende Zeichen für nicht überwacht. Tun Sie das nur, um mit einem defekten Sensor weiterzuarbeiten, bis er repariert ist — und nehmen Sie ihn danach wieder in die Überwachung.</p>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-warning"><div class="co-h">WARNUNG</div>
 <p><strong>Ein Sensor außerhalb der Überwachung ist blind, nicht ruhig.</strong> Nichts an dieser Reihe oder diesem Gerät wird mehr überwacht. Ein Motor außerhalb der Überwachung wird auch nicht angetrieben: Seine Reihe wird nicht besät.</p>
 </aside>
 <div class="steps">
@@ -1588,7 +1588,7 @@
 </ol>
 </div>
 <p>Bei <strong>„Ja“</strong> werden die Werte <strong>aller</strong> Sensoren zurückgesetzt — Saatgut, Trockendünger und Flüssigdünger —, gleichgültig, welche Tabelle Sie ansehen. <strong>Nur die Werte dieses Bildschirms</strong>: Die Feldstatistik bleibt unberührt.</p>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-caution"><div class="co-h">VORSICHT</div>
 <p><strong>Das Zurücksetzen lässt sich nicht rückgängig machen.</strong> Tun Sie es zu Beginn eines Feldes oder einer Partie, nicht um den Bildschirm aufzuräumen.</p>
 </aside>
 <h2 id="what-else-zeroes-them">Was sie sonst noch zurücksetzt</h2>
@@ -1622,7 +1622,7 @@
 </ol>
 </div>
 <p>Die Statistik dieses Feldes wird endgültig gelöscht. Die Summen über die Lebensdauer unter <strong>„Wegstrecke“</strong> bleiben unberührt.</p>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-caution"><div class="co-h">VORSICHT</div>
 <p><strong>Die Statistik kann auch durch andere Änderungen gelöscht werden.</strong> Einen Motor in die Überwachung zu nehmen oder aus ihr zu nehmen oder den Produkttyp eines Motors zu ändern, kann verlangen, dass zuerst die Statistik des aktiven Feldes gelöscht wird. Wechseln Sie vor solchen Änderungen zu einem leeren Feld, wenn Sie die Daten behalten wollen.</p>
 </aside>
 </section><section class="all-topic" id="fill-the-disks"><h1>Scheiben mit Korn füllen</h1><p class="lead">Drehen Sie die Säscheiben eines Einzelkornsägeräts mit Dosiermotoren, bis jede Scheibe Korn hält, damit die Aussaat vom ersten Meter an beginnt — wie Sie den Vorgang starten und das Ergebnis lesen.</p><p>Das gilt nur für Einzelkornsägeräte mit <strong>elektrischen Dosiermotoren</strong> für das Saatgut im Modus <strong>„Einzelkorn“</strong>. Ohne Saatmotoren im Profil oder in einem anderen Modus wird der Menüpunkt nicht angezeigt.</p>
@@ -2082,7 +2082,7 @@
 <p>Für das Anheben auf <strong>„Agronom“</strong> oder <strong>„Service“</strong> verlangt das Panel die PIN der jeweiligen Ebene. Die PINs sind bei jedem Panel anders: Sie erhalten sie vom Händler für Ihr Panel. Beim Herunterschalten wird nichts abgefragt. Wie es geht: <a href="#enable-agronomist-level">Agronomen-Ebene aktivieren</a>.</p>
 <p>In dieser Anleitung steht bei jedem Parameter und Menüpunkt, welche Ebene er braucht. Ein Punkt, den Sie nicht sehen, liegt über Ihrer Ebene oder trifft auf die Maschine im Profil nicht zu.</p>
 <h2 id="what-happens-to-the-alarms-while-the-level-is-high">Was mit den Alarmen geschieht, solange die Ebene hoch ist</h2>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-warning"><div class="co-h">WARNUNG</div>
 <p><strong>Auf den Ebenen „Agronom“ und „Service“ zeigt das Panel keine Alarmfenster.</strong> Eine Störung an einem Sensor löst weder ein Fenster noch ein Alarmsignal aus, bis die Ebene wieder <strong>„Fahrer“</strong> ist.</p>
 </aside>
 <p>Das einzige Fenster, das noch erscheint, ist <strong>„Benutzer ist Agronom! Alarme nicht sichtbar!“</strong> – einmal pro Sitzung, sobald das Panel Aussaat auf der höheren Ebene erkennt. Siehe <a href="#alarms-access-level">Benutzer ist Agronom</a>.</p>
@@ -2166,7 +2166,7 @@
 </ol>
 </div>
 <p>Ist die PIN falsch – oder gehört sie zu einer anderen Ebene als der in Schritt 3 gewählten –, zeigt das Panel kurz <strong>„Ungültige PIN“</strong> und öffnet das PIN-Feld erneut. Geben Sie die PIN noch einmal ein oder drücken Sie <strong>„BACK“</strong>, um abzubrechen; die Ebene bleibt, wie sie war.</p>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-warning"><div class="co-h">WARNUNG</div>
 <p><strong>Auf den Ebenen „Agronom“ und „Service“ werden keine Alarmfenster angezeigt.</strong> Kehren Sie nach der Arbeit auf <strong>„Fahrer“</strong> zurück: Wiederholen Sie die Schritte 1–3, wählen Sie mit <strong>„MINUS“</strong> den Wert <strong>„Fahrer“</strong> und drücken Sie <strong>„MENU“</strong> – nach unten wird keine PIN abgefragt. Auch Aus- und Einschalten des Panels bewirkt dasselbe.</p>
 </aside>
 <p>Wenn Sie wieder herunterschalten, werden die Alarme, die weiterhin zutreffen, nacheinander angezeigt – siehe <a href="#what-happens-to-the-alarms-while-the-level-is-high">Zugriffsebenen</a>.</p>
@@ -2203,7 +2203,7 @@
 <img src="../../assets/fig/mini/alarm-link-lost-pressure-de.png" alt="„Verbindung weg“ für drei Drucksensoren." width="320" height="240" class="scr scr-320" loading="lazy">
 <figcaption>„Verbindung weg“ für drei Drucksensoren.</figcaption>
 </figure>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-warning"><div class="co-h">WARNUNG</div>
 <p><strong>Ein Gerät, das nicht antwortet, wird nicht überwacht.</strong> Prüfen Sie seinen Anschluss noch einmal anhand des Schaltplans und des Profils. Finden Sie die Ursache nicht, wenden Sie sich an den Service – siehe <a href="#alarms-any-device">Gerät antwortet nicht</a>.</p>
 </aside>
 <h2 id="check-that-every-sensor-is-under-control">3. Prüfen, ob jeder Sensor überwacht wird</h2>
@@ -2867,7 +2867,7 @@
 <p>Ohne Geschwindigkeitssensor im Profil sind die drei Modus-Punkte und <strong>„Geschw.-Kalibrierung“</strong> ausgeblendet: Das Panel kann dann nur im Modus <strong>„Durchfluss“</strong> arbeiten.</p>
 <p>Die Sollmenge stellen Sie auf dem Startbildschirm ein, nicht hier – <a href="#set-the-target-rate">Sollmenge ändern</a>. Ihr Bereich folgt dem Modus: <strong>„Durchfluss“</strong> 1 bis 1500 Körner je Sekunde, <strong>„Hybrid“</strong> 1 bis 200 Körner je Meter, <strong>„Einzelkorn“</strong> 0,5 bis 50,0 Körner je Meter.</p>
 <h2 id="what-a-change-does-to-the-statistics">Was eine Änderung mit der Statistik macht</h2>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-caution"><div class="co-h">VORSICHT</div>
 <p><strong>Eine neue Breite oder ein Moduswechsel von oder nach „Einzelkorn“ löscht die Statistik aller Felder.</strong> Enthält ein Feld Daten, fragt das Panel zuvor nach – bei der Breite mit <strong>„Statistik muss gelöscht werden!“</strong> und <strong>„PLUS“</strong> für <strong>„Ja“</strong>, beim Modus mit einer Meldung, dass die Statistik gelöscht werden muss, mit <strong>„MENU“</strong> zum Löschen und <strong>„BACK“</strong> zum Abbrechen. <strong>„Nein“</strong> oder <strong>„BACK“</strong> behält den alten Wert. Notieren Sie die Zahlen, die Sie brauchen, bevor Sie etwas ändern.</p>
 </aside>
 <p>Ein Wechsel zwischen <strong>„Durchfluss“</strong> und <strong>„Hybrid“</strong> erhält die Statistik.</p>
@@ -3564,7 +3564,7 @@
 </tbody>
 </table></div>
 <p>Ein Produkt, das bereits ein Elektromotor dosiert, lässt sich hier nicht wählen; das Panel springt zum nächsten freien. Ist kein Produkt frei, bleibt <strong>„Massenüberw.“</strong> auf <strong>„Nein“</strong>.</p>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-caution"><div class="co-h">VORSICHT</div>
 <p><strong>Das Ändern von „Produkttyp“, das Ein- oder Ausschalten von „Massenüberw.“ oder das Hinein- oder Herausnehmen eines gewichtsüberwachten Dosierersensors in die oder aus der Überwachung kann die Statistik des aktiven Feldes löschen.</strong> Enthält das Feld bereits Daten, fragt das Panel zuvor nach – Statistik des aktiven Feldes löschen; <strong>„MENU“</strong> für <strong>„Ja“</strong>, <strong>„BACK“</strong> für <strong>„Nein“</strong>. Um die Daten zu erhalten, wählen Sie zuerst ein leeres Feld (<a href="#start-a-new-field">Neues Feld beginnen</a>).</p>
 </aside>
 <h2 id="the-status-screen">Der Statusbildschirm</h2>
@@ -3904,7 +3904,7 @@
 </table></div>
 <p>Der Statusbildschirm eines Spuranzeiger-Sensors zeigt nur die gemeinsamen Zeilen – Typ, Verbindung und Alarme (<a href="#sensor-status-screen">Der Sensor-Statusbildschirm</a>). Ein Spuranzeiger-Sensor löst nur die Alarme aus, die jedes Gerät auslösen kann: <strong>„Verbindung weg“</strong> und <strong>„Falscher Gerätetyp!“</strong> – siehe <a href="#alarms-any-device">Gerät antwortet nicht</a>.</p>
 </section><section class="all-topic" id="device-configuration"><h1>Gerätekonfiguration</h1><p class="lead">Wofür die Gerätekonfiguration am Hectare Mini dient und wie Sie sie vorbereiten – nur das eine Gerät am Kabelbaum, die Ebene Agronom, das Menü Sensorkonfiguration.</p><p>Jedes Gerät im Sensornetz antwortet unter seiner eigenen <strong>Adresse</strong>. Die Adresse eines Kornsensors ist die Nummer seiner Reihe. Ein neuer oder ersetzter Sensor muss die richtige Adresse erhalten, bevor das Panel ihn finden kann. Das ist die <strong>Gerätekonfiguration</strong>, unter <strong>„Service“</strong> → <strong>„Sensorkonfiguration“</strong>.</p>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-warning"><div class="co-h">WARNUNG</div>
 <p><strong>Diese Arbeit gehört zur Inbetriebnahme und zum Austausch eines Korn- oder Düngersensors.</strong> Sie wird meist im Werk oder von einem autorisierten Servicetechniker erledigt. Eine falsche Adresse lässt einen Sensor anstelle eines anderen antworten. Probieren Sie keine unbekannten Punkte des Menüs <strong>„Service“</strong> aus; folgen Sie nur dieser Anleitung oder dem Servicetechniker der Agriwelt GmbH.</p>
 </aside>
 <h2 id="prepare">Vorbereiten</h2>
@@ -5027,8 +5027,8 @@
   <div class="search-res" data-empty="Nichts gefunden. Versuchen Sie ein anderes Wort oder die Bezeichnung vom Bildschirm."></div>
  </div>
 </div>
-<script>window.AW={root:"../../",lang:"de",product:"mini",names:{"one": "Hectare One", "five": "Hectare 5", "mini": "Hectare Mini", "agrigate": "Agrigate", "install": "Montage an der Sämaschine"}};</script>
-<script src="../../assets/search-de.js?v=2612101340" defer></script>
-<script src="../../assets/docs.js?v=2612101340" defer></script>
+<script>window.AW={root:"../../",lang:"de",product:"mini",names:{"one": "Hectare One", "five": "Hectare 5", "mini": "Hectare Mini", "agrigate": "Agrigate", "install": "Montage des Systems an der Sämaschine"}};</script>
+<script src="../../assets/search-de.js?v=2612101704" defer></script>
+<script src="../../assets/docs.js?v=2612101704" defer></script>
 </body>
 </html>

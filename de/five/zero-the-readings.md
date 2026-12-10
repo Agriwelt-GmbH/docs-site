@@ -28,6 +28,6 @@ Um danach zum Startbildschirm zurückzukommen, wischen Sie weiter nach links —
 
 **Nur die Zähler des Tabellenbildschirms werden genullt.** Die [Schlagstatistik](statistics-screen.md) wird nicht angetastet; sie wird mit **„Zero statistics“** (Statistik nullen) im Menü des Statistikbildschirms gelöscht.
 
-> **WICHTIG**
+> **VORSICHT**
 >
 > **Das Nullen lässt sich nicht rückgängig machen.** Tun Sie es, wenn Sie etwas Neues beginnen, nicht um den Bildschirm aufzuräumen.

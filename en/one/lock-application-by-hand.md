@@ -24,7 +24,7 @@ The manual lock stops **all product application**: the dispenser motors and the 
 
 On the second home screen the same works with **“HOME”**, or by touching and holding the hand.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **The lock is announced by the screen only.** Look for the yellow hand before you start a pass. A locked machine drives a whole field and sows nothing.
 

@@ -88,6 +88,6 @@ Touchez l'écran avec **deux doigts**.
 | **« Save to SD-card »** (enregistrer sur la carte SD) | Écrit une parcelle, ou toutes, sur la carte mémoire. Affiché tant qu'une carte est prête. |
 | **« Zero statistics »** (remettre les statistiques à zéro) | Efface les statistiques de la parcelle. Au niveau Operator, le panneau demande d'abord le code d'un niveau supérieur ; au-dessus d'Operator, il demande **« Are you sure? »** (êtes-vous sûr ?). |
 
-> **IMPORTANT**
+> **ATTENTION**
 >
 > **Les statistiques sont aussi effacées par autre chose.** Changer le mode de contrôle du semis vers ou depuis **« Precise »**, ou modifier **« Width, cm »** (largeur, cm), demande une confirmation et, si vous confirmez, **efface les statistiques de toutes les parcelles**. Enregistrez d'abord sur la carte mémoire ce dont vous avez besoin.

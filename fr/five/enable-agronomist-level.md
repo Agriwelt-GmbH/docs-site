@@ -36,7 +36,7 @@ Il vous faut le code du niveau voulu. Un code n'ouvre que son propre niveau : c
 
 Un code erroné affiche **« Invalid PIN »** (code invalide) dans une fenêtre rouge, et le pavé numérique s'ouvre de nouveau. Pour renoncer, touchez en dehors du pavé numérique ; le niveau reste ce qu'il était.
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Aux niveaux « Agronomist » et « Service », aucune fenêtre d'alarme ne s'affiche.** Quand vous avez terminé, revenez au niveau **« Operator »** : répétez les étapes 1 à 3, glissez vers la gauche jusqu'à **« Operator »** et touchez de nouveau **« User »** — aucun code n'est demandé en descendant. Éteindre puis rallumer le panneau a le même effet.
 

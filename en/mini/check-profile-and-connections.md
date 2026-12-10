@@ -46,7 +46,7 @@ When several devices of one kind do not answer, one window lists all their numbe
 
 ![“Connection lost” for three pressure sensors.](figures/alarm-link-lost-pressure)
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **A device that does not answer is not watched.** Check its connection against the wiring diagram and the profile once more. If you cannot find the cause, call the service — see [Device does not answer](alarms-any-device.md).
 

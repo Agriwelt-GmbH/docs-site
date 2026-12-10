@@ -34,7 +34,7 @@ Ihre Maschine hat möglicherweise nicht jeden Schritt — überspringen Sie, was
 
 Die Schritte 1 und 2 liegen nicht auf derselben Ebene. **„Sämaschinen-Parameter“** und die Geschwindigkeitskalibrierung darunter gehören zur Ebene **„Agronom“**; die Massekalibrierungen in den Kontextmenüs zur Ebene **„Fahrer“**. Üblicher Ablauf: die Ebene auf „Agronom“ anheben ([Ebene „Agronom“ freischalten](enable-agronomist-level.md)), Schritt 1 ausführen, auf „Fahrer“ zurückgehen, den Rest erledigen.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Schritt 8 ist der, der einen Arbeitstag ruiniert.** Ab der Ebene „Agronom“ unterdrückt das Panel **jeden Alarm bis auf einen**: Ein verstopftes Saatrohr wird nicht gemeldet. Der eine, der noch durchkommt, ist **„Benutzer ist Agronom! Alarme nicht sichtbar!“** — **einmal** ausgelöst, wenn auf dieser Ebene die Aussaat beginnt. Die Rückkehr auf „Fahrer“ löst die unterdrückten Alarme wieder aus. Prüfen Sie die Ebene vor jedem Start, nicht einmal pro Saison.
 

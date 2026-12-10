@@ -40,6 +40,6 @@ Si la parcelle contient déjà des données d'autres produits que ceux que la ma
 
 Les statistiques de cette parcelle sont effacées définitivement. Les totaux cumulés sous **« Mileage »** (kilométrage) ne sont pas touchés.
 
-> **IMPORTANT**
+> **ATTENTION**
 >
 > **Les statistiques peuvent aussi être effacées par d'autres modifications.** Mettre un moteur sous ou hors surveillance, ou changer le type de produit d'un moteur, peut exiger que les statistiques de la parcelle active soient d'abord effacées. Passez à une parcelle vide avant de telles modifications si vous voulez conserver les données.

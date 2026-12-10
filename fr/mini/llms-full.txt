@@ -1016,7 +1016,7 @@ Sur l'écran Motors, un moteur verrouillé affiche un **STOP** jaune — voir [L
 
 Un capteur mis **hors surveillance** n'est plus surveillé : il ne déclenche plus d'alarme, et son indicateur affiche le signe clignotant de capteur hors surveillance. Ne le faites que pour continuer à travailler avec un capteur défectueux jusqu'à sa réparation — et remettez-le ensuite sous surveillance.
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Un capteur hors surveillance est aveugle, pas tranquille.** Plus rien n'est surveillé sur ce rang ou cet appareil. Un moteur hors surveillance n'est pas non plus entraîné : son rang n'est pas semé.
 
@@ -1065,7 +1065,7 @@ Les chiffres du [tableau de semis](table-screen.md) — compteurs de graines, qu
 
 Avec **« Yes »**, les relevés de **tous** les capteurs sont remis à zéro — semences, engrais solide et engrais liquide — quel que soit le tableau affiché. **Seuls les relevés de cet écran** : les statistiques de parcelle ne sont pas touchées.
 
-> **IMPORTANT**
+> **ATTENTION**
 >
 > **Une remise à zéro est irréversible.** Faites-la au début d'une parcelle ou d'un lot, pas pour mettre de l'ordre à l'écran.
 
@@ -1110,7 +1110,7 @@ Si la parcelle contient déjà des données d'autres produits que ceux que la ma
 
 Les statistiques de cette parcelle sont effacées définitivement. Les totaux cumulés sous **« Mileage »** (kilométrage) ne sont pas touchés.
 
-> **IMPORTANT**
+> **ATTENTION**
 >
 > **Les statistiques peuvent aussi être effacées par d'autres modifications.** Mettre un moteur sous ou hors surveillance, ou changer le type de produit d'un moteur, peut exiger que les statistiques de la parcelle active soient d'abord effacées. Passez à une parcelle vide avant de telles modifications si vous voulez conserver les données.
 
@@ -1419,7 +1419,7 @@ Dans ce manuel, chaque paramètre ou rubrique de menu indique le niveau qu'il ex
 
 ## Ce qui arrive aux alarmes tant que le niveau est élevé {#what-happens-to-the-alarms-while-the-level-is-high}
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Aux niveaux « Agronomist » et « Service », le boîtier n'affiche aucune fenêtre d'alarme.** Un défaut sur un capteur ne déclenche ni fenêtre ni signal d'alarme tant que le niveau n'est pas revenu à **« Operator »**.
 
@@ -1479,7 +1479,7 @@ Il vous faut le code PIN de ce boîtier pour ce niveau. Il diffère d'un boîtie
 
 Si le code PIN est faux — ou s'il correspond à un autre niveau que celui choisi à l'étape 3 — le boîtier affiche un instant **« Invalid PIN »** (code PIN incorrect) et rouvre le clavier. Saisissez-le de nouveau, ou appuyez sur **« BACK »** pour abandonner ; le niveau reste inchangé.
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Aux niveaux « Agronomist » et « Service », aucune fenêtre d'alarme n'est affichée.** Une fois terminé, revenez au niveau **« Operator »** : répétez les étapes 1 à 3, choisissez **« Operator »** avec **« MINUS »** et appuyez sur **« MENU »** — aucun code PIN n'est demandé en descendant. Éteindre puis rallumer le boîtier produit le même effet.
 
@@ -1524,7 +1524,7 @@ Quand plusieurs appareils d'un même type ne répondent pas, une seule fenêtre 
 
 ![« Connection lost » pour trois capteurs de pression.](figures/alarm-link-lost-pressure)
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Un appareil qui ne répond pas n'est pas surveillé.** Vérifiez encore une fois son raccordement d'après le schéma de câblage et le profil. Si vous ne trouvez pas la cause, appelez le service après-vente — voir [Appareil qui ne répond pas](alarms-any-device.md).
 
@@ -1911,7 +1911,7 @@ La dose de consigne se règle sur l'écran d'accueil, pas ici — [Modifier la d
 
 ## Effet d'une modification sur les statistiques {#what-a-change-does-to-the-statistics}
 
-> **IMPORTANT**
+> **ATTENTION**
 >
 > **Une nouvelle largeur ou un changement de mode vers ou depuis « Precise » efface les statistiques de toutes les parcelles.** Si une parcelle contient des données, le boîtier demande d'abord confirmation — pour la largeur **« Need to erase statistics! »** (les statistiques doivent être effacées !) avec **« PLUS »** pour **« Yes »** (oui), pour le mode un message indiquant que les statistiques doivent être effacées, avec **« MENU »** pour supprimer et **« BACK »** pour annuler. **« No »** (non) ou **« BACK »** conserve l'ancienne valeur. Notez les valeurs dont vous avez besoin avant de modifier.
 
@@ -2257,7 +2257,7 @@ Le boîtier suit jusqu'à trois produits au poids. Les doseurs qui appliquent le
 
 Un produit déjà dosé par un moteur électrique ne peut pas être choisi ici ; le boîtier passe au suivant qui est libre. Si aucun produit n'est libre, **« Weight control »** reste sur **« No »**.
 
-> **IMPORTANT**
+> **ATTENTION**
 >
 > **Modifier « Type of product », activer ou désactiver « Weight control », ou mettre sous ou hors surveillance un capteur de doseur à régulation au poids peut effacer les statistiques de la parcelle active.** Si la parcelle contient déjà des données, le boîtier demande d'abord confirmation — **« Need to erase statistics »** pour la parcelle active ; **« MENU »** pour **« Yes »**, **« BACK »** pour **« No »**. Pour conserver les données, sélectionnez d'abord une parcelle vide ([Commencer une nouvelle parcelle](start-a-new-field.md)).
 
@@ -2477,7 +2477,7 @@ L'écran d'état d'un capteur de traceur n'affiche que les lignes communes — t
 
 Chaque appareil du réseau de capteurs répond à sa propre **adresse**. L'adresse d'un capteur de graines est le numéro de son rang. Un capteur neuf ou remplacé doit recevoir la bonne adresse avant que le boîtier puisse le trouver. C'est la **configuration des appareils**, sous **« Service »** → **« Sensors Configuration »** (configuration des capteurs).
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Ce travail concerne la mise en service et le remplacement d'un capteur de graines ou d'engrais.** Il est le plus souvent réalisé en usine ou par un technicien agréé du service après-vente. Une adresse erronée fait répondre un capteur à la place d'un autre. N'essayez pas les rubriques inconnues du menu **« Service »** ; suivez uniquement ce manuel ou le technicien du service après-vente d'Agriwelt GmbH.
 

@@ -44,7 +44,7 @@ The panel follows up to three products by weight. Dispensers that apply the same
 
 A product already dosed by an electric motor cannot be chosen here; the panel skips to the next free one. If no product is free, **“Weight control”** stays at **“No”**.
 
-> **IMPORTANT**
+> **CAUTION**
 >
 > **Changing “Type of product”, switching “Weight control” on or off, or taking a weight-controlled dispenser sensor into or out of control can erase the statistics of the active field.** If the field already holds data, the panel asks first — **“Need to erase statistics”** for the active field; **“MENU”** for **“Yes”**, **“BACK”** for **“No”**. To keep the data, select an empty field first ([Start a new field](start-a-new-field.md)).
 

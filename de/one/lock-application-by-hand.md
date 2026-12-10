@@ -24,7 +24,7 @@ Die Handsperre hält **die gesamte Produktausbringung** an: Die Dosiermotoren un
 
 Auf dem zweiten Startbildschirm funktioniert dasselbe mit **„HOME“** oder durch Berühren und Halten der Hand.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Die Sperre wird nur auf dem Bildschirm angezeigt.** Suchen Sie die gelbe Hand, bevor Sie einen Durchgang beginnen. Eine gesperrte Maschine fährt ein ganzes Feld und sät nichts.
 

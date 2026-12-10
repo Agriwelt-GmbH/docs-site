@@ -27,7 +27,7 @@ Fast jede Anzeige folgt derselben Regel. Lernen Sie sie einmal, und Sie können 
 | Symbol im Wechsel mit einem roten **?** | Ein Gerät falscher Art antwortet an seiner Stelle. Der Wert wird als **????** angezeigt. |
 | ![](figures/icons/work-blocked.png){height=32px} **Gelbes** Symbol | Keine Störung. Ein Zustand, den Sie gewählt haben oder der Ihre Aufmerksamkeit braucht: Gerät angehoben, Spuranzeiger oben, Zündung aus, Ausbringung von Hand gesperrt. |
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Eine ausgeschaltete Anzeige ist nicht still — sie ist blind.** Weiß mit **!!!!** bedeutet, dass das Panel dieses Gerät gar nicht überwacht. Es wird nichts darüber gemeldet, wie falsch es auch läuft.
 
@@ -108,7 +108,7 @@ Die Sensoren des Motors, der das Gebläse antreibt.
 | Kraftstoffstand | Normal | **Rot:** Wenig Kraftstoff im Tank. |
 | Luftfilter | Normal | **Rot:** Der Luftfilter ist verstopft; reinigen oder ersetzen. |
 
-> **WICHTIG**
+> **HINWEIS**
 >
 > **Öldruck und Batterieladung werden nur bei eingeschalteter Zündung überwacht.** Kraftstoffstand und Luftfilter werden immer überwacht.
 

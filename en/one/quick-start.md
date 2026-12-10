@@ -34,7 +34,7 @@ Your machine may not have every step — skip what it does not have.
 
 Steps 1 and 2 are not at the same level. **“Seeding machine parameters”** and the speed calibration under it are **Agronomist**; the mass calibrations in the context menus are **Operator**. The usual order: raise the level to Agronomist ([Enable the Agronomist level](enable-agronomist-level.md)), do step 1, drop back to Operator, do the rest.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **Step 8 is the one that ruins a day.** From Agronomist level upwards the panel suppresses **every alarm but one**: a blocked tube is not reported. The one that still comes through is **“User is Agronomist! Alarms will not be shown!”** — raised **once**, when seeding starts at that level. Dropping back to Operator raises the suppressed alarms again. Check the level before every start, not once a season.
 

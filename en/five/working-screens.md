@@ -28,7 +28,7 @@ A **long swipe to the left** — one finger, across more than a third of the scr
 
 Without motors and tramline actuators in the profile, there is no Motors screen and Statistics returns straight to the home screen.
 
-> **IMPORTANT**
+> **NOTE**
 >
 > **Table and Statistics have no way back.** A swipe to the right does nothing there, and neither does a three-finger tap. To return to the home screen, keep swiping left: from the Table through Statistics (and Motors) to the home screen.
 

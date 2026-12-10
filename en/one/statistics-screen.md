@@ -90,6 +90,6 @@ Press **“MENU”**, or tap with two fingers.
 | **“Save to SD-card”** | Writes one field, or all of them, to the memory card. Shown while a card is in the slot. |
 | **“Zero statistics”** | Erases the statistics. |
 
-> **IMPORTANT**
+> **CAUTION**
 >
 > **The statistics are also erased by something else.** Changing the seeding control mode between “Precise” and the others asks for confirmation and, if you confirm, **erases the statistics of every field**. Save what you need to the memory card first.

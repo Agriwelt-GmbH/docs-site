@@ -81,7 +81,7 @@ Le menu **« Parameters »** du contrôleur universel :
 | **« I_hilo,A »** / **« I_hilo,Sec »** | le seuil de courant soutenu et sa durée |
 | **« Set »** | écrit le tout, au groupe d'adresses choisi |
 
-> **IMPORTANT**
+> **ATTENTION**
 >
 > **Les limites de courant et de température protègent le moteur.** Ce sont les seuils de protection propres au contrôleur : réglez-les d'après la fiche technique du moteur, et non en essayant des valeurs jusqu'à ce que les alarmes cessent.
 

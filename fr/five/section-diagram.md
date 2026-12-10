@@ -64,7 +64,7 @@ Un semoir à céréales dont le seuil d'alarme est réglé trop haut. Les diagra
 
 Pour savoir si la machine sème ou non, le panneau se fonde sur la **part de rangs qui sèment** — le réglage de capteur **« Percent of sowing,% »** (pourcentage de semis), 20 % par défaut. En fourrière, les rangs sortent de la surveillance ; au passage suivant, ils y reviennent, avec ou sans capteur de position de travail. Le panneau l'annonce par le son : **trois bips courts** quand le semis s'arrête, **un bip court** quand il reprend.
 
-> **IMPORTANT**
+> **REMARQUE**
 >
 > **Lisez les colonnes par rapport à la ligne, pas les unes par rapport aux autres.** Au-dessus de la ligne, la section fonctionne. Au niveau de la ligne, elle ne fonctionne pas — quoi que fassent les voisines.
 

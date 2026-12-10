@@ -26,7 +26,7 @@ Dans ce manuel, chaque paramètre ou rubrique de menu indique le niveau qu'il ex
 
 ## Ce qui arrive aux alarmes tant que le niveau est élevé {#what-happens-to-the-alarms-while-the-level-is-high}
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Aux niveaux « Agronomist » et « Service », le boîtier n'affiche aucune fenêtre d'alarme.** Un défaut sur un capteur ne déclenche ni fenêtre ni signal d'alarme tant que le niveau n'est pas revenu à **« Operator »**.
 

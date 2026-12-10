@@ -16,7 +16,7 @@
 
 <script>try{var t=localStorage.getItem('aw-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/docs.css?v=2612101340">
+<link rel="stylesheet" href="../../assets/docs.css?v=2612101704">
 </head>
 <body>
 <header class="top">
@@ -1549,7 +1549,7 @@
 <p><strong>Sur un banc avec imitation de vitesse</strong> et moteurs de doseur, le panneau démarre avec l'application verrouillée et la vitesse imitée reste à 0. Seule la levée du verrouillage avec <strong>« HOME »</strong> déclenche l'avancement imité.</p>
 </aside>
 </section><section class="all-topic" id="sensor-in-and-out-of-control"><h1>Mettre un capteur sous ou hors surveillance</h1><p class="lead">Couper et rétablir la surveillance d&#x27;un seul capteur, moteur ou actionneur avec le mode de réglage des capteurs — ce que demande le panneau, et quand il veut que les statistiques soient effacées.</p><p>Un capteur mis <strong>hors surveillance</strong> n'est plus surveillé : il ne déclenche plus d'alarme, et son indicateur affiche le signe clignotant de capteur hors surveillance. Ne le faites que pour continuer à travailler avec un capteur défectueux jusqu'à sa réparation — et remettez-le ensuite sous surveillance.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-warning"><div class="co-h">AVERTISSEMENT</div>
 <p><strong>Un capteur hors surveillance est aveugle, pas tranquille.</strong> Plus rien n'est surveillé sur ce rang ou cet appareil. Un moteur hors surveillance n'est pas non plus entraîné : son rang n'est pas semé.</p>
 </aside>
 <div class="steps">
@@ -1588,7 +1588,7 @@
 </ol>
 </div>
 <p>Avec <strong>« Yes »</strong>, les relevés de <strong>tous</strong> les capteurs sont remis à zéro — semences, engrais solide et engrais liquide — quel que soit le tableau affiché. <strong>Seuls les relevés de cet écran</strong> : les statistiques de parcelle ne sont pas touchées.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-caution"><div class="co-h">ATTENTION</div>
 <p><strong>Une remise à zéro est irréversible.</strong> Faites-la au début d'une parcelle ou d'un lot, pas pour mettre de l'ordre à l'écran.</p>
 </aside>
 <h2 id="what-else-zeroes-them">Ce qui d'autre les remet à zéro</h2>
@@ -1622,7 +1622,7 @@
 </ol>
 </div>
 <p>Les statistiques de cette parcelle sont effacées définitivement. Les totaux cumulés sous <strong>« Mileage »</strong> (kilométrage) ne sont pas touchés.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-caution"><div class="co-h">ATTENTION</div>
 <p><strong>Les statistiques peuvent aussi être effacées par d'autres modifications.</strong> Mettre un moteur sous ou hors surveillance, ou changer le type de produit d'un moteur, peut exiger que les statistiques de la parcelle active soient d'abord effacées. Passez à une parcelle vide avant de telles modifications si vous voulez conserver les données.</p>
 </aside>
 </section><section class="all-topic" id="fill-the-disks"><h1>Remplir les disques de semences</h1><p class="lead">Faire tourner les disques à graines d&#x27;un semoir monograine à moteurs de doseur jusqu&#x27;à ce que chaque disque contienne des graines, pour que le semis commence dès le premier mètre — comment lancer l&#x27;opération et lire le résultat.</p><p>Cela ne concerne que les semoirs monograines à <strong>moteurs électriques de doseur</strong> pour les semences en mode <strong>« Precise »</strong> (précis). Sans moteurs de semences dans le profil, ou dans un autre mode, l'élément de menu n'est pas affiché.</p>
@@ -2082,7 +2082,7 @@
 <p>Pour passer à <strong>« Agronomist »</strong> ou <strong>« Service »</strong>, le boîtier demande le code PIN de ce niveau. Les codes PIN diffèrent d'un boîtier à l'autre : le revendeur vous donne ceux de votre boîtier. Pour redescendre, rien n'est demandé. Marche à suivre : <a href="#enable-agronomist-level">Activer le niveau Agronomist</a>.</p>
 <p>Dans ce manuel, chaque paramètre ou rubrique de menu indique le niveau qu'il exige. Une rubrique que vous ne voyez pas est au-dessus de votre niveau ou ne concerne pas la machine du profil.</p>
 <h2 id="what-happens-to-the-alarms-while-the-level-is-high">Ce qui arrive aux alarmes tant que le niveau est élevé</h2>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-warning"><div class="co-h">AVERTISSEMENT</div>
 <p><strong>Aux niveaux « Agronomist » et « Service », le boîtier n'affiche aucune fenêtre d'alarme.</strong> Un défaut sur un capteur ne déclenche ni fenêtre ni signal d'alarme tant que le niveau n'est pas revenu à <strong>« Operator »</strong>.</p>
 </aside>
 <p>La seule fenêtre qui apparaît encore est <strong>« User is Agronomist! Alarms will not be shown! »</strong> (l'utilisateur est agronome ! les alarmes ne seront pas affichées) — une fois par session, dès que le boîtier voit un semis au niveau élevé. Voir <a href="#alarms-access-level">User is Agronomist</a>.</p>
@@ -2166,7 +2166,7 @@
 </ol>
 </div>
 <p>Si le code PIN est faux — ou s'il correspond à un autre niveau que celui choisi à l'étape 3 — le boîtier affiche un instant <strong>« Invalid PIN »</strong> (code PIN incorrect) et rouvre le clavier. Saisissez-le de nouveau, ou appuyez sur <strong>« BACK »</strong> pour abandonner ; le niveau reste inchangé.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-warning"><div class="co-h">AVERTISSEMENT</div>
 <p><strong>Aux niveaux « Agronomist » et « Service », aucune fenêtre d'alarme n'est affichée.</strong> Une fois terminé, revenez au niveau <strong>« Operator »</strong> : répétez les étapes 1 à 3, choisissez <strong>« Operator »</strong> avec <strong>« MINUS »</strong> et appuyez sur <strong>« MENU »</strong> — aucun code PIN n'est demandé en descendant. Éteindre puis rallumer le boîtier produit le même effet.</p>
 </aside>
 <p>Quand vous redescendez, les alarmes encore vraies s'affichent l'une après l'autre — voir <a href="#what-happens-to-the-alarms-while-the-level-is-high">Niveaux d'accès</a>.</p>
@@ -2203,7 +2203,7 @@
 <img src="../../assets/fig/mini/alarm-link-lost-pressure-en.png" alt="« Connection lost » pour trois capteurs de pression." width="320" height="240" class="scr scr-320" loading="lazy">
 <figcaption>« Connection lost » pour trois capteurs de pression.</figcaption>
 </figure>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-warning"><div class="co-h">AVERTISSEMENT</div>
 <p><strong>Un appareil qui ne répond pas n'est pas surveillé.</strong> Vérifiez encore une fois son raccordement d'après le schéma de câblage et le profil. Si vous ne trouvez pas la cause, appelez le service après-vente — voir <a href="#alarms-any-device">Appareil qui ne répond pas</a>.</p>
 </aside>
 <h2 id="check-that-every-sensor-is-under-control">3. Vérifier que chaque capteur est sous surveillance</h2>
@@ -2867,7 +2867,7 @@
 <p>Sans capteur de vitesse dans le profil, les trois rubriques de mode et <strong>« Speed calibration »</strong> sont masquées : le boîtier ne peut fonctionner qu'en mode <strong>« Flow »</strong>.</p>
 <p>La dose de consigne se règle sur l'écran d'accueil, pas ici — <a href="#set-the-target-rate">Modifier la dose de consigne</a>. Sa plage suit le mode : <strong>« Flow »</strong> de 1 à 1 500 graines par seconde, <strong>« Hybrid »</strong> de 1 à 200 graines par mètre, <strong>« Precise »</strong> de 0,5 à 50,0 graines par mètre.</p>
 <h2 id="what-a-change-does-to-the-statistics">Effet d'une modification sur les statistiques</h2>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-caution"><div class="co-h">ATTENTION</div>
 <p><strong>Une nouvelle largeur ou un changement de mode vers ou depuis « Precise » efface les statistiques de toutes les parcelles.</strong> Si une parcelle contient des données, le boîtier demande d'abord confirmation — pour la largeur <strong>« Need to erase statistics! »</strong> (les statistiques doivent être effacées !) avec <strong>« PLUS »</strong> pour <strong>« Yes »</strong> (oui), pour le mode un message indiquant que les statistiques doivent être effacées, avec <strong>« MENU »</strong> pour supprimer et <strong>« BACK »</strong> pour annuler. <strong>« No »</strong> (non) ou <strong>« BACK »</strong> conserve l'ancienne valeur. Notez les valeurs dont vous avez besoin avant de modifier.</p>
 </aside>
 <p>Un passage entre <strong>« Flow »</strong> et <strong>« Hybrid »</strong> conserve les statistiques.</p>
@@ -3564,7 +3564,7 @@
 </tbody>
 </table></div>
 <p>Un produit déjà dosé par un moteur électrique ne peut pas être choisi ici ; le boîtier passe au suivant qui est libre. Si aucun produit n'est libre, <strong>« Weight control »</strong> reste sur <strong>« No »</strong>.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-caution"><div class="co-h">ATTENTION</div>
 <p><strong>Modifier « Type of product », activer ou désactiver « Weight control », ou mettre sous ou hors surveillance un capteur de doseur à régulation au poids peut effacer les statistiques de la parcelle active.</strong> Si la parcelle contient déjà des données, le boîtier demande d'abord confirmation — <strong>« Need to erase statistics »</strong> pour la parcelle active ; <strong>« MENU »</strong> pour <strong>« Yes »</strong>, <strong>« BACK »</strong> pour <strong>« No »</strong>. Pour conserver les données, sélectionnez d'abord une parcelle vide (<a href="#start-a-new-field">Commencer une nouvelle parcelle</a>).</p>
 </aside>
 <h2 id="the-status-screen">L'écran d'état</h2>
@@ -3904,7 +3904,7 @@
 </table></div>
 <p>L'écran d'état d'un capteur de traceur n'affiche que les lignes communes — type, liaison et alarmes (<a href="#sensor-status-screen">L'écran d'état d'un capteur</a>). Un capteur de traceur ne déclenche que les alarmes que tout appareil peut déclencher : <strong>« Connection lost »</strong> et <strong>« Wrong device type! »</strong> — voir <a href="#alarms-any-device">Appareil qui ne répond pas</a>.</p>
 </section><section class="all-topic" id="device-configuration"><h1>Configuration des appareils</h1><p class="lead">À quoi sert la configuration des appareils sur le Hectare Mini et comment la préparer — un seul appareil sur le faisceau, le niveau Agronomist, le menu Sensors Configuration.</p><p>Chaque appareil du réseau de capteurs répond à sa propre <strong>adresse</strong>. L'adresse d'un capteur de graines est le numéro de son rang. Un capteur neuf ou remplacé doit recevoir la bonne adresse avant que le boîtier puisse le trouver. C'est la <strong>configuration des appareils</strong>, sous <strong>« Service »</strong> → <strong>« Sensors Configuration »</strong> (configuration des capteurs).</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-warning"><div class="co-h">AVERTISSEMENT</div>
 <p><strong>Ce travail concerne la mise en service et le remplacement d'un capteur de graines ou d'engrais.</strong> Il est le plus souvent réalisé en usine ou par un technicien agréé du service après-vente. Une adresse erronée fait répondre un capteur à la place d'un autre. N'essayez pas les rubriques inconnues du menu <strong>« Service »</strong> ; suivez uniquement ce manuel ou le technicien du service après-vente d'Agriwelt GmbH.</p>
 </aside>
 <h2 id="prepare">Préparation</h2>
@@ -5031,8 +5031,8 @@
   <div class="search-res" data-empty="Aucun résultat. Essayez un autre mot, ou le libellé affiché à l’écran."></div>
  </div>
 </div>
-<script>window.AW={root:"../../",lang:"fr",product:"mini",names:{"one": "Hectare One", "five": "Hectare 5", "mini": "Hectare Mini", "agrigate": "Agrigate", "install": "Montage sur le semoir"}};</script>
-<script src="../../assets/search-fr.js?v=2612101340" defer></script>
-<script src="../../assets/docs.js?v=2612101340" defer></script>
+<script>window.AW={root:"../../",lang:"fr",product:"mini",names:{"one": "Hectare One", "five": "Hectare 5", "mini": "Hectare Mini", "agrigate": "Agrigate", "install": "Montage du système sur le semoir"}};</script>
+<script src="../../assets/search-fr.js?v=2612101704" defer></script>
+<script src="../../assets/docs.js?v=2612101704" defer></script>
 </body>
 </html>

@@ -62,7 +62,7 @@ Les rangs sous la ligne sont hors surveillance volontairement : le panneau refu
 
 Pour savoir si la machine sème ou non, le panneau se fonde sur la **part de rangs qui sèment** — un réglage du capteur, 20 % par défaut. En fourrière, les rangs sortent de la surveillance ; au passage suivant, ils y reviennent, avec ou sans capteur de position de travail. Le panneau l'indique par le son : **trois bips courts** quand le semis s'arrête, **un bip court** quand il reprend.
 
-> **IMPORTANT**
+> **REMARQUE**
 >
 > **Lisez les colonnes par rapport à la ligne, pas les unes par rapport aux autres.** Au-dessus de la ligne, la section travaille. Au niveau de la ligne, elle ne travaille pas — quoi que fassent les voisines.
 

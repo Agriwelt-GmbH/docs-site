@@ -1,6 +1,6 @@
 ---
 title: Einen Kornsensor am Saatrohr montieren
-product: Montage an der Sämaschine
+product: Montage des Systems an der Sämaschine
 language: de
 firmware: 
 url: https://docs.agriwelt.com/de/install/mount-the-seed-sensor.html

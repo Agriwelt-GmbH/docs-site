@@ -24,7 +24,7 @@ The panel is not only an indicator. The dispenser electric motors, the liquid fe
 
 **Before you approach the implement,** stop the machine, switch the tractor ignition off and take the key with you. Do not rely on what the panel shows: a device whose control has been switched off reports nothing about its state.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **Above the Operator access level the panel shows no alarm messages.** A blocked tube, an empty hopper or a failed section is not reported. Return to **Operator** before working, or switch the panel off and on. See [Access levels](access-levels.md).
 

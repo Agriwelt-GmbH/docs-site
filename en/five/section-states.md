@@ -46,6 +46,6 @@ Both switches are items of the sensor's context menu — touch and hold the colu
 - **“Disable control”** / **“Enable control”**, at the Operator level. See [Take a sensor into or out of control](sensor-in-and-out-of-control.md).
 - **“Product application”**, at the Agronomist level. See [Access levels](access-levels.md).
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **A white column with ! looks quiet, but it is blind.** Whatever happens in that row — a blocked tube, a broken sensor — the panel reports nothing.

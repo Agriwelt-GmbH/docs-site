@@ -25,7 +25,7 @@ Das Menü **„Settings“** (Einstellungen) enthält die Einstellungen des Pane
 Das Menü **„Settings“** einer Einzelkornsämaschine mit Geschwindigkeitssensor im Modus **„Precise“** (Einzelkorn), auf der Ebene **„Operator“** (Fahrer), mit gewähltem Punkt **„Brightness,%“**.
 :::
 
-> **WICHTIG**
+> **HINWEIS**
 >
 > **Das Menü hat nicht immer dieselben Punkte.** Die Zugriffsebene, die Maschine im Profil und die Modi der Diagramme verändern es. Fehlt ein hier genannter Punkt, prüfen Sie diese drei, bevor Sie nach einer Störung suchen.
 

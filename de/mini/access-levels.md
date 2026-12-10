@@ -26,7 +26,7 @@ In dieser Anleitung steht bei jedem Parameter und Menüpunkt, welche Ebene er br
 
 ## Was mit den Alarmen geschieht, solange die Ebene hoch ist {#what-happens-to-the-alarms-while-the-level-is-high}
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Auf den Ebenen „Agronom“ und „Service“ zeigt das Panel keine Alarmfenster.** Eine Störung an einem Sensor löst weder ein Fenster noch ein Alarmsignal aus, bis die Ebene wieder **„Fahrer“** ist.
 

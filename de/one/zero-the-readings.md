@@ -26,6 +26,6 @@ Der Bildschirm Tabelle zählt von dem Moment an weiter, in dem seine Werte zulet
 
 **Nur die Zähler des Bildschirms Tabelle werden zurückgesetzt.** Die [Feldstatistik](statistics-screen.md) wird nicht angetastet; sie wird mit **„Statistik zurücksetzen“** im Menü des Bildschirms Statistik gelöscht.
 
-> **WICHTIG**
+> **VORSICHT**
 >
 > **Das Zurücksetzen lässt sich nicht rückgängig machen.** Tun Sie es, wenn Sie etwas Neues beginnen, nicht um den Bildschirm aufzuräumen.

@@ -64,7 +64,7 @@ Eine Drillmaschine mit zu hoch eingestellter Alarmschwelle. Die Diagramme sind a
 
 Ob die Maschine überhaupt sät, entscheidet das Panel nach dem **Anteil der säenden Reihen** — die Sensoreinstellung **„Percent of sowing,%“** (Anteil säender Reihen, %), standardmäßig 20 %. Am Vorgewende fallen die Reihen aus der Überwachung; im nächsten Durchgang kommen sie zurück, mit oder ohne Arbeitsstellungssensor. Das Panel sagt es mit Ton: **drei kurze Pieptöne**, wenn die Aussaat endet, **ein kurzer Piepton**, wenn sie wieder beginnt.
 
-> **WICHTIG**
+> **HINWEIS**
 >
 > **Lesen Sie die Säulen gegen die Linie, nicht gegeneinander.** Über der Linie arbeitet die Sektion. Unten an der Linie nicht — was immer die Nachbarn tun.
 

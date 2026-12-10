@@ -24,7 +24,7 @@ Die Werte der [Saattabelle](table-screen.md) — Kornzähler, Qualität, Doppelb
 
 Bei **„Ja“** werden die Werte **aller** Sensoren zurückgesetzt — Saatgut, Trockendünger und Flüssigdünger —, gleichgültig, welche Tabelle Sie ansehen. **Nur die Werte dieses Bildschirms**: Die Feldstatistik bleibt unberührt.
 
-> **WICHTIG**
+> **VORSICHT**
 >
 > **Das Zurücksetzen lässt sich nicht rückgängig machen.** Tun Sie es zu Beginn eines Feldes oder einer Partie, nicht um den Bildschirm aufzuräumen.
 

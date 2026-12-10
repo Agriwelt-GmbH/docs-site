@@ -88,6 +88,6 @@ Tippen Sie mit **zwei Fingern** auf den Bildschirm.
 | **„Save to SD-card“** (Auf SD-Karte speichern) | Schreibt einen Schlag oder alle auf die Speicherkarte. Angezeigt, solange eine Karte bereit ist. |
 | **„Zero statistics“** (Statistik nullen) | Löscht die Statistik des Schlags. Auf der Fahrerebene fragt das Panel zuerst nach der PIN einer höheren Ebene; oberhalb der Fahrerebene fragt es **„Are you sure?“** (Sind Sie sicher?). |
 
-> **WICHTIG**
+> **VORSICHT**
 >
 > **Die Statistik wird auch durch etwas anderes gelöscht.** Das Umschalten des Aussaat-Überwachungsmodus auf oder von „Precise“ oder das Ändern von **„Width, cm“** (Breite, cm) verlangt eine Bestätigung und **löscht, wenn Sie bestätigen, die Statistik jedes Schlags**. Sichern Sie zuvor auf der Speicherkarte, was Sie brauchen.

@@ -26,7 +26,7 @@ Die Ebene wird nur an einer Stelle gewechselt: **„Settings“** (Einstellungen
 
 Die PIN erfahren Sie bei Ihrem Händler oder beim Service.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Auf den Ebenen „Agronomist“ und „Service“ werden keine Alarmfenster angezeigt.** Beginnt die Aussaat auf einer solchen Ebene, warnt das Panel einmal in einem roten Fenster — siehe [User is Agronomist](alarms-access-level.md). Kehren Sie vor der Arbeit auf **„Operator“** zurück oder schalten Sie das Panel aus und wieder ein.
 

@@ -34,7 +34,7 @@ Your machine may not have every step — skip what it does not have. The main me
 
 Several of these settings need the Agronomist level — **“Seeding machine parameters”** among them. Raise the level ([Enable the Agronomist level](enable-agronomist-level.md)), do what needs it, drop back to Operator, do the rest.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **Step 8 is the one that ruins a day.** From the Agronomist level upwards the panel shows **no alarm windows but one**: a blocked tube is not reported. The one that still comes through is **“User is Agronomist! Alarms will not be shown!”** — raised **once**, when seeding starts at that level. Faults that are still present are reported once you are back at Operator. Check the level before every start, not once a season.
 

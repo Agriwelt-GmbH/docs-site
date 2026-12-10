@@ -42,7 +42,7 @@ Si les statistiques contiennent déjà du travail, le panneau demande d'abord de
 
 L'engrais ne peut être réglé sur **« Precise »** que si le semis est en **« Precise »**. Sur une machine à deux groupes de capteurs de graines, les deux éléments s'appellent **« Mode of seeding gr.A »** et **« Mode of seeding gr.B »** ; le groupe B ne peut être en **« Precise »** que si le groupe A l'est, donc réglez le groupe B sur **« Flow »** ou **« Hybrid »** avant de sortir le groupe A du mode **« Precise »**.
 
-> **IMPORTANT**
+> **ATTENTION**
 >
 > **Passer de « Precise » aux deux autres modes, ou l'inverse, exige une remise à zéro des statistiques** si une parcelle a du travail enregistré. Le panneau pose d'abord la question ; **« No »** conserve l'ancien mode.
 

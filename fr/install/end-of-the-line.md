@@ -1,6 +1,6 @@
 ---
 title: Fermer le bout de la ligne et le relier à la masse
-product: Montage sur le semoir
+product: Montage du système sur le semoir
 language: fr
 firmware: 
 url: https://docs.agriwelt.com/fr/install/end-of-the-line.html

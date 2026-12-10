@@ -64,7 +64,7 @@ A drill with the alarm level set too high. The diagrams have dropped out of cont
 
 Whether the machine is seeding at all, the panel decides by the **share of rows that are seeding** — the sensor setting **“Percent of sowing,%”**, 20 % by default. On the headland the rows drop out of control; on the next pass they come back, with or without a work position sensor. The panel says so with sound: **three short beeps** when the seeding stops, **one short beep** when it starts again.
 
-> **IMPORTANT**
+> **NOTE**
 >
 > **Read the columns against the line, not against each other.** Above the line the section works. Down at the line it does not — whatever the neighbours do.
 

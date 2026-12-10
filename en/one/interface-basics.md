@@ -92,6 +92,6 @@ An alarm window says **what happened**, **on what kind of device**, and **which 
 
 The other six buttons are dark and do nothing while an alarm window is open.
 
-> **IMPORTANT**
+> **NOTE**
 >
 > **Closing the window stops the sound, not the fault.** Alarms arrive one at a time and are closed one at a time. What each alarm means is in [How alarms work](how-alarms-work.md).

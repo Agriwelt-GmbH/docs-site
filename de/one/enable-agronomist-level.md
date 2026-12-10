@@ -34,7 +34,7 @@ Sie brauchen die PIN dieses Panels. Sie ist für jedes Panel eine andere; Sie st
 5. Das Menü **„Einstellungen“** erscheint wieder, nun mit den Punkten der neuen Ebene – zum Beispiel **„Sämaschinen-Parameter“**. Drücken Sie **„BACK“**, um es zu verlassen.
 :::
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Auf den Ebenen „Agronom“ und „Service“ werden keine Alarmfenster angezeigt.** Kehren Sie nach der Arbeit auf **„Fahrer“** zurück: Wiederholen Sie die Schritte 1–3, wählen Sie mit **„MINUS“** den Wert **„Fahrer“** und drücken Sie **„MENU“** – nach unten wird keine PIN abgefragt. Auch Aus- und Einschalten des Panels bewirkt dasselbe.
 

@@ -34,7 +34,7 @@ Il vous faut le code PIN de ce boîtier. Il est différent pour chaque boîtier�
 5. Le menu **« Settings »** réapparaît, avec désormais les rubriques du nouveau niveau — par exemple **« Seeding machine parameters »** (paramètres du semoir). Appuyez sur **« BACK »** pour quitter.
 :::
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Aux niveaux « Agronomist » et « Service », aucune fenêtre d'alarme n'est affichée.** Quand vous avez terminé, revenez au niveau **« Operator »** : répétez les étapes 1 à 3, choisissez **« Operator »** avec **« MINUS »** et appuyez sur **« MENU »** — aucun code PIN n'est demandé en descendant. Éteindre puis rallumer le boîtier produit le même effet.
 

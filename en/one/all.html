@@ -16,7 +16,7 @@
 
 <script>try{var t=localStorage.getItem('aw-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/docs.css?v=2612101340">
+<link rel="stylesheet" href="../../assets/docs.css?v=2612101704">
 </head>
 <body>
 <header class="top">
@@ -175,7 +175,7 @@
 </aside>
 <p><strong>Speed imitation makes the machine meter product without moving.</strong> With imitation switched on, the panel calculates as if the machine were driving and drives the dispenser motors and the pump accordingly. Switch imitation off before you leave the cab.</p>
 <p><strong>Before you approach the implement,</strong> stop the machine, switch the tractor ignition off and take the key with you. Do not rely on what the panel shows: a device whose control has been switched off reports nothing about its state.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-warning"><div class="co-h">WARNING</div>
 <p><strong>Above the Operator access level the panel shows no alarm messages.</strong> A blocked tube, an empty hopper or a failed section is not reported. Return to <strong>Operator</strong> before working, or switch the panel off and on. See <a href="#access-levels">Access levels</a>.</p>
 </aside>
 <h2 id="the-operators-workplace">The operator's workplace</h2>
@@ -408,7 +408,7 @@
 </tbody>
 </table></div>
 <p>The other six buttons are dark and do nothing while an alarm window is open.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-note"><div class="co-h">NOTE</div>
 <p><strong>Closing the window stops the sound, not the fault.</strong> Alarms arrive one at a time and are closed one at a time. What each alarm means is in <a href="#how-alarms-work">How alarms work</a>.</p>
 </aside>
 </section><section class="all-topic" id="quick-start"><h1>Quick start — getting ready and moving off</h1><p class="lead">The order of getting the machine ready, what to check before the field, what happens when you move off, and what to watch while working.</p><p>Your machine may not have every step — skip what it does not have.</p>
@@ -426,7 +426,7 @@
 </ol>
 </div>
 <p>Steps 1 and 2 are not at the same level. <strong>“Seeding machine parameters”</strong> and the speed calibration under it are <strong>Agronomist</strong>; the mass calibrations in the context menus are <strong>Operator</strong>. The usual order: raise the level to Agronomist (<a href="#enable-agronomist-level">Enable the Agronomist level</a>), do step 1, drop back to Operator, do the rest.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-warning"><div class="co-h">WARNING</div>
 <p><strong>Step 8 is the one that ruins a day.</strong> From Agronomist level upwards the panel suppresses <strong>every alarm but one</strong>: a blocked tube is not reported. The one that still comes through is <strong>“User is Agronomist! Alarms will not be shown!”</strong> — raised <strong>once</strong>, when seeding starts at that level. Dropping back to Operator raises the suppressed alarms again. Check the level before every start, not once a season.</p>
 </aside>
 <h3 id="sensor-parameters-to-check">Sensor parameters to check</h3>
@@ -773,7 +773,7 @@
 <figcaption>The same drill with a level set too high. Both diagrams have dropped out of control.</figcaption></figure>
 <p>Rows under the line are not under control on purpose: the panel refuses to guard a level that was set above what the machine really delivers. Lower the level until the columns stand above the line, or let the panel set it: <a href="#set-the-alarm-level">Set the alarm level automatically</a>.</p>
 <p>Whether the machine is seeding at all, the panel decides by the <strong>share of rows that are seeding</strong> — a sensor setting, 20 % by default. On the headland the rows drop out of control; on the next pass they come back, with or without a work position sensor. The panel says so with sound: <strong>three short beeps</strong> when the seeding stops, <strong>one short beep</strong> when it starts again.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-note"><div class="co-h">NOTE</div>
 <p><strong>Read the columns against the line, not against each other.</strong> Above the line the section works. Down at the line it does not — whatever the neighbours do.</p>
 </aside>
 <p>What every colour and symbol of a column means, and the four states of a section: <a href="#section-states">Column colours and section states</a>.</p>
@@ -988,7 +988,7 @@
 </tr>
 </tbody>
 </table></div>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-warning"><div class="co-h">WARNING</div>
 <p><strong>A switched-off indicator is not a quiet one — it is a blind one.</strong> White with <strong>!!!!</strong> means the panel does not watch that device at all. Nothing will be reported about it, however wrong it goes.</p>
 </aside>
 <h2 id="speed">Speed</h2>
@@ -1158,7 +1158,7 @@
 </tr>
 </tbody>
 </table></div>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-note"><div class="co-h">NOTE</div>
 <p><strong>Oil pressure and battery charge are watched only while the ignition is on.</strong> With the ignition off, their faults are not reported. See <a href="#alarms-tractor">Tractor and engine alarms</a>.</p>
 </aside>
 <h2 id="area">Area</h2>
@@ -1831,7 +1831,7 @@
 </tr>
 </tbody>
 </table></div>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-caution"><div class="co-h">CAUTION</div>
 <p><strong>The statistics are also erased by something else.</strong> Changing the seeding control mode between “Precise” and the others asks for confirmation and, if you confirm, <strong>erases the statistics of every field</strong>. Save what you need to the memory card first.</p>
 </aside>
 </section><section class="all-topic" id="motors-screen"><h1>The Motors screen</h1><p class="lead">The dispenser electric motors and the tramline actuators of the machine, one tile each — how to read a tile and how to reach a motor&#x27;s settings.</p><p>The Motors screen shows the dispenser electric motors of the machine, one tile each, and the tramline actuators if the machine has any. Look here when a row stops sowing and you want to know whether the motor is the reason.</p>
@@ -1998,7 +1998,7 @@
 </ol>
 </div>
 <p>On the second home screen the same works with <strong>“HOME”</strong>, or by touching and holding the hand.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-warning"><div class="co-h">WARNING</div>
 <p><strong>The lock is announced by the screen only.</strong> Look for the yellow hand before you start a pass. A locked machine drives a whole field and sows nothing.</p>
 </aside>
 <h2 id="what-the-lock-changes-elsewhere">What the lock changes elsewhere</h2>
@@ -2048,7 +2048,7 @@
 </div>
 <h2 id="take-it-back-into-control">Take it back into control</h2>
 <p>Do the same and choose <strong>“Enable control”</strong>. The panel asks <strong>“Are you sure that you want enable control?”</strong>; confirm with <strong>“Yes”</strong>. A seed sensor taken back into control shows a yellow <strong>?</strong> for a few seconds while it receives its settings.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-warning"><div class="co-h">WARNING</div>
 <p><strong>A switched-off sensor is blind, not quiet.</strong> Nothing about it is reported, however wrong it goes.</p>
 </aside>
 <h2 id="when-the-statistics-must-be-erased">When the statistics must be erased</h2>
@@ -2068,7 +2068,7 @@
 </div>
 <p><strong>“No”</strong>, <strong>“MINUS”</strong> or <strong>“BACK”</strong> leaves everything as it was.</p>
 <p><strong>Only the counters of the Table screen are zeroed.</strong> The <a href="#statistics-screen">field statistics</a> are not touched; they are erased with <strong>“Zero statistics”</strong> in the menu of the Statistics screen.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-caution"><div class="co-h">CAUTION</div>
 <p><strong>Zeroing cannot be undone.</strong> Do it when you start something new, not to tidy the screen.</p>
 </aside>
 </section><section class="all-topic" id="fill-the-disks"><h1>Fill the disks with seeds</h1><p class="lead">Turn the seed disks of a planter with dispenser motors until every disk holds seed, so that sowing starts from the first metre — how to run it and read the result.</p><p>This applies only to planters with seed <strong>dispenser electric motors</strong> in the <strong>“Precise”</strong> control mode. Without motors in the profile, or in another mode, the menu item is not shown.</p>
@@ -2411,7 +2411,7 @@
 <h2 id="switch-the-level">Switch the level</h2>
 <p>The level is changed in the <strong>“Settings”</strong> menu, item <strong>“User”</strong>, and nowhere else — there is no button combination for it. Going <strong>up</strong> a level asks for the PIN; going <strong>down</strong> does not. Step by step, with the screens: <a href="#enable-agronomist-level">Enable the Agronomist level</a>.</p>
 <p>The PIN is different for every panel. Take it from the device passport or ask the service support.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-warning"><div class="co-h">WARNING</div>
 <p><strong>At “Agronomist” and “Service” no alarm windows are shown.</strong> The panel warns about it in a red window — see <a href="#alarms-access-level">User is Agronomist</a>. Return to <strong>“Operator”</strong> before you work — or switch the panel off and on.</p>
 </aside>
 <h2 id="what-happens-to-the-alarms-while-the-level-is-high">What happens to the alarms while the level is high</h2>
@@ -2443,7 +2443,7 @@
 <li><p>The <strong>“Settings”</strong> menu returns, now with the items of the new level — for example <strong>“Seeding machine parameters”</strong>. Press <strong>“BACK”</strong> to leave.</p></li>
 </ol>
 </div>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-warning"><div class="co-h">WARNING</div>
 <p><strong>At “Agronomist” and “Service” no alarm windows are shown.</strong> When you have finished, return to <strong>“Operator”</strong>: repeat steps 1–3, choose <strong>“Operator”</strong> with <strong>“MINUS”</strong> and press <strong>“MENU”</strong> — no PIN is asked going down. Switching the panel off and on does the same.</p>
 </aside>
 <p>When you come back down, the alarms that are still true are shown one after another. See <a href="#what-happens-to-the-alarms-while-the-level-is-high">Access levels</a>.</p>
@@ -2631,7 +2631,7 @@
 <li><strong>Scroll bar.</strong> More items follow below.</li>
 </ol>
 <figcaption>The <strong>“Settings”</strong> menu of a drill with a speed sensor, at the <strong>“Agronomist”</strong> level.</figcaption></figure>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-note"><div class="co-h">NOTE</div>
 <p><strong>The menu does not always have the same items.</strong> The access level, the machine in the profile and the display mode of the diagrams change it. If an item named here is missing, check those three before looking for a fault.</p>
 </aside>
 <h2 id="the-items">The items</h2>
@@ -2805,7 +2805,7 @@
 </tr>
 </tbody>
 </table></div>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-caution"><div class="co-h">CAUTION</div>
 <p><strong>Switching between “Precise” and the other two modes demands a reset of the statistics</strong> if any field has work recorded in it.</p>
 </aside>
 <h2 id="mode-of-liquid-fertilizer">Mode of liquid fertilizer</h2>
@@ -4282,7 +4282,7 @@
 </tr>
 </tbody>
 </table></div>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-caution"><div class="co-h">CAUTION</div>
 <p><strong>The current and temperature limits protect the motor.</strong> They are the controller's own protection thresholds: set them from the data sheet of the motor, not by trying values until the alarms stop.</p>
 </aside>
 <p>The items <strong>“PID kP”</strong>, <strong>“PID kI”</strong>, <strong>“PID kD”</strong>, <strong>“TURBINA”</strong>, <strong>“TIME1”</strong>, <strong>“SPEED1”</strong>, <strong>“TIME2”</strong>, <strong>“SPEED2”</strong>, <strong>“!! Temp,*C”</strong>, <strong>“I_peak,A”</strong>, <strong>“I_push,A”</strong>, <strong>“I_hilo,A”</strong> and their time partners read the same in every language of the panel.</p>
@@ -5725,8 +5725,8 @@
   <div class="search-res" data-empty="Nothing found. Try another word, or the name shown on the screen."></div>
  </div>
 </div>
-<script>window.AW={root:"../../",lang:"en",product:"one",names:{"one": "Hectare One", "five": "Hectare 5", "mini": "Hectare Mini", "agrigate": "Agrigate", "install": "Installation on the seeder"}};</script>
-<script src="../../assets/search-en.js?v=2612101340" defer></script>
-<script src="../../assets/docs.js?v=2612101340" defer></script>
+<script>window.AW={root:"../../",lang:"en",product:"one",names:{"one": "Hectare One", "five": "Hectare 5", "mini": "Hectare Mini", "agrigate": "Agrigate", "install": "Installing the system on the seeder"}};</script>
+<script src="../../assets/search-en.js?v=2612101704" defer></script>
+<script src="../../assets/docs.js?v=2612101704" defer></script>
 </body>
 </html>

@@ -92,6 +92,6 @@ Ein Alarmfenster sagt, **was geschehen ist**, **an welcher Art von Gerät** und 
 
 Die übrigen sechs Tasten sind dunkel und bewirken nichts, solange ein Alarmfenster offen ist.
 
-> **WICHTIG**
+> **HINWEIS**
 >
 > **Das Schließen des Fensters beendet den Ton, nicht die Störung.** Alarme kommen einzeln und werden einzeln geschlossen. Was jeder Alarm bedeutet, steht unter [So arbeiten Alarme](how-alarms-work.md).

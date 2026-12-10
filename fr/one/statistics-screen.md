@@ -90,6 +90,6 @@ Appuyez sur **« MENU »**, ou touchez avec deux doigts.
 | **« Save to SD-card »** (enregistrer sur carte SD) | Écrit un champ, ou tous, sur la carte mémoire. Affiché tant qu'une carte est dans le logement. |
 | **« Zero statistics »** (remettre les statistiques à zéro) | Efface les statistiques. |
 
-> **IMPORTANT**
+> **ATTENTION**
 >
 > **Les statistiques sont aussi effacées par autre chose.** Changer le mode de contrôle du semis entre « Precise » et les autres demande une confirmation et, si vous confirmez, **efface les statistiques de tous les champs**. Enregistrez d'abord sur la carte mémoire ce dont vous avez besoin.

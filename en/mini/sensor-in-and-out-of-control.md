@@ -12,7 +12,7 @@ Switch the watching of a single sensor, motor or actuator off and on with the se
 
 A sensor taken **out of control** is no longer watched: it raises no alarms, and its indicator shows the blinking not-controlled sign. Do it only to keep working with a faulty sensor until it is repaired — and take it back into control afterwards.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **A sensor out of control is blind, not quiet.** Nothing about that line or device is watched any more. A motor out of control is not driven either: its row is not sown.
 

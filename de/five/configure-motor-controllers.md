@@ -81,7 +81,7 @@ Das Menü **„Parameters“** des Universalcontrollers:
 | **„I_hilo,A“** / **„I_hilo,Sec“** | die Schwelle des Dauerstroms und ihre Zeit |
 | **„Set“** | schreibt alles, an der gewählten Adressgruppe |
 
-> **WICHTIG**
+> **VORSICHT**
 >
 > **Die Grenzen für Strom und Temperatur schützen den Motor.** Sie sind die eigenen Schutzschwellen des Controllers: Stellen Sie sie nach dem Datenblatt des Motors ein, nicht durch Probieren von Werten, bis die Alarme aufhören.
 

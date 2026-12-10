@@ -46,6 +46,6 @@ Beide Schalter sind Einträge im Kontextmenü des Sensors — berühren und halt
 - **„Disable control“** (Überwachung ausschalten) / **„Enable control“** (Überwachung einschalten), auf der Fahrerebene. Siehe [Sensor in die Überwachung nehmen oder herausnehmen](sensor-in-and-out-of-control.md).
 - **„Product application“** (Produktausbringung), auf der Agronomenebene. Siehe [Zugriffsebenen](access-levels.md).
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Eine weiße Säule mit ! sieht ruhig aus, ist aber blind.** Was immer in dieser Reihe geschieht — ein verstopftes Saatrohr, ein defekter Sensor —, das Panel meldet nichts.

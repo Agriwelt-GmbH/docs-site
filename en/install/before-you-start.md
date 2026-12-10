@@ -1,6 +1,6 @@
 ---
 title: Before you start
-product: Installation on the seeder
+product: Installing the system on the seeder
 language: en
 firmware: 
 url: https://docs.agriwelt.com/en/install/before-you-start.html

@@ -1,6 +1,6 @@
 ---
 title: A row is missing on the screen
-product: Installation on the seeder
+product: Installing the system on the seeder
 language: en
 firmware: 
 url: https://docs.agriwelt.com/en/install/a-row-is-missing.html

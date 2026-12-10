@@ -1,6 +1,6 @@
 ---
 title: Remplacer un capteur
-product: Montage sur le semoir
+product: Montage du système sur le semoir
 language: fr
 firmware: 
 url: https://docs.agriwelt.com/fr/install/replace-a-seed-sensor.html

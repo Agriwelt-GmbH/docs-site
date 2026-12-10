@@ -40,6 +40,6 @@ Enthält das Feld bereits Daten zu anderen Produkten, als die Maschine jetzt aus
 
 Die Statistik dieses Feldes wird endgültig gelöscht. Die Summen über die Lebensdauer unter **„Wegstrecke“** bleiben unberührt.
 
-> **WICHTIG**
+> **VORSICHT**
 >
 > **Die Statistik kann auch durch andere Änderungen gelöscht werden.** Einen Motor in die Überwachung zu nehmen oder aus ihr zu nehmen oder den Produkttyp eines Motors zu ändern, kann verlangen, dass zuerst die Statistik des aktiven Feldes gelöscht wird. Wechseln Sie vor solchen Änderungen zu einem leeren Feld, wenn Sie die Daten behalten wollen.

@@ -32,7 +32,7 @@ Ein Sensor **außerhalb der Überwachung** wird nicht überwacht: Das Panel lös
 
 Gehen Sie genauso vor und wählen Sie **„Enable control“** (Überwachung einschalten). Beim ersten Mal in einer Sitzung fragt das Panel **„Are you sure that you want enable control?“**; bestätigen Sie mit **„Yes“**. Ein Kornsensor, der wieder in die Überwachung genommen wurde, zeigt einige Sekunden ein gelbes **?**, während er seine Einstellungen erhält.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Ein abgeschalteter Sensor ist blind, nicht still.** Nichts über ihn wird gemeldet, wie falsch er auch läuft.
 

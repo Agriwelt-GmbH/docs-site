@@ -28,7 +28,7 @@ Un maintien du doigt **sur une icône** de la colonne ouvre à la place le menu 
 
 Sur le [second écran d'accueil](second-home-screen.md), maintenez le doigt sur le **symbole stop** — même verrouillage, même bip.
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Le verrouillage n'est annoncé que par l'écran.** Cherchez la main jaune avant de démarrer une passe. Une machine verrouillée parcourt toute une parcelle sans rien semer.
 

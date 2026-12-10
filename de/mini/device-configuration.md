@@ -12,7 +12,7 @@ Wofür die Gerätekonfiguration am Hectare Mini dient und wie Sie sie vorbereite
 
 Jedes Gerät im Sensornetz antwortet unter seiner eigenen **Adresse**. Die Adresse eines Kornsensors ist die Nummer seiner Reihe. Ein neuer oder ersetzter Sensor muss die richtige Adresse erhalten, bevor das Panel ihn finden kann. Das ist die **Gerätekonfiguration**, unter **„Service“** → **„Sensorkonfiguration“**.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Diese Arbeit gehört zur Inbetriebnahme und zum Austausch eines Korn- oder Düngersensors.** Sie wird meist im Werk oder von einem autorisierten Servicetechniker erledigt. Eine falsche Adresse lässt einen Sensor anstelle eines anderen antworten. Probieren Sie keine unbekannten Punkte des Menüs **„Service“** aus; folgen Sie nur dieser Anleitung oder dem Servicetechniker der Agriwelt GmbH.
 

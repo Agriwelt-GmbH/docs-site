@@ -34,7 +34,7 @@ Votre machine n'a peut-être pas toutes les étapes — sautez celles qu'elle n'
 
 Plusieurs de ces réglages exigent le niveau Agronomist — **« Seeding machine parameters »** entre autres. Montez le niveau ([Activer le niveau Agronomist](enable-agronomist-level.md)), faites ce qui l'exige, redescendez à Operator, faites le reste.
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **L'étape 8 est celle qui gâche une journée.** À partir du niveau Agronomist, le panneau n'affiche **aucune fenêtre d'alarme sauf une** : un tube bouché n'est pas signalé. Celle qui passe quand même est **« User is Agronomist! Alarms will not be shown! »** (l'utilisateur est Agronomist ! les alarmes ne seront pas affichées !) — émise **une seule fois**, au démarrage du semis à ce niveau. Les défauts encore présents sont signalés dès que vous êtes revenu à Operator. Vérifiez le niveau avant chaque démarrage, pas une fois par saison.
 

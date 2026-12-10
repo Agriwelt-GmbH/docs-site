@@ -26,7 +26,7 @@ Le niveau se change à un seul endroit : **« Settings »** (réglages) → *
 
 Demandez le code à votre concessionnaire ou au service d'assistance.
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Aux niveaux « Agronomist » et « Service », aucune fenêtre d'alarme ne s'affiche.** Quand le semis démarre à un tel niveau, le panneau en avertit une seule fois dans une fenêtre rouge — voir [User is Agronomist](alarms-access-level.md). Revenez au niveau **« Operator »** avant de travailler, ou éteignez puis rallumez le panneau.
 

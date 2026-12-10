@@ -24,7 +24,7 @@ Les chiffres du [tableau de semis](table-screen.md) — compteurs de graines, qu
 
 Avec **« Yes »**, les relevés de **tous** les capteurs sont remis à zéro — semences, engrais solide et engrais liquide — quel que soit le tableau affiché. **Seuls les relevés de cet écran** : les statistiques de parcelle ne sont pas touchées.
 
-> **IMPORTANT**
+> **ATTENTION**
 >
 > **Une remise à zéro est irréversible.** Faites-la au début d'une parcelle ou d'un lot, pas pour mettre de l'ordre à l'écran.
 

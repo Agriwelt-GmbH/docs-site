@@ -12,7 +12,7 @@ url: https://docs.agriwelt.com/fr/mini/device-configuration.html
 
 Chaque appareil du réseau de capteurs répond à sa propre **adresse**. L'adresse d'un capteur de graines est le numéro de son rang. Un capteur neuf ou remplacé doit recevoir la bonne adresse avant que le boîtier puisse le trouver. C'est la **configuration des appareils**, sous **« Service »** → **« Sensors Configuration »** (configuration des capteurs).
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Ce travail concerne la mise en service et le remplacement d'un capteur de graines ou d'engrais.** Il est le plus souvent réalisé en usine ou par un technicien agréé du service après-vente. Une adresse erronée fait répondre un capteur à la place d'un autre. N'essayez pas les rubriques inconnues du menu **« Service »** ; suivez uniquement ce manuel ou le technicien du service après-vente d'Agriwelt GmbH.
 

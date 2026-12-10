@@ -38,7 +38,7 @@ Three modes each:
 | **“Hybrid”** | seeds per metre | grain drills — recommended |
 | **“Precise”** | seeds per metre, with skips and doubles counted | precision planters |
 
-> **IMPORTANT**
+> **CAUTION**
 >
 > **Switching between “Precise” and the other two modes demands a reset of the statistics** if any field has work recorded in it.
 

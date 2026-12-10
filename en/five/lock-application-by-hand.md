@@ -28,7 +28,7 @@ A touch and hold **on an icon** of the column opens the context menu of that dev
 
 On the [second home screen](second-home-screen.md), touch and hold the **stop symbol** — the same lock, the same beep.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **The lock is announced by the screen only.** Look for the yellow hand before you start a pass. A locked machine drives a whole field and sows nothing.
 

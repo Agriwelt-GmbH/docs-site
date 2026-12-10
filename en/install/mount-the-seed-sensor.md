@@ -1,6 +1,6 @@
 ---
 title: Fit a seed sensor on the seed tube
-product: Installation on the seeder
+product: Installing the system on the seeder
 language: en
 firmware: 
 url: https://docs.agriwelt.com/en/install/mount-the-seed-sensor.html

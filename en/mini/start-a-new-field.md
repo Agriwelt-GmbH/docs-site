@@ -40,6 +40,6 @@ If the field already holds data from other products than the machine applies now
 
 The statistics of that field are erased for good. The lifetime totals under **“Mileage”** are not affected.
 
-> **IMPORTANT**
+> **CAUTION**
 >
 > **The statistics can also be erased by other changes.** Taking a motor into or out of control, or changing the product type of a motor, can demand that the statistics of the active field be erased first. Switch to an empty field before such changes if you want to keep the data.

@@ -62,7 +62,7 @@ Reihen unter der Linie werden absichtlich nicht überwacht: Das Panel weigert si
 
 Ob die Maschine überhaupt sät, entscheidet das Panel anhand des **Anteils der säenden Reihen** — eine Sensoreinstellung, ab Werk 20 %. Am Vorgewende fallen die Reihen aus der Überwachung; beim nächsten Durchgang kommen sie zurück, mit oder ohne Arbeitsstellungssensor. Das Panel meldet es mit Ton: **drei kurze Signale**, wenn die Aussaat aufhört, **ein kurzes Signal**, wenn sie wieder beginnt.
 
-> **WICHTIG**
+> **HINWEIS**
 >
 > **Lesen Sie die Säulen gegen die Linie, nicht gegeneinander.** Über der Linie arbeitet die Sektion. Unten an der Linie arbeitet sie nicht — ganz gleich, was die Nachbarn tun.
 

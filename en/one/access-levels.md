@@ -28,7 +28,7 @@ The level is changed in the **“Settings”** menu, item **“User”**, and no
 
 The PIN is different for every panel. Take it from the device passport or ask the service support.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **At “Agronomist” and “Service” no alarm windows are shown.** The panel warns about it in a red window — see [User is Agronomist](alarms-access-level.md). Return to **“Operator”** before you work — or switch the panel off and on.
 

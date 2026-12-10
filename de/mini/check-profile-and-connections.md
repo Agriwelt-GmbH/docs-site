@@ -46,7 +46,7 @@ Antworten mehrere Geräte einer Art nicht, listet ein Fenster alle ihre Nummern 
 
 ![„Verbindung weg“ für drei Drucksensoren.](figures/alarm-link-lost-pressure)
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Ein Gerät, das nicht antwortet, wird nicht überwacht.** Prüfen Sie seinen Anschluss noch einmal anhand des Schaltplans und des Profils. Finden Sie die Ursache nicht, wenden Sie sich an den Service – siehe [Gerät antwortet nicht](alarms-any-device.md).
 

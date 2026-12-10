@@ -1,6 +1,6 @@
 ---
 title: Poser un capteur sur le tube de descente
-product: Montage sur le semoir
+product: Montage du système sur le semoir
 language: fr
 firmware: 
 url: https://docs.agriwelt.com/fr/install/mount-the-seed-sensor.html

@@ -239,7 +239,7 @@
 - [Terms used in this manual](https://docs.agriwelt.com/en/mini/terms.md): The words of the Hectare Mini manual in one place — from active field and alarm level to singulation, spacing and tramline rhythm.
 - [Before you contact support](https://docs.agriwelt.com/en/mini/before-you-contact-us.md): What to check, what to write down and which photos to take before you ask for help with a Hectare Mini — and whom to ask first.
 
-## Installation on the seeder
+## Installing the system on the seeder
 
 - [Whole manual as one file](https://docs.agriwelt.com/en/install/llms-full.txt)
 - [Before you start](https://docs.agriwelt.com/en/install/before-you-start.md): What this section covers, what you need at the machine, and the order of the work — the same for every Agriwelt monitor.

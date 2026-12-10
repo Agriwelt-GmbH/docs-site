@@ -1,6 +1,6 @@
 ---
 title: Close the end of the line and earth it
-product: Installation on the seeder
+product: Installing the system on the seeder
 language: en
 firmware: 
 url: https://docs.agriwelt.com/en/install/end-of-the-line.html

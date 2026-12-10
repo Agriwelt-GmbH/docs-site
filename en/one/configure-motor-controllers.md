@@ -83,7 +83,7 @@ The **“Parameters”** menu of the universal controller:
 | **“I_hilo,A”** / **“I_hilo,Sec”** | the sustained-current threshold and its time |
 | **“Set”** | writes all of it, at the chosen address group |
 
-> **IMPORTANT**
+> **CAUTION**
 >
 > **The current and temperature limits protect the motor.** They are the controller's own protection thresholds: set them from the data sheet of the motor, not by trying values until the alarms stop.
 

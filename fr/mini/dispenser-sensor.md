@@ -44,7 +44,7 @@ Le boîtier suit jusqu'à trois produits au poids. Les doseurs qui appliquent le
 
 Un produit déjà dosé par un moteur électrique ne peut pas être choisi ici ; le boîtier passe au suivant qui est libre. Si aucun produit n'est libre, **« Weight control »** reste sur **« No »**.
 
-> **IMPORTANT**
+> **ATTENTION**
 >
 > **Modifier « Type of product », activer ou désactiver « Weight control », ou mettre sous ou hors surveillance un capteur de doseur à régulation au poids peut effacer les statistiques de la parcelle active.** Si la parcelle contient déjà des données, le boîtier demande d'abord confirmation — **« Need to erase statistics »** pour la parcelle active ; **« MENU »** pour **« Yes »**, **« BACK »** pour **« No »**. Pour conserver les données, sélectionnez d'abord une parcelle vide ([Commencer une nouvelle parcelle](start-a-new-field.md)).
 

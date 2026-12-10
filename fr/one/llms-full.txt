@@ -123,7 +123,7 @@ Le panneau n'est pas qu'un afficheur. Les moteurs électriques des doseurs, la p
 
 **Avant de vous approcher de la machine,** arrêtez le tracteur, coupez le contact et emportez la clé. Ne vous fiez pas à ce qu'affiche le panneau : un appareil dont la surveillance a été désactivée ne signale rien de son état.
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Au-dessus du niveau d'accès Operator, le panneau n'affiche aucun message d'alarme.** Un tube bouché, une trémie vide ou une section défaillante ne sont pas signalés. Revenez au niveau **Operator** avant de travailler, ou éteignez puis rallumez le panneau. Voir [Niveaux d'accès](access-levels.md).
 
@@ -296,7 +296,7 @@ Une fenêtre d'alarme indique **ce qui s'est passé**, **sur quel type d'apparei
 
 Les six autres boutons sont éteints et ne font rien tant qu'une fenêtre d'alarme est ouverte.
 
-> **IMPORTANT**
+> **REMARQUE**
 >
 > **Fermer la fenêtre arrête le son, pas le défaut.** Les alarmes arrivent une à une et se ferment une à une. Ce que signifie chaque alarme figure dans [Comment fonctionnent les alarmes](how-alarms-work.md).
 
@@ -327,7 +327,7 @@ Votre machine n'a peut-être pas toutes ces étapes — passez celles qu'elle n'
 
 Les étapes 1 et 2 ne sont pas au même niveau. **« Seeding machine parameters »** et le calibrage de la vitesse qui s'y trouve relèvent du niveau **Agronomist** ; les calibrages en masse des menus contextuels relèvent du niveau **Operator**. L'ordre habituel : passer au niveau Agronomist ([Activer le niveau Agronomist](enable-agronomist-level.md)), faire l'étape 1, revenir à Operator, faire le reste.
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **L'étape 8 est celle qui gâche une journée.** À partir du niveau Agronomist, le panneau supprime **toutes les alarmes sauf une** : un tube bouché n'est pas signalé. La seule qui passe encore est **« User is Agronomist! Alarms will not be shown! »** (l'utilisateur est Agronomist ! les alarmes ne seront pas affichées !) — émise **une fois**, au début du semis à ce niveau. Le retour au niveau Operator rétablit les alarmes supprimées. Vérifiez le niveau avant chaque départ, pas une fois par saison.
 
@@ -581,7 +581,7 @@ Les rangs sous la ligne sont hors surveillance volontairement : le panneau refu
 
 Pour savoir si la machine sème ou non, le panneau se fonde sur la **part de rangs qui sèment** — un réglage du capteur, 20 % par défaut. En fourrière, les rangs sortent de la surveillance ; au passage suivant, ils y reviennent, avec ou sans capteur de position de travail. Le panneau l'indique par le son : **trois bips courts** quand le semis s'arrête, **un bip court** quand il reprend.
 
-> **IMPORTANT**
+> **REMARQUE**
 >
 > **Lisez les colonnes par rapport à la ligne, pas les unes par rapport aux autres.** Au-dessus de la ligne, la section travaille. Au niveau de la ligne, elle ne travaille pas — quoi que fassent les voisines.
 
@@ -706,7 +706,7 @@ Presque tous les indicateurs suivent la même règle. Apprenez-la une fois et vo
 | Icône alternant avec un **?** rouge | Un appareil d'un mauvais type répond à sa place. La valeur s'affiche **????**. |
 | ![](figures/icons/work-blocked.png){height=32px} Icône **jaune** | Pas un défaut. Un état que vous avez choisi ou qui demande votre attention : machine relevée, traceurs relevés, contact coupé, application verrouillée à la main. |
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Un indicateur désactivé n'est pas un indicateur silencieux — c'est un indicateur aveugle.** Blanc avec **!!!!** signifie que le panneau ne surveille pas du tout cet appareil. Rien ne sera signalé à son sujet, quelle que soit la gravité de la panne.
 
@@ -792,7 +792,7 @@ Les capteurs du moteur qui entraîne la turbine.
 | Niveau de carburant | Normal | **Rouge :** il reste peu de carburant dans le réservoir. |
 | Filtre à air | Normal | **Rouge :** le filtre à air est colmaté ; nettoyez-le ou remplacez-le. |
 
-> **IMPORTANT**
+> **REMARQUE**
 >
 > **La pression d'huile et la charge de la batterie ne sont surveillées que contact mis.** Contact coupé, leurs défauts ne sont pas signalés. Voir [Alarmes du tracteur et du moteur](alarms-tractor.md).
 
@@ -1161,7 +1161,7 @@ Appuyez sur **« MENU »**, ou touchez avec deux doigts.
 | **« Save to SD-card »** (enregistrer sur carte SD) | Écrit un champ, ou tous, sur la carte mémoire. Affiché tant qu'une carte est dans le logement. |
 | **« Zero statistics »** (remettre les statistiques à zéro) | Efface les statistiques. |
 
-> **IMPORTANT**
+> **ATTENTION**
 >
 > **Les statistiques sont aussi effacées par autre chose.** Changer le mode de contrôle du semis entre « Precise » et les autres demande une confirmation et, si vous confirmez, **efface les statistiques de tous les champs**. Enregistrez d'abord sur la carte mémoire ce dont vous avez besoin.
 
@@ -1271,7 +1271,7 @@ Le verrouillage manuel arrête **toute application de produit** : les moteurs d
 
 Sur le deuxième écran d'accueil, la même action fonctionne avec **« HOME »**, ou en touchant et maintenant la main.
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Le verrouillage n'est annoncé que par l'écran.** Cherchez la main jaune avant de commencer un passage. Une machine verrouillée parcourt un champ entier et ne sème rien.
 
@@ -1336,7 +1336,7 @@ Un capteur **hors surveillance** n'est pas surveillé : le panneau ne déclench
 
 Procédez de la même façon et choisissez **« Enable control »** (activer la surveillance). Le panneau demande **« Are you sure that you want enable control? »** (voulez-vous vraiment activer la surveillance ?) ; confirmez par **« Yes »**. Un capteur de graines remis sous surveillance affiche un **?** jaune pendant quelques secondes, le temps de recevoir ses réglages.
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Un capteur désactivé est aveugle, pas silencieux.** Rien à son sujet n'est signalé, quelle que soit la gravité de la panne.
 
@@ -1365,7 +1365,7 @@ L'écran Table (tableau) continue de compter depuis le moment où ses mesures on
 
 **Seuls les compteurs de l'écran Table sont remis à zéro.** Les [statistiques du champ](statistics-screen.md) ne sont pas touchées ; elles s'effacent avec **« Zero statistics »** (remettre les statistiques à zéro) dans le menu de l'écran Statistics.
 
-> **IMPORTANT**
+> **ATTENTION**
 >
 > **La remise à zéro est irréversible.** Faites-la quand vous commencez quelque chose de nouveau, pas pour ranger l'écran.
 
@@ -1631,7 +1631,7 @@ Le niveau se change dans le menu **« Settings »** (réglages), rubrique **«
 
 Le code PIN est différent pour chaque boîtier. Reportez-vous au passeport de l'appareil ou adressez-vous au support technique.
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Aux niveaux « Agronomist » et « Service », aucune fenêtre d'alarme n'est affichée.** Le boîtier vous en avertit dans une fenêtre rouge ; voir [User is Agronomist](alarms-access-level.md). Revenez au niveau **« Operator »** avant de travailler, ou éteignez puis rallumez le boîtier.
 
@@ -1666,7 +1666,7 @@ Il vous faut le code PIN de ce boîtier. Il est différent pour chaque boîtier�
 5. Le menu **« Settings »** réapparaît, avec désormais les rubriques du nouveau niveau — par exemple **« Seeding machine parameters »** (paramètres du semoir). Appuyez sur **« BACK »** pour quitter.
 :::
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Aux niveaux « Agronomist » et « Service », aucune fenêtre d'alarme n'est affichée.** Quand vous avez terminé, revenez au niveau **« Operator »** : répétez les étapes 1 à 3, choisissez **« Operator »** avec **« MINUS »** et appuyez sur **« MENU »** — aucun code PIN n'est demandé en descendant. Éteindre puis rallumer le boîtier produit le même effet.
 
@@ -1804,7 +1804,7 @@ Le menu **« Settings »** (réglages) contient les réglages du boîtier lui-
 Le menu **« Settings »** d'un semoir équipé d'un capteur de vitesse, au niveau **« Agronomist »**.
 :::
 
-> **IMPORTANT**
+> **REMARQUE**
 >
 > **Le menu n'a pas toujours les mêmes rubriques.** Le niveau d'accès, la machine déclarée dans le profil et le mode d'affichage des diagrammes le modifient. Si une rubrique citée ici manque, vérifiez ces trois points avant de chercher une panne.
 
@@ -1884,7 +1884,7 @@ Trois modes dans chaque cas (**« Mode of fertilizers »** : mode d'engrais)�
 | **« Hybrid »** | graines par mètre | semoirs en ligne — recommandé |
 | **« Precise »** | graines par mètre, manques et doubles comptés | semoirs monograine de précision |
 
-> **IMPORTANT**
+> **ATTENTION**
 >
 > **Le passage entre « Precise » et l'un des deux autres modes exige une remise à zéro des statistiques** si un champ contient déjà du travail enregistré.
 
@@ -2690,7 +2690,7 @@ Le menu **« Parameters »** du contrôleur universel :
 | **« I_hilo,A »** / **« I_hilo,Sec »** | le seuil de courant soutenu et sa durée |
 | **« Set »** | écrit l'ensemble, au groupe d'adresses choisi |
 
-> **IMPORTANT**
+> **ATTENTION**
 >
 > **Les limites de courant et de température protègent le moteur.** Ce sont les seuils de protection propres au contrôleur : réglez-les d'après la fiche technique du moteur, et non en essayant des valeurs jusqu'à ce que les alarmes cessent.
 

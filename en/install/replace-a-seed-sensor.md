@@ -1,6 +1,6 @@
 ---
 title: Replace a seed sensor
-product: Installation on the seeder
+product: Installing the system on the seeder
 language: en
 firmware: 
 url: https://docs.agriwelt.com/en/install/replace-a-seed-sensor.html

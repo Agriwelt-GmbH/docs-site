@@ -26,6 +26,6 @@ L'écran Table (tableau) continue de compter depuis le moment où ses mesures on
 
 **Seuls les compteurs de l'écran Table sont remis à zéro.** Les [statistiques du champ](statistics-screen.md) ne sont pas touchées ; elles s'effacent avec **« Zero statistics »** (remettre les statistiques à zéro) dans le menu de l'écran Statistics.
 
-> **IMPORTANT**
+> **ATTENTION**
 >
 > **La remise à zéro est irréversible.** Faites-la quand vous commencez quelque chose de nouveau, pas pour ranger l'écran.

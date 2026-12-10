@@ -1015,7 +1015,7 @@ On the Motors screen a locked motor shows a yellow **STOP** — see [The Motors 
 
 A sensor taken **out of control** is no longer watched: it raises no alarms, and its indicator shows the blinking not-controlled sign. Do it only to keep working with a faulty sensor until it is repaired — and take it back into control afterwards.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **A sensor out of control is blind, not quiet.** Nothing about that line or device is watched any more. A motor out of control is not driven either: its row is not sown.
 
@@ -1064,7 +1064,7 @@ The figures of the [Seeding table](table-screen.md) — seed counters, quality, 
 
 On **“Yes”** the readings of **all** sensors are zeroed — seed, dry fertilizer and liquid fertilizer — whichever table you are looking at. **Only the readings of this screen**: the field statistics are not touched.
 
-> **IMPORTANT**
+> **CAUTION**
 >
 > **Zeroing cannot be undone.** Do it at the start of a field or a lot, not to tidy the screen.
 
@@ -1109,7 +1109,7 @@ If the field already holds data from other products than the machine applies now
 
 The statistics of that field are erased for good. The lifetime totals under **“Mileage”** are not affected.
 
-> **IMPORTANT**
+> **CAUTION**
 >
 > **The statistics can also be erased by other changes.** Taking a motor into or out of control, or changing the product type of a motor, can demand that the statistics of the active field be erased first. Switch to an empty field before such changes if you want to keep the data.
 
@@ -1418,7 +1418,7 @@ In this manual a parameter or menu item says which level it needs. An item you d
 
 ## What happens to the alarms while the level is high
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **At “Agronomist” and “Service” the panel shows no alarm windows.** A fault on a sensor raises no window and no alarm signal until the level is back at **“Operator”**.
 
@@ -1478,7 +1478,7 @@ You need the PIN of this panel for that level. It is different for every panel; 
 
 If the PIN is wrong — or is the PIN of another level than the one chosen in step 3 — the panel shows **“Invalid PIN”** for a moment and opens the PIN pad again. Type it again, or press **“BACK”** to give up; the level stays as it was.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **At “Agronomist” and “Service” no alarm windows are shown.** When you have finished, go back to **“Operator”**: repeat steps 1–3, choose **“Operator”** with **“MINUS”** and press **“MENU”** — no PIN is asked going down. Switching the panel off and on does the same.
 
@@ -1523,7 +1523,7 @@ When several devices of one kind do not answer, one window lists all their numbe
 
 ![“Connection lost” for three pressure sensors.](figures/alarm-link-lost-pressure)
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **A device that does not answer is not watched.** Check its connection against the wiring diagram and the profile once more. If you cannot find the cause, call the service — see [Device does not answer](alarms-any-device.md).
 
@@ -1910,7 +1910,7 @@ The target rate is set on the home screen, not here — [Change the target rate]
 
 ## What a change does to the statistics
 
-> **IMPORTANT**
+> **CAUTION**
 >
 > **A new width or a change of mode to or from “Precise” erases the statistics of every field.** If any field holds data, the panel asks first — for the width **“Need to erase statistics!”** with **“PLUS”** for **“Yes”**, for the mode a message that the statistics must be erased, with **“MENU”** to delete and **“BACK”** to cancel. **“No”** or **“BACK”** keeps the old value. Note the figures you need before you change.
 
@@ -2256,7 +2256,7 @@ The panel follows up to three products by weight. Dispensers that apply the same
 
 A product already dosed by an electric motor cannot be chosen here; the panel skips to the next free one. If no product is free, **“Weight control”** stays at **“No”**.
 
-> **IMPORTANT**
+> **CAUTION**
 >
 > **Changing “Type of product”, switching “Weight control” on or off, or taking a weight-controlled dispenser sensor into or out of control can erase the statistics of the active field.** If the field already holds data, the panel asks first — **“Need to erase statistics”** for the active field; **“MENU”** for **“Yes”**, **“BACK”** for **“No”**. To keep the data, select an empty field first ([Start a new field](start-a-new-field.md)).
 
@@ -2476,7 +2476,7 @@ The status screen of a marker sensor shows only the common lines — type, link 
 
 Every device on the sensor network answers on its own **address**. A seed sensor's address is the number of its row. A new or replaced sensor must get the right address before the panel can find it. This is **device configuration**, in **“Service”** → **“Sensors Configuration”**.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **This work is for commissioning and for replacing a seed or fertilizer sensor.** It is mostly done at the factory or by an authorised service engineer. A wrong address makes a sensor answer in the place of another. Do not try out unknown items of the **“Service”** menu; follow only this manual or the service engineer of Agriwelt GmbH.
 

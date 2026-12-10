@@ -12,7 +12,7 @@ Couper et rétablir la surveillance d'un seul capteur, moteur ou actionneur avec
 
 Un capteur mis **hors surveillance** n'est plus surveillé : il ne déclenche plus d'alarme, et son indicateur affiche le signe clignotant de capteur hors surveillance. Ne le faites que pour continuer à travailler avec un capteur défectueux jusqu'à sa réparation — et remettez-le ensuite sous surveillance.
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Un capteur hors surveillance est aveugle, pas tranquille.** Plus rien n'est surveillé sur ce rang ou cet appareil. Un moteur hors surveillance n'est pas non plus entraîné : son rang n'est pas semé.
 

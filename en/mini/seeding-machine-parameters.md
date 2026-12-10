@@ -40,7 +40,7 @@ The target rate is set on the home screen, not here — [Change the target rate]
 
 ## What a change does to the statistics
 
-> **IMPORTANT**
+> **CAUTION**
 >
 > **A new width or a change of mode to or from “Precise” erases the statistics of every field.** If any field holds data, the panel asks first — for the width **“Need to erase statistics!”** with **“PLUS”** for **“Yes”**, for the mode a message that the statistics must be erased, with **“MENU”** to delete and **“BACK”** to cancel. **“No”** or **“BACK”** keeps the old value. Note the figures you need before you change.
 

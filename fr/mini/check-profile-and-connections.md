@@ -46,7 +46,7 @@ Quand plusieurs appareils d'un même type ne répondent pas, une seule fenêtre 
 
 ![« Connection lost » pour trois capteurs de pression.](figures/alarm-link-lost-pressure)
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Un appareil qui ne répond pas n'est pas surveillé.** Vérifiez encore une fois son raccordement d'après le schéma de câblage et le profil. Si vous ne trouvez pas la cause, appelez le service après-vente — voir [Appareil qui ne répond pas](alarms-any-device.md).
 

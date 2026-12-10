@@ -28,7 +28,7 @@ Ein Berühren und Halten **auf einem Symbol** der Spalte öffnet stattdessen das
 
 Auf dem [zweiten Startbildschirm](second-home-screen.md) berühren und halten Sie das **Stoppsymbol** — dieselbe Sperre, derselbe Piepton.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Die Sperre wird nur vom Bildschirm angezeigt.** Suchen Sie nach der gelben Hand, bevor Sie einen Durchgang beginnen. Eine gesperrte Maschine fährt ein ganzes Feld ab und sät nichts.
 

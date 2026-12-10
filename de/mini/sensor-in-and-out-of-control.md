@@ -12,7 +12,7 @@ Schalten Sie die Überwachung eines einzelnen Sensors, Motors oder Aktuators im 
 
 Ein Sensor, der **aus der Überwachung** genommen ist, wird nicht mehr überwacht: Er löst keine Alarme aus, und seine Anzeige zeigt das blinkende Zeichen für nicht überwacht. Tun Sie das nur, um mit einem defekten Sensor weiterzuarbeiten, bis er repariert ist — und nehmen Sie ihn danach wieder in die Überwachung.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Ein Sensor außerhalb der Überwachung ist blind, nicht ruhig.** Nichts an dieser Reihe oder diesem Gerät wird mehr überwacht. Ein Motor außerhalb der Überwachung wird auch nicht angetrieben: Seine Reihe wird nicht besät.
 

@@ -92,6 +92,6 @@ Une fenêtre d'alarme indique **ce qui s'est passé**, **sur quel type d'apparei
 
 Les six autres boutons sont éteints et ne font rien tant qu'une fenêtre d'alarme est ouverte.
 
-> **IMPORTANT**
+> **REMARQUE**
 >
 > **Fermer la fenêtre arrête le son, pas le défaut.** Les alarmes arrivent une à une et se ferment une à une. Ce que signifie chaque alarme figure dans [Comment fonctionnent les alarmes](how-alarms-work.md).

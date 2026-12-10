@@ -28,6 +28,6 @@ To get back to the home screen afterwards, keep swiping left — through Statist
 
 **Only the counters of the Table screen are zeroed.** The [field statistics](statistics-screen.md) are not touched; they are erased with **“Zero statistics”** in the menu of the Statistics screen.
 
-> **IMPORTANT**
+> **CAUTION**
 >
 > **Zeroing cannot be undone.** Do it when you start something new, not to tidy the screen.

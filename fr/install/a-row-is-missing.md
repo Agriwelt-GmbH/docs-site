@@ -1,6 +1,6 @@
 ---
 title: Un rang manque à l’écran
-product: Montage sur le semoir
+product: Montage du système sur le semoir
 language: fr
 firmware: 
 url: https://docs.agriwelt.com/fr/install/a-row-is-missing.html

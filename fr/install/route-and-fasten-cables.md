@@ -1,6 +1,6 @@
 ---
 title: Poser et fixer les câbles
-product: Montage sur le semoir
+product: Montage du système sur le semoir
 language: fr
 firmware: 
 url: https://docs.agriwelt.com/fr/install/route-and-fasten-cables.html

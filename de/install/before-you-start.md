@@ -1,6 +1,6 @@
 ---
 title: Bevor Sie beginnen
-product: Montage an der Sämaschine
+product: Montage des Systems an der Sämaschine
 language: de
 firmware: 
 url: https://docs.agriwelt.com/de/install/before-you-start.html

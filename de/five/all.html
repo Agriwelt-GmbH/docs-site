@@ -16,7 +16,7 @@
 
 <script>try{var t=localStorage.getItem('aw-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/docs.css?v=2612101340">
+<link rel="stylesheet" href="../../assets/docs.css?v=2612101704">
 </head>
 <body>
 <header class="top">
@@ -267,7 +267,7 @@
 <figcaption>Ein Alarmfenster mit der Taste „Close“.</figcaption>
 </figure>
 <p><strong>Berühren Sie im Fenster „Close“</strong> (Schließen). Dieser Alarm schließt sich und der Ton endet; der nächste Alarm in der Warteschlange erscheint. Nichts sonst schließt ein Alarmfenster — Berührungen an anderer Stelle werden ignoriert.</p>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-note"><div class="co-h">HINWEIS</div>
 <p><strong>Das Schließen des Fensters beendet den Ton, nicht die Störung.</strong> Alarme werden einzeln geschlossen und <strong>nur auf der Fahrerebene</strong> angezeigt. Was jeder Alarm bedeutet: <a href="#how-alarms-work">So funktionieren Alarme</a>.</p>
 </aside>
 </section><section class="all-topic" id="quick-start"><h1>Schnellstart — Vorbereitung und Losfahren</h1><p class="lead">Die Reihenfolge der Vorbereitung der Maschine, was vor dem Feld zu prüfen ist, was beim Losfahren geschieht und worauf Sie während der Arbeit achten.</p><p>Ihre Maschine hat womöglich nicht jeden Schritt — überspringen Sie, was sie nicht hat. Das Hauptmenü öffnet sich mit einem <strong>Zweifingertippen</strong> auf den Startbildschirm; das Kontextmenü eines Geräts mit <strong>Berühren und Halten</strong> des Geräts (<a href="#interface-basics">Bedienung im Überblick</a>).</p>
@@ -285,7 +285,7 @@
 </ol>
 </div>
 <p>Mehrere dieser Einstellungen erfordern die Agronomenebene — darunter <strong>„Seeding machine parameters“</strong>. Heben Sie die Ebene an (<a href="#enable-agronomist-level">Agronomenebene freischalten</a>), erledigen Sie, was sie braucht, fallen Sie auf die Fahrerebene zurück, erledigen Sie den Rest.</p>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-warning"><div class="co-h">WARNUNG</div>
 <p><strong>Schritt 8 ist der, der einen Arbeitstag ruiniert.</strong> Ab der Agronomenebene zeigt das Panel <strong>kein einziges Alarmfenster außer einem</strong>: Ein verstopftes Saatrohr wird nicht gemeldet. Das eine, das dennoch durchkommt, ist <strong>„User is Agronomist! Alarms will not be shown!“</strong> (Benutzer ist Agronom! Alarme werden nicht angezeigt!) — es erscheint <strong>einmal</strong>, wenn auf dieser Ebene die Aussaat beginnt. Noch bestehende Störungen werden gemeldet, sobald Sie wieder auf der Fahrerebene sind. Prüfen Sie die Ebene vor jedem Start, nicht einmal im Jahr.</p>
 </aside>
 <h3 id="sensor-parameters-to-check">Sensorparameter, die zu prüfen sind</h3>
@@ -643,7 +643,7 @@
 <figcaption>Eine Drillmaschine mit zu hoch eingestellter Alarmschwelle. Die Diagramme sind aus der Überwachung gefallen.</figcaption></figure>
 <p><strong>„NOT UNDER CONTROL“</strong> öffnet kein Alarmfenster; auf der Fahrerebene gibt das Panel stattdessen den Alarmton aus. Reihen unter der Linie stehen mit Absicht nicht unter Überwachung: Das Panel weigert sich, einen Wert zu bewachen, der über dem liegt, was die Maschine tatsächlich liefert. Senken Sie den Wert, bis die Säulen über der Linie stehen, oder lassen Sie das Panel ihn mit einem Doppeltippen einstellen: <a href="#set-the-alarm-level">Alarmschwelle automatisch einstellen</a>.</p>
 <p>Ob die Maschine überhaupt sät, entscheidet das Panel nach dem <strong>Anteil der säenden Reihen</strong> — die Sensoreinstellung <strong>„Percent of sowing,%“</strong> (Anteil säender Reihen, %), standardmäßig 20 %. Am Vorgewende fallen die Reihen aus der Überwachung; im nächsten Durchgang kommen sie zurück, mit oder ohne Arbeitsstellungssensor. Das Panel sagt es mit Ton: <strong>drei kurze Pieptöne</strong>, wenn die Aussaat endet, <strong>ein kurzer Piepton</strong>, wenn sie wieder beginnt.</p>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-note"><div class="co-h">HINWEIS</div>
 <p><strong>Lesen Sie die Säulen gegen die Linie, nicht gegeneinander.</strong> Über der Linie arbeitet die Sektion. Unten an der Linie nicht — was immer die Nachbarn tun.</p>
 </aside>
 <p>Was jede Farbe und jedes Symbol einer Säule bedeutet und die vier Zustände einer Sektion: <a href="#section-states">Säulenfarben und Sektionszustände</a>.</p>
@@ -760,7 +760,7 @@
 <li><strong>„Disable control“</strong> (Überwachung ausschalten) / <strong>„Enable control“</strong> (Überwachung einschalten), auf der Fahrerebene. Siehe <a href="#sensor-in-and-out-of-control">Sensor in die Überwachung nehmen oder herausnehmen</a>.</li>
 <li><strong>„Product application“</strong> (Produktausbringung), auf der Agronomenebene. Siehe <a href="#access-levels">Zugriffsebenen</a>.</li>
 </ul>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-warning"><div class="co-h">WARNUNG</div>
 <p><strong>Eine weiße Säule mit ! sieht ruhig aus, ist aber blind.</strong> Was immer in dieser Reihe geschieht — ein verstopftes Saatrohr, ein defekter Sensor —, das Panel meldet nichts.</p>
 </aside>
 </section><section class="all-topic" id="indicators"><h1>Anzeigen des Startbildschirms</h1><p class="lead">Jede Anzeige des Startbildschirms mit allen ihren Zuständen — was Sie sehen, was es bedeutet, was zu tun ist.</p><p>Wo jede Anzeige sitzt, zeigt <a href="#home-screen">Der Startbildschirm</a>. Diese Seite sagt, was jede bedeutet, Zustand für Zustand. Berühren und halten Sie eine beliebige Anzeige, um das Kontextmenü ihres Geräts zu öffnen.</p>
@@ -805,7 +805,7 @@
 </tr>
 </tbody>
 </table></div>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-warning"><div class="co-h">WARNUNG</div>
 <p><strong>Eine ausgeschaltete Anzeige ist nicht still — sie ist blind.</strong> Weiß mit <strong>!!!!</strong> bedeutet, dass das Panel dieses Gerät gar nicht überwacht. Es wird nichts darüber gemeldet, wie falsch es auch läuft.</p>
 </aside>
 <h2 id="speed">Geschwindigkeit</h2>
@@ -961,7 +961,7 @@
 </tr>
 </tbody>
 </table></div>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-note"><div class="co-h">HINWEIS</div>
 <p><strong>Öldruck und Batterieladung werden nur bei eingeschalteter Zündung überwacht.</strong> Kraftstoffstand und Luftfilter werden immer überwacht.</p>
 </aside>
 <h2 id="area">Fläche</h2>
@@ -1282,7 +1282,7 @@
 <p>Ein <strong>langes Wischen nach links</strong> — ein Finger, über mehr als ein Drittel des Bildschirms — führt zum nächsten Bildschirm, immer in derselben Richtung, und vom letzten zurück zum Startbildschirm:</p>
 <p><strong>Startbildschirm → Tabelle → Statistik → Motoren → Startbildschirm.</strong></p>
 <p>Ohne Motoren und Fahrgassen-Aktuatoren im Profil gibt es keinen Motorenbildschirm, und die Statistik führt direkt zurück zum Startbildschirm.</p>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-note"><div class="co-h">HINWEIS</div>
 <p><strong>Tabelle und Statistik haben keinen Weg zurück.</strong> Ein Wischen nach rechts bewirkt dort nichts, ein Dreifingertippen ebenso wenig. Um zum Startbildschirm zurückzukehren, wischen Sie weiter nach links: von der Tabelle über die Statistik (und die Motoren) zum Startbildschirm.</p>
 </aside>
 <h2 id="every-way-from-one-screen-to-another">Jeder Weg von einem Bildschirm zum anderen</h2>
@@ -1623,7 +1623,7 @@
 </tr>
 </tbody>
 </table></div>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-caution"><div class="co-h">VORSICHT</div>
 <p><strong>Die Statistik wird auch durch etwas anderes gelöscht.</strong> Das Umschalten des Aussaat-Überwachungsmodus auf oder von „Precise“ oder das Ändern von <strong>„Width, cm“</strong> (Breite, cm) verlangt eine Bestätigung und <strong>löscht, wenn Sie bestätigen, die Statistik jedes Schlags</strong>. Sichern Sie zuvor auf der Speicherkarte, was Sie brauchen.</p>
 </aside>
 </section><section class="all-topic" id="motors-screen"><h1>Der Motorenbildschirm</h1><p class="lead">Die elektrischen Dosierermotoren und die Fahrgassen-Aktuatoren der Maschine, je eine Kachel — wie Sie eine Kachel lesen und die Einstellungen eines Motors erreichen.</p><p>Der Motorenbildschirm zeigt die elektrischen Dosierermotoren der Maschine, je eine Kachel, und die Fahrgassen-Aktuatoren, falls die Maschine welche hat. Schauen Sie hierher, wenn eine Reihe aufhört zu säen und Sie wissen wollen, ob der Motor der Grund ist.</p>
@@ -1790,7 +1790,7 @@
 </div>
 <p>Ein Berühren und Halten <strong>auf einem Symbol</strong> der Spalte öffnet stattdessen das Kontextmenü dieses Geräts.</p>
 <p>Auf dem <a href="#second-home-screen">zweiten Startbildschirm</a> berühren und halten Sie das <strong>Stoppsymbol</strong> — dieselbe Sperre, derselbe Piepton.</p>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-warning"><div class="co-h">WARNUNG</div>
 <p><strong>Die Sperre wird nur vom Bildschirm angezeigt.</strong> Suchen Sie nach der gelben Hand, bevor Sie einen Durchgang beginnen. Eine gesperrte Maschine fährt ein ganzes Feld ab und sät nichts.</p>
 </aside>
 <h2 id="what-the-lock-changes-elsewhere">Was die Sperre an anderer Stelle ändert</h2>
@@ -1840,7 +1840,7 @@
 </div>
 <h2 id="take-it-back-into-control">Ihn wieder in die Überwachung nehmen</h2>
 <p>Gehen Sie genauso vor und wählen Sie <strong>„Enable control“</strong> (Überwachung einschalten). Beim ersten Mal in einer Sitzung fragt das Panel <strong>„Are you sure that you want enable control?“</strong>; bestätigen Sie mit <strong>„Yes“</strong>. Ein Kornsensor, der wieder in die Überwachung genommen wurde, zeigt einige Sekunden ein gelbes <strong>?</strong>, während er seine Einstellungen erhält.</p>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-warning"><div class="co-h">WARNUNG</div>
 <p><strong>Ein abgeschalteter Sensor ist blind, nicht still.</strong> Nichts über ihn wird gemeldet, wie falsch er auch läuft.</p>
 </aside>
 <h2 id="when-the-statistics-must-be-erased">Wenn die Statistik gelöscht werden muss</h2>
@@ -1865,7 +1865,7 @@
 <p><strong>„No“</strong> (Nein) oder eine Berührung außerhalb des Fensters lässt alles, wie es war.</p>
 <p>Um danach zum Startbildschirm zurückzukommen, wischen Sie weiter nach links — durch die Statistik (und die Motoren) zum Startbildschirm. Der Tabellenbildschirm hat keinen Weg zurück (<a href="#working-screens">Arbeitsbildschirme</a>).</p>
 <p><strong>Nur die Zähler des Tabellenbildschirms werden genullt.</strong> Die <a href="#statistics-screen">Schlagstatistik</a> wird nicht angetastet; sie wird mit <strong>„Zero statistics“</strong> (Statistik nullen) im Menü des Statistikbildschirms gelöscht.</p>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-caution"><div class="co-h">VORSICHT</div>
 <p><strong>Das Nullen lässt sich nicht rückgängig machen.</strong> Tun Sie es, wenn Sie etwas Neues beginnen, nicht um den Bildschirm aufzuräumen.</p>
 </aside>
 </section><section class="all-topic" id="fill-the-disks"><h1>Scheiben mit Saatgut füllen</h1><p class="lead">Die Saatgutscheiben eines Einzelkornsägeräts mit Dosierermotoren drehen, bis jede Scheibe Saatgut trägt, damit die Aussaat ab dem ersten Meter beginnt — wie Sie es ausführen und das Ergebnis lesen.</p><p>Das gilt nur für Einzelkornsägeräte mit <strong>elektrischen Saatgut-Dosierermotoren</strong> im Überwachungsmodus <strong>„Precise“</strong> (Einzelkorn). Ohne Motoren im Profil oder in einem anderen Modus wird der Menüeintrag nicht angezeigt.</p>
@@ -2168,7 +2168,7 @@
 <h2 id="switch-the-level">Die Ebene wechseln</h2>
 <p>Die Ebene wird nur an einer Stelle gewechselt: <strong>„Settings“</strong> (Einstellungen) → <strong>„User“</strong> (Benutzer). Beim Wechsel <strong>nach oben</strong> verlangt das Panel die PIN dieser Ebene, beim Wechsel nach unten nicht. Schritt für Schritt: <a href="#enable-agronomist-level">Agronomenebene freischalten</a>.</p>
 <p>Die PIN erfahren Sie bei Ihrem Händler oder beim Service.</p>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-warning"><div class="co-h">WARNUNG</div>
 <p><strong>Auf den Ebenen „Agronomist“ und „Service“ werden keine Alarmfenster angezeigt.</strong> Beginnt die Aussaat auf einer solchen Ebene, warnt das Panel einmal in einem roten Fenster — siehe <a href="#alarms-access-level">User is Agronomist</a>. Kehren Sie vor der Arbeit auf <strong>„Operator“</strong> zurück oder schalten Sie das Panel aus und wieder ein.</p>
 </aside>
 <h2 id="what-happens-to-the-alarms-while-the-level-is-high">Was mit den Alarmen geschieht, solange die Ebene hoch ist</h2>
@@ -2201,7 +2201,7 @@
 </ol>
 </div>
 <p>Eine falsche PIN zeigt <strong>„Invalid PIN“</strong> (Ungültige PIN) in einem roten Fenster, und das Zahlenfeld öffnet sich erneut. Zum Abbrechen tippen Sie neben das Zahlenfeld; die Ebene bleibt, wie sie war.</p>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-warning"><div class="co-h">WARNUNG</div>
 <p><strong>Auf den Ebenen „Agronomist“ und „Service“ werden keine Alarmfenster angezeigt.</strong> Kehren Sie danach auf <strong>„Operator“</strong> zurück: Wiederholen Sie die Schritte 1–3, wischen Sie nach links auf <strong>„Operator“</strong> und tippen Sie noch einmal auf <strong>„User“</strong> — nach unten wird keine PIN verlangt. Aus- und Wiedereinschalten des Panels bewirkt dasselbe.</p>
 </aside>
 <p>Wenn Sie zurückkehren, werden die Alarme, die noch zutreffen, nacheinander angezeigt. Siehe <a href="#what-happens-to-the-alarms-while-the-level-is-high">Zugriffsebenen</a>.</p>
@@ -2394,7 +2394,7 @@
 <li><strong>„User“</strong> (Benutzer) — die Zugriffsebene. <a href="#access-levels">Zugriffsebenen</a>.</li>
 </ol>
 <figcaption>Das Menü <strong>„Settings“</strong> einer Einzelkornsämaschine mit Geschwindigkeitssensor im Modus <strong>„Precise“</strong> (Einzelkorn), auf der Ebene <strong>„Operator“</strong> (Fahrer), mit gewähltem Punkt <strong>„Brightness,%“</strong>.</figcaption></figure>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-note"><div class="co-h">HINWEIS</div>
 <p><strong>Das Menü hat nicht immer dieselben Punkte.</strong> Die Zugriffsebene, die Maschine im Profil und die Modi der Diagramme verändern es. Fehlt ein hier genannter Punkt, prüfen Sie diese drei, bevor Sie nach einer Störung suchen.</p>
 </aside>
 <h2 id="the-items">Die Punkte</h2>
@@ -2611,7 +2611,7 @@
 </tbody>
 </table></div>
 <p>Der Dünger lässt sich nur auf <strong>„Precise“</strong> stellen, solange die Aussaat <strong>„Precise“</strong> ist. An einer Maschine mit zwei Gruppen von Kornsensoren heißen die beiden Punkte <strong>„Mode of seeding gr.A“</strong> und <strong>„Mode of seeding gr.B“</strong> (Modus der Aussaat Gruppe A und B); Gruppe B kann nur <strong>„Precise“</strong> sein, solange Gruppe A es ist. Stellen Sie also Gruppe B auf <strong>„Flow“</strong> oder <strong>„Hybrid“</strong>, bevor Sie Gruppe A aus <strong>„Precise“</strong> nehmen.</p>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-caution"><div class="co-h">VORSICHT</div>
 <p><strong>Das Umschalten zwischen „Precise“ und den beiden anderen Modi verlangt das Zurücksetzen der Statistik</strong>, wenn auf irgendeinem Schlag Arbeit gespeichert ist. Das Panel fragt zuerst; <strong>„No“</strong> (Nein) behält den alten Modus.</p>
 </aside>
 <h2 id="liquid-fertilizer-mode">Liquid fertilizer mode</h2>
@@ -4225,7 +4225,7 @@
 </tr>
 </tbody>
 </table></div>
-<aside class="co co-important"><div class="co-h">WICHTIG</div>
+<aside class="co co-caution"><div class="co-h">VORSICHT</div>
 <p><strong>Die Grenzen für Strom und Temperatur schützen den Motor.</strong> Sie sind die eigenen Schutzschwellen des Controllers: Stellen Sie sie nach dem Datenblatt des Motors ein, nicht durch Probieren von Werten, bis die Alarme aufhören.</p>
 </aside>
 <p>Die vier Artnamen und die Punkte <strong>„PID kP“</strong>, <strong>„PID kI“</strong>, <strong>„PID kD“</strong>, <strong>„TURBINA“</strong>, <strong>„TIME1“</strong>, <strong>„SPEED1“</strong>, <strong>„TIME2“</strong>, <strong>„SPEED2“</strong>, <strong>„!! Temp,*C“</strong>, <strong>„I_peak,A“</strong>, <strong>„I_push,A“</strong>, <strong>„I_hilo,A“</strong> und ihre Zeitpartner lauten in jeder Sprache des Panels gleich.</p>
@@ -5788,8 +5788,8 @@
   <div class="search-res" data-empty="Nichts gefunden. Versuchen Sie ein anderes Wort oder die Bezeichnung vom Bildschirm."></div>
  </div>
 </div>
-<script>window.AW={root:"../../",lang:"de",product:"five",names:{"one": "Hectare One", "five": "Hectare 5", "mini": "Hectare Mini", "agrigate": "Agrigate", "install": "Montage an der Sämaschine"}};</script>
-<script src="../../assets/search-de.js?v=2612101340" defer></script>
-<script src="../../assets/docs.js?v=2612101340" defer></script>
+<script>window.AW={root:"../../",lang:"de",product:"five",names:{"one": "Hectare One", "five": "Hectare 5", "mini": "Hectare Mini", "agrigate": "Agrigate", "install": "Montage des Systems an der Sämaschine"}};</script>
+<script src="../../assets/search-de.js?v=2612101704" defer></script>
+<script src="../../assets/docs.js?v=2612101704" defer></script>
 </body>
 </html>

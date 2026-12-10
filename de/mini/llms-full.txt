@@ -1016,7 +1016,7 @@ Auf dem Bildschirm Motoren zeigt ein gesperrter Motor ein gelbes **STOP** — si
 
 Ein Sensor, der **aus der Überwachung** genommen ist, wird nicht mehr überwacht: Er löst keine Alarme aus, und seine Anzeige zeigt das blinkende Zeichen für nicht überwacht. Tun Sie das nur, um mit einem defekten Sensor weiterzuarbeiten, bis er repariert ist — und nehmen Sie ihn danach wieder in die Überwachung.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Ein Sensor außerhalb der Überwachung ist blind, nicht ruhig.** Nichts an dieser Reihe oder diesem Gerät wird mehr überwacht. Ein Motor außerhalb der Überwachung wird auch nicht angetrieben: Seine Reihe wird nicht besät.
 
@@ -1065,7 +1065,7 @@ Die Werte der [Saattabelle](table-screen.md) — Kornzähler, Qualität, Doppelb
 
 Bei **„Ja“** werden die Werte **aller** Sensoren zurückgesetzt — Saatgut, Trockendünger und Flüssigdünger —, gleichgültig, welche Tabelle Sie ansehen. **Nur die Werte dieses Bildschirms**: Die Feldstatistik bleibt unberührt.
 
-> **WICHTIG**
+> **VORSICHT**
 >
 > **Das Zurücksetzen lässt sich nicht rückgängig machen.** Tun Sie es zu Beginn eines Feldes oder einer Partie, nicht um den Bildschirm aufzuräumen.
 
@@ -1110,7 +1110,7 @@ Enthält das Feld bereits Daten zu anderen Produkten, als die Maschine jetzt aus
 
 Die Statistik dieses Feldes wird endgültig gelöscht. Die Summen über die Lebensdauer unter **„Wegstrecke“** bleiben unberührt.
 
-> **WICHTIG**
+> **VORSICHT**
 >
 > **Die Statistik kann auch durch andere Änderungen gelöscht werden.** Einen Motor in die Überwachung zu nehmen oder aus ihr zu nehmen oder den Produkttyp eines Motors zu ändern, kann verlangen, dass zuerst die Statistik des aktiven Feldes gelöscht wird. Wechseln Sie vor solchen Änderungen zu einem leeren Feld, wenn Sie die Daten behalten wollen.
 
@@ -1419,7 +1419,7 @@ In dieser Anleitung steht bei jedem Parameter und Menüpunkt, welche Ebene er br
 
 ## Was mit den Alarmen geschieht, solange die Ebene hoch ist {#what-happens-to-the-alarms-while-the-level-is-high}
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Auf den Ebenen „Agronom“ und „Service“ zeigt das Panel keine Alarmfenster.** Eine Störung an einem Sensor löst weder ein Fenster noch ein Alarmsignal aus, bis die Ebene wieder **„Fahrer“** ist.
 
@@ -1479,7 +1479,7 @@ Sie brauchen die PIN dieses Panels für die jeweilige Ebene. Sie ist bei jedem P
 
 Ist die PIN falsch – oder gehört sie zu einer anderen Ebene als der in Schritt 3 gewählten –, zeigt das Panel kurz **„Ungültige PIN“** und öffnet das PIN-Feld erneut. Geben Sie die PIN noch einmal ein oder drücken Sie **„BACK“**, um abzubrechen; die Ebene bleibt, wie sie war.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Auf den Ebenen „Agronom“ und „Service“ werden keine Alarmfenster angezeigt.** Kehren Sie nach der Arbeit auf **„Fahrer“** zurück: Wiederholen Sie die Schritte 1–3, wählen Sie mit **„MINUS“** den Wert **„Fahrer“** und drücken Sie **„MENU“** – nach unten wird keine PIN abgefragt. Auch Aus- und Einschalten des Panels bewirkt dasselbe.
 
@@ -1524,7 +1524,7 @@ Antworten mehrere Geräte einer Art nicht, listet ein Fenster alle ihre Nummern 
 
 ![„Verbindung weg“ für drei Drucksensoren.](figures/alarm-link-lost-pressure)
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Ein Gerät, das nicht antwortet, wird nicht überwacht.** Prüfen Sie seinen Anschluss noch einmal anhand des Schaltplans und des Profils. Finden Sie die Ursache nicht, wenden Sie sich an den Service – siehe [Gerät antwortet nicht](alarms-any-device.md).
 
@@ -1911,7 +1911,7 @@ Die Sollmenge stellen Sie auf dem Startbildschirm ein, nicht hier – [Sollmenge
 
 ## Was eine Änderung mit der Statistik macht {#what-a-change-does-to-the-statistics}
 
-> **WICHTIG**
+> **VORSICHT**
 >
 > **Eine neue Breite oder ein Moduswechsel von oder nach „Einzelkorn“ löscht die Statistik aller Felder.** Enthält ein Feld Daten, fragt das Panel zuvor nach – bei der Breite mit **„Statistik muss gelöscht werden!“** und **„PLUS“** für **„Ja“**, beim Modus mit einer Meldung, dass die Statistik gelöscht werden muss, mit **„MENU“** zum Löschen und **„BACK“** zum Abbrechen. **„Nein“** oder **„BACK“** behält den alten Wert. Notieren Sie die Zahlen, die Sie brauchen, bevor Sie etwas ändern.
 
@@ -2257,7 +2257,7 @@ Das Panel verfolgt bis zu drei Produkte nach Gewicht. Dosierer, die dasselbe Pro
 
 Ein Produkt, das bereits ein Elektromotor dosiert, lässt sich hier nicht wählen; das Panel springt zum nächsten freien. Ist kein Produkt frei, bleibt **„Massenüberw.“** auf **„Nein“**.
 
-> **WICHTIG**
+> **VORSICHT**
 >
 > **Das Ändern von „Produkttyp“, das Ein- oder Ausschalten von „Massenüberw.“ oder das Hinein- oder Herausnehmen eines gewichtsüberwachten Dosierersensors in die oder aus der Überwachung kann die Statistik des aktiven Feldes löschen.** Enthält das Feld bereits Daten, fragt das Panel zuvor nach – Statistik des aktiven Feldes löschen; **„MENU“** für **„Ja“**, **„BACK“** für **„Nein“**. Um die Daten zu erhalten, wählen Sie zuerst ein leeres Feld ([Neues Feld beginnen](start-a-new-field.md)).
 
@@ -2477,7 +2477,7 @@ Der Statusbildschirm eines Spuranzeiger-Sensors zeigt nur die gemeinsamen Zeilen
 
 Jedes Gerät im Sensornetz antwortet unter seiner eigenen **Adresse**. Die Adresse eines Kornsensors ist die Nummer seiner Reihe. Ein neuer oder ersetzter Sensor muss die richtige Adresse erhalten, bevor das Panel ihn finden kann. Das ist die **Gerätekonfiguration**, unter **„Service“** → **„Sensorkonfiguration“**.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Diese Arbeit gehört zur Inbetriebnahme und zum Austausch eines Korn- oder Düngersensors.** Sie wird meist im Werk oder von einem autorisierten Servicetechniker erledigt. Eine falsche Adresse lässt einen Sensor anstelle eines anderen antworten. Probieren Sie keine unbekannten Punkte des Menüs **„Service“** aus; folgen Sie nur dieser Anleitung oder dem Servicetechniker der Agriwelt GmbH.
 

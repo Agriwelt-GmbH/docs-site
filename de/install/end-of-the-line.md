@@ -1,6 +1,6 @@
 ---
 title: Das Leitungsende abschließen und erden
-product: Montage an der Sämaschine
+product: Montage des Systems an der Sämaschine
 language: de
 firmware: 
 url: https://docs.agriwelt.com/de/install/end-of-the-line.html

@@ -123,7 +123,7 @@ The panel is not only an indicator. The dispenser electric motors, the liquid fe
 
 **Before you approach the implement,** stop the machine, switch the tractor ignition off and take the key with you. Do not rely on what the panel shows: a device whose control has been switched off reports nothing about its state.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **Above the Operator access level the panel shows no alarm messages.** A blocked tube, an empty hopper or a failed section is not reported. Return to **Operator** before working, or switch the panel off and on. See [Access levels](access-levels.md).
 
@@ -296,7 +296,7 @@ An alarm window says **what happened**, **on what kind of device**, and **which 
 
 The other six buttons are dark and do nothing while an alarm window is open.
 
-> **IMPORTANT**
+> **NOTE**
 >
 > **Closing the window stops the sound, not the fault.** Alarms arrive one at a time and are closed one at a time. What each alarm means is in [How alarms work](how-alarms-work.md).
 
@@ -327,7 +327,7 @@ Your machine may not have every step — skip what it does not have.
 
 Steps 1 and 2 are not at the same level. **“Seeding machine parameters”** and the speed calibration under it are **Agronomist**; the mass calibrations in the context menus are **Operator**. The usual order: raise the level to Agronomist ([Enable the Agronomist level](enable-agronomist-level.md)), do step 1, drop back to Operator, do the rest.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **Step 8 is the one that ruins a day.** From Agronomist level upwards the panel suppresses **every alarm but one**: a blocked tube is not reported. The one that still comes through is **“User is Agronomist! Alarms will not be shown!”** — raised **once**, when seeding starts at that level. Dropping back to Operator raises the suppressed alarms again. Check the level before every start, not once a season.
 
@@ -579,7 +579,7 @@ Rows under the line are not under control on purpose: the panel refuses to guard
 
 Whether the machine is seeding at all, the panel decides by the **share of rows that are seeding** — a sensor setting, 20 % by default. On the headland the rows drop out of control; on the next pass they come back, with or without a work position sensor. The panel says so with sound: **three short beeps** when the seeding stops, **one short beep** when it starts again.
 
-> **IMPORTANT**
+> **NOTE**
 >
 > **Read the columns against the line, not against each other.** Above the line the section works. Down at the line it does not — whatever the neighbours do.
 
@@ -704,7 +704,7 @@ Almost every indicator follows the same rule. Learn it once and you can read an 
 | Icon alternating with a red **?** | A device of the wrong kind answers in its place. The value is shown as **????**. |
 | ![](figures/icons/work-blocked.png){height=32px} **Yellow** icon | Not a fault. A state you have chosen or that needs your attention: implement raised, markers up, ignition off, application locked by hand. |
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **A switched-off indicator is not a quiet one — it is a blind one.** White with **!!!!** means the panel does not watch that device at all. Nothing will be reported about it, however wrong it goes.
 
@@ -790,7 +790,7 @@ The sensors of the engine that drives the fan.
 | Fuel level | Normal | **Red:** little fuel left in the tank. |
 | Air filter | Normal | **Red:** the air filter is clogged; clean or replace it. |
 
-> **IMPORTANT**
+> **NOTE**
 >
 > **Oil pressure and battery charge are watched only while the ignition is on.** With the ignition off, their faults are not reported. See [Tractor and engine alarms](alarms-tractor.md).
 
@@ -1159,7 +1159,7 @@ Press **“MENU”**, or tap with two fingers.
 | **“Save to SD-card”** | Writes one field, or all of them, to the memory card. Shown while a card is in the slot. |
 | **“Zero statistics”** | Erases the statistics. |
 
-> **IMPORTANT**
+> **CAUTION**
 >
 > **The statistics are also erased by something else.** Changing the seeding control mode between “Precise” and the others asks for confirmation and, if you confirm, **erases the statistics of every field**. Save what you need to the memory card first.
 
@@ -1269,7 +1269,7 @@ The manual lock stops **all product application**: the dispenser motors and the 
 
 On the second home screen the same works with **“HOME”**, or by touching and holding the hand.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **The lock is announced by the screen only.** Look for the yellow hand before you start a pass. A locked machine drives a whole field and sows nothing.
 
@@ -1334,7 +1334,7 @@ A sensor **out of control** is not watched: the panel raises no alarm about it, 
 
 Do the same and choose **“Enable control”**. The panel asks **“Are you sure that you want enable control?”**; confirm with **“Yes”**. A seed sensor taken back into control shows a yellow **?** for a few seconds while it receives its settings.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **A switched-off sensor is blind, not quiet.** Nothing about it is reported, however wrong it goes.
 
@@ -1363,7 +1363,7 @@ The Table screen keeps counting from the moment its readings were last zeroed. Z
 
 **Only the counters of the Table screen are zeroed.** The [field statistics](statistics-screen.md) are not touched; they are erased with **“Zero statistics”** in the menu of the Statistics screen.
 
-> **IMPORTANT**
+> **CAUTION**
 >
 > **Zeroing cannot be undone.** Do it when you start something new, not to tidy the screen.
 
@@ -1629,7 +1629,7 @@ The level is changed in the **“Settings”** menu, item **“User”**, and no
 
 The PIN is different for every panel. Take it from the device passport or ask the service support.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **At “Agronomist” and “Service” no alarm windows are shown.** The panel warns about it in a red window — see [User is Agronomist](alarms-access-level.md). Return to **“Operator”** before you work — or switch the panel off and on.
 
@@ -1664,7 +1664,7 @@ You need the PIN of this panel. It is different for every panel; take it from th
 5. The **“Settings”** menu returns, now with the items of the new level — for example **“Seeding machine parameters”**. Press **“BACK”** to leave.
 :::
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **At “Agronomist” and “Service” no alarm windows are shown.** When you have finished, return to **“Operator”**: repeat steps 1–3, choose **“Operator”** with **“MINUS”** and press **“MENU”** — no PIN is asked going down. Switching the panel off and on does the same.
 
@@ -1802,7 +1802,7 @@ The **“Settings”** menu holds the settings of the panel itself. Open it from
 The **“Settings”** menu of a drill with a speed sensor, at the **“Agronomist”** level.
 :::
 
-> **IMPORTANT**
+> **NOTE**
 >
 > **The menu does not always have the same items.** The access level, the machine in the profile and the display mode of the diagrams change it. If an item named here is missing, check those three before looking for a fault.
 
@@ -1882,7 +1882,7 @@ Three modes each:
 | **“Hybrid”** | seeds per metre | grain drills — recommended |
 | **“Precise”** | seeds per metre, with skips and doubles counted | precision planters |
 
-> **IMPORTANT**
+> **CAUTION**
 >
 > **Switching between “Precise” and the other two modes demands a reset of the statistics** if any field has work recorded in it.
 
@@ -2689,7 +2689,7 @@ The **“Parameters”** menu of the universal controller:
 | **“I_hilo,A”** / **“I_hilo,Sec”** | the sustained-current threshold and its time |
 | **“Set”** | writes all of it, at the chosen address group |
 
-> **IMPORTANT**
+> **CAUTION**
 >
 > **The current and temperature limits protect the motor.** They are the controller's own protection thresholds: set them from the data sheet of the motor, not by trying values until the alarms stop.
 

@@ -97,6 +97,6 @@ Ein Alarmfenster sagt, **was geschehen ist**, **an welcher Art von Gerät** und 
 
 **Berühren Sie im Fenster „Close“** (Schließen). Dieser Alarm schließt sich und der Ton endet; der nächste Alarm in der Warteschlange erscheint. Nichts sonst schließt ein Alarmfenster — Berührungen an anderer Stelle werden ignoriert.
 
-> **WICHTIG**
+> **HINWEIS**
 >
 > **Das Schließen des Fensters beendet den Ton, nicht die Störung.** Alarme werden einzeln geschlossen und **nur auf der Fahrerebene** angezeigt. Was jeder Alarm bedeutet: [So funktionieren Alarme](how-alarms-work.md).

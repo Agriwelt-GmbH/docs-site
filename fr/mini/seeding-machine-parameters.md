@@ -40,7 +40,7 @@ La dose de consigne se règle sur l'écran d'accueil, pas ici — [Modifier la d
 
 ## Effet d'une modification sur les statistiques {#what-a-change-does-to-the-statistics}
 
-> **IMPORTANT**
+> **ATTENTION**
 >
 > **Une nouvelle largeur ou un changement de mode vers ou depuis « Precise » efface les statistiques de toutes les parcelles.** Si une parcelle contient des données, le boîtier demande d'abord confirmation — pour la largeur **« Need to erase statistics! »** (les statistiques doivent être effacées !) avec **« PLUS »** pour **« Yes »** (oui), pour le mode un message indiquant que les statistiques doivent être effacées, avec **« MENU »** pour supprimer et **« BACK »** pour annuler. **« No »** (non) ou **« BACK »** conserve l'ancienne valeur. Notez les valeurs dont vous avez besoin avant de modifier.
 

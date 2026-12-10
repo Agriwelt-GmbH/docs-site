@@ -34,7 +34,7 @@ Votre machine n'a peut-être pas toutes ces étapes — passez celles qu'elle n'
 
 Les étapes 1 et 2 ne sont pas au même niveau. **« Seeding machine parameters »** et le calibrage de la vitesse qui s'y trouve relèvent du niveau **Agronomist** ; les calibrages en masse des menus contextuels relèvent du niveau **Operator**. L'ordre habituel : passer au niveau Agronomist ([Activer le niveau Agronomist](enable-agronomist-level.md)), faire l'étape 1, revenir à Operator, faire le reste.
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **L'étape 8 est celle qui gâche une journée.** À partir du niveau Agronomist, le panneau supprime **toutes les alarmes sauf une** : un tube bouché n'est pas signalé. La seule qui passe encore est **« User is Agronomist! Alarms will not be shown! »** (l'utilisateur est Agronomist ! les alarmes ne seront pas affichées !) — émise **une fois**, au début du semis à ce niveau. Le retour au niveau Operator rétablit les alarmes supprimées. Vérifiez le niveau avant chaque départ, pas une fois par saison.
 

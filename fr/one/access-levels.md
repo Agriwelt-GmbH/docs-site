@@ -28,7 +28,7 @@ Le niveau se change dans le menu **« Settings »** (réglages), rubrique **«
 
 Le code PIN est différent pour chaque boîtier. Reportez-vous au passeport de l'appareil ou adressez-vous au support technique.
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Aux niveaux « Agronomist » et « Service », aucune fenêtre d'alarme n'est affichée.** Le boîtier vous en avertit dans une fenêtre rouge ; voir [User is Agronomist](alarms-access-level.md). Revenez au niveau **« Operator »** avant de travailler, ou éteignez puis rallumez le boîtier.
 

@@ -25,7 +25,7 @@ The **“Settings”** menu holds the settings of the panel itself. Open it from
 The **“Settings”** menu of a planter with a speed sensor in the **“Precise”** mode, at the **“Operator”** level, with **“Brightness,%”** selected.
 :::
 
-> **IMPORTANT**
+> **NOTE**
 >
 > **The menu does not always have the same items.** The access level, the machine in the profile and the modes of the diagrams change it. If an item named here is missing, check those three before looking for a fault.
 

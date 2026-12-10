@@ -34,7 +34,7 @@ Ihre Maschine hat womöglich nicht jeden Schritt — überspringen Sie, was sie 
 
 Mehrere dieser Einstellungen erfordern die Agronomenebene — darunter **„Seeding machine parameters“**. Heben Sie die Ebene an ([Agronomenebene freischalten](enable-agronomist-level.md)), erledigen Sie, was sie braucht, fallen Sie auf die Fahrerebene zurück, erledigen Sie den Rest.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Schritt 8 ist der, der einen Arbeitstag ruiniert.** Ab der Agronomenebene zeigt das Panel **kein einziges Alarmfenster außer einem**: Ein verstopftes Saatrohr wird nicht gemeldet. Das eine, das dennoch durchkommt, ist **„User is Agronomist! Alarms will not be shown!“** (Benutzer ist Agronom! Alarme werden nicht angezeigt!) — es erscheint **einmal**, wenn auf dieser Ebene die Aussaat beginnt. Noch bestehende Störungen werden gemeldet, sobald Sie wieder auf der Fahrerebene sind. Prüfen Sie die Ebene vor jedem Start, nicht einmal im Jahr.
 

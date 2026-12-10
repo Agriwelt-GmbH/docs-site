@@ -26,7 +26,7 @@ In this manual a parameter or menu item says which level it needs. An item you d
 
 ## What happens to the alarms while the level is high
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **At “Agronomist” and “Service” the panel shows no alarm windows.** A fault on a sensor raises no window and no alarm signal until the level is back at **“Operator”**.
 

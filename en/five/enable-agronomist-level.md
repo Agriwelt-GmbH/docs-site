@@ -36,7 +36,7 @@ You need the PIN of the level you want. A PIN opens only its own level: choose *
 
 A wrong PIN shows **“Invalid PIN”** in a red window, and the number pad opens again. To give up, tap outside the number pad; the level stays as it was.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **At “Agronomist” and “Service” no alarm windows are shown.** When you have finished, return to **“Operator”**: repeat steps 1–3, swipe left to **“Operator”** and tap **“User”** again — no PIN is asked going down. Switching the panel off and on does the same.
 

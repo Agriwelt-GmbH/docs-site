@@ -16,7 +16,7 @@
 
 <script>try{var t=localStorage.getItem('aw-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/docs.css?v=2612101340">
+<link rel="stylesheet" href="../../assets/docs.css?v=2612101704">
 </head>
 <body>
 <header class="top">
@@ -267,7 +267,7 @@
 <figcaption>Une fenêtre d'alarme avec le bouton Close.</figcaption>
 </figure>
 <p><strong>Touchez « Close » dans la fenêtre.</strong> Cette alarme se ferme et le son s'arrête ; l'alarme suivante de la file apparaît. Rien d'autre ne ferme une fenêtre d'alarme — les touchers ailleurs sont ignorés.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-note"><div class="co-h">REMARQUE</div>
 <p><strong>Fermer la fenêtre arrête le son, pas le défaut.</strong> Les alarmes se ferment une par une, et elles ne s'affichent <strong>qu'au niveau Operator</strong>. Ce que signifie chaque alarme : <a href="#how-alarms-work">Fonctionnement des alarmes</a>.</p>
 </aside>
 </section><section class="all-topic" id="quick-start"><h1>Démarrage rapide — préparer la machine et se mettre en route</h1><p class="lead">L&#x27;ordre de préparation de la machine, ce qu&#x27;il faut vérifier avant d&#x27;aller au champ, ce qui se passe quand vous démarrez, et ce qu&#x27;il faut surveiller pendant le travail.</p><p>Votre machine n'a peut-être pas toutes les étapes — sautez celles qu'elle n'a pas. Le menu principal s'ouvre par un <strong>toucher à deux doigts</strong> sur l'écran d'accueil ; le menu contextuel d'un appareil par un <strong>maintien du doigt</strong> sur l'appareil (<a href="#interface-basics">Bases de l'interface</a>).</p>
@@ -285,7 +285,7 @@
 </ol>
 </div>
 <p>Plusieurs de ces réglages exigent le niveau Agronomist — <strong>« Seeding machine parameters »</strong> entre autres. Montez le niveau (<a href="#enable-agronomist-level">Activer le niveau Agronomist</a>), faites ce qui l'exige, redescendez à Operator, faites le reste.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-warning"><div class="co-h">AVERTISSEMENT</div>
 <p><strong>L'étape 8 est celle qui gâche une journée.</strong> À partir du niveau Agronomist, le panneau n'affiche <strong>aucune fenêtre d'alarme sauf une</strong> : un tube bouché n'est pas signalé. Celle qui passe quand même est <strong>« User is Agronomist! Alarms will not be shown! »</strong> (l'utilisateur est Agronomist ! les alarmes ne seront pas affichées !) — émise <strong>une seule fois</strong>, au démarrage du semis à ce niveau. Les défauts encore présents sont signalés dès que vous êtes revenu à Operator. Vérifiez le niveau avant chaque démarrage, pas une fois par saison.</p>
 </aside>
 <h3 id="sensor-parameters-to-check">Paramètres des capteurs à vérifier</h3>
@@ -643,7 +643,7 @@
 <figcaption>Un semoir à céréales dont le seuil d'alarme est réglé trop haut. Les diagrammes sont sortis de la surveillance.</figcaption></figure>
 <p><strong>« NOT UNDER CONTROL »</strong> n'ouvre aucune fenêtre d'alarme ; au niveau Operator, le panneau fait sonner l'alarme à la place. Les rangs sous la ligne sont hors surveillance volontairement : le panneau refuse de garder un seuil réglé au-dessus de ce que la machine débite réellement. Abaissez le seuil jusqu'à ce que les colonnes se tiennent au-dessus de la ligne, ou laissez le panneau le régler par un double toucher : <a href="#set-the-alarm-level">Régler le seuil d'alarme automatiquement</a>.</p>
 <p>Pour savoir si la machine sème ou non, le panneau se fonde sur la <strong>part de rangs qui sèment</strong> — le réglage de capteur <strong>« Percent of sowing,% »</strong> (pourcentage de semis), 20 % par défaut. En fourrière, les rangs sortent de la surveillance ; au passage suivant, ils y reviennent, avec ou sans capteur de position de travail. Le panneau l'annonce par le son : <strong>trois bips courts</strong> quand le semis s'arrête, <strong>un bip court</strong> quand il reprend.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-note"><div class="co-h">REMARQUE</div>
 <p><strong>Lisez les colonnes par rapport à la ligne, pas les unes par rapport aux autres.</strong> Au-dessus de la ligne, la section fonctionne. Au niveau de la ligne, elle ne fonctionne pas — quoi que fassent les voisines.</p>
 </aside>
 <p>Ce que signifient toutes les couleurs et tous les symboles d'une colonne, et les quatre états d'une section : <a href="#section-states">Couleurs des colonnes et états des sections</a>.</p>
@@ -760,7 +760,7 @@
 <li><strong>« Disable control »</strong> (désactiver la surveillance) / <strong>« Enable control »</strong> (activer la surveillance), au niveau Operator. Voir <a href="#sensor-in-and-out-of-control">Mettre un capteur sous ou hors surveillance</a>.</li>
 <li><strong>« Product application »</strong> (application du produit), au niveau Agronomist. Voir <a href="#access-levels">Niveaux d'accès</a>.</li>
 </ul>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-warning"><div class="co-h">AVERTISSEMENT</div>
 <p><strong>Une colonne blanche avec ! paraît tranquille, mais elle est aveugle.</strong> Quoi qu'il arrive dans ce rang — tube bouché, capteur cassé — le panneau ne signale rien.</p>
 </aside>
 </section><section class="all-topic" id="indicators"><h1>Indicateurs de l&#x27;écran d&#x27;accueil</h1><p class="lead">Chaque indicateur de l&#x27;écran d&#x27;accueil avec tous ses états — ce que vous voyez, ce que cela signifie, ce qu&#x27;il faut faire.</p><p>L'emplacement de chaque indicateur est montré dans <a href="#home-screen">L'écran d'accueil</a>. Cette page dit ce que signifie chacun, état par état. Maintenez le doigt sur un indicateur pour ouvrir le menu contextuel de son appareil.</p>
@@ -805,7 +805,7 @@
 </tr>
 </tbody>
 </table></div>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-warning"><div class="co-h">AVERTISSEMENT</div>
 <p><strong>Un indicateur désactivé n'est pas un indicateur tranquille — c'est un indicateur aveugle.</strong> Blanc avec <strong>!!!!</strong> signifie que le panneau ne surveille pas du tout cet appareil. Rien ne sera signalé à son sujet, aussi mal que cela tourne.</p>
 </aside>
 <h2 id="speed">Vitesse</h2>
@@ -961,7 +961,7 @@
 </tr>
 </tbody>
 </table></div>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-note"><div class="co-h">REMARQUE</div>
 <p><strong>La pression d'huile et la charge de la batterie ne sont surveillées que contact mis.</strong> Le niveau de carburant et le filtre à air sont surveillés en permanence.</p>
 </aside>
 <h2 id="area">Surface</h2>
@@ -1282,7 +1282,7 @@
 <p>Un <strong>long glissement vers la gauche</strong> — un doigt, sur plus d'un tiers de l'écran — mène à l'écran suivant, toujours dans le même sens, et ramène à l'écran d'accueil depuis le dernier :</p>
 <p><strong>Écran d'accueil → Table → Statistics → Motors → Écran d'accueil.</strong></p>
 <p>Sans moteurs ni actionneurs de jalonnage dans le profil, il n'y a pas d'écran Motors et Statistics ramène directement à l'écran d'accueil.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-note"><div class="co-h">REMARQUE</div>
 <p><strong>Table et Statistics n'ont pas de retour en arrière.</strong> Un glissement vers la droite n'y fait rien, pas plus qu'un toucher à trois doigts. Pour revenir à l'écran d'accueil, continuez à glisser vers la gauche : de Table, par Statistics (et Motors), jusqu'à l'écran d'accueil.</p>
 </aside>
 <h2 id="every-way-from-one-screen-to-another">Tous les chemins d'un écran à l'autre</h2>
@@ -1623,7 +1623,7 @@
 </tr>
 </tbody>
 </table></div>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-caution"><div class="co-h">ATTENTION</div>
 <p><strong>Les statistiques sont aussi effacées par autre chose.</strong> Changer le mode de contrôle du semis vers ou depuis <strong>« Precise »</strong>, ou modifier <strong>« Width, cm »</strong> (largeur, cm), demande une confirmation et, si vous confirmez, <strong>efface les statistiques de toutes les parcelles</strong>. Enregistrez d'abord sur la carte mémoire ce dont vous avez besoin.</p>
 </aside>
 </section><section class="all-topic" id="motors-screen"><h1>L&#x27;écran Motors</h1><p class="lead">Les moteurs électriques de doseur et les actionneurs de jalonnage de la machine, une tuile chacun — comment lire une tuile et comment atteindre les réglages d&#x27;un moteur.</p><p>L'écran Motors montre les moteurs électriques de doseur de la machine, une tuile chacun, et les actionneurs de jalonnage si la machine en a. Regardez ici quand un rang cesse de semer et que vous voulez savoir si le moteur en est la cause.</p>
@@ -1790,7 +1790,7 @@
 </div>
 <p>Un maintien du doigt <strong>sur une icône</strong> de la colonne ouvre à la place le menu contextuel de cet appareil.</p>
 <p>Sur le <a href="#second-home-screen">second écran d'accueil</a>, maintenez le doigt sur le <strong>symbole stop</strong> — même verrouillage, même bip.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-warning"><div class="co-h">AVERTISSEMENT</div>
 <p><strong>Le verrouillage n'est annoncé que par l'écran.</strong> Cherchez la main jaune avant de démarrer une passe. Une machine verrouillée parcourt toute une parcelle sans rien semer.</p>
 </aside>
 <h2 id="what-the-lock-changes-elsewhere">Ce que le verrouillage change ailleurs</h2>
@@ -1840,7 +1840,7 @@
 </div>
 <h2 id="take-it-back-into-control">Le remettre sous surveillance</h2>
 <p>Procédez de même et choisissez <strong>« Enable control »</strong> (activer la surveillance). La première fois dans une session, le panneau demande <strong>« Are you sure that you want enable control? »</strong> (êtes-vous sûr de vouloir activer la surveillance ?) ; confirmez par <strong>« Yes »</strong>. Un capteur de graines remis sous surveillance affiche un <strong>?</strong> jaune pendant quelques secondes, le temps de recevoir ses réglages.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-warning"><div class="co-h">AVERTISSEMENT</div>
 <p><strong>Un capteur désactivé est aveugle, pas tranquille.</strong> Rien à son sujet n'est signalé, aussi mal que cela tourne.</p>
 </aside>
 <h2 id="when-the-statistics-must-be-erased">Quand les statistiques doivent être effacées</h2>
@@ -1865,7 +1865,7 @@
 <p><strong>« No »</strong> (non), ou un toucher en dehors de la fenêtre, laisse tout comme avant.</p>
 <p>Pour revenir ensuite à l'écran d'accueil, continuez à glisser vers la gauche — par Statistics (et Motors) jusqu'à l'écran d'accueil. L'écran Table n'a pas de retour en arrière (<a href="#working-screens">Écrans de travail</a>).</p>
 <p><strong>Seuls les compteurs de l'écran Table sont remis à zéro.</strong> Les <a href="#statistics-screen">statistiques de la parcelle</a> ne sont pas touchées ; elles s'effacent avec <strong>« Zero statistics »</strong> (remettre les statistiques à zéro) dans le menu de l'écran Statistics.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-caution"><div class="co-h">ATTENTION</div>
 <p><strong>Une remise à zéro ne peut pas être annulée.</strong> Faites-la quand vous commencez quelque chose de nouveau, pas pour ranger l'écran.</p>
 </aside>
 </section><section class="all-topic" id="fill-the-disks"><h1>Remplir les disques de semences</h1><p class="lead">Faire tourner les disques à graines d&#x27;un semoir monograine à moteurs de doseur jusqu&#x27;à ce que chaque disque contienne des graines, pour que le semis commence dès le premier mètre — comment le lancer et lire le résultat.</p><p>Cela ne concerne que les semoirs monograines à <strong>moteurs électriques de doseur</strong> de semences dans le mode de contrôle <strong>« Precise »</strong> (précis). Sans moteurs dans le profil, ou dans un autre mode, l'élément de menu n'est pas affiché.</p>
@@ -2168,7 +2168,7 @@
 <h2 id="switch-the-level">Changer de niveau</h2>
 <p>Le niveau se change à un seul endroit : <strong>« Settings »</strong> (réglages) → <strong>« User »</strong> (utilisateur). Pour <strong>monter</strong> d'un niveau, le panneau demande le code de ce niveau ; pour descendre, non. Pas à pas : <a href="#enable-agronomist-level">Activer le niveau Agronomist</a>.</p>
 <p>Demandez le code à votre concessionnaire ou au service d'assistance.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-warning"><div class="co-h">AVERTISSEMENT</div>
 <p><strong>Aux niveaux « Agronomist » et « Service », aucune fenêtre d'alarme ne s'affiche.</strong> Quand le semis démarre à un tel niveau, le panneau en avertit une seule fois dans une fenêtre rouge — voir <a href="#alarms-access-level">User is Agronomist</a>. Revenez au niveau <strong>« Operator »</strong> avant de travailler, ou éteignez puis rallumez le panneau.</p>
 </aside>
 <h2 id="what-happens-to-the-alarms-while-the-level-is-high">Ce qu'il advient des alarmes tant que le niveau est élevé</h2>
@@ -2201,7 +2201,7 @@
 </ol>
 </div>
 <p>Un code erroné affiche <strong>« Invalid PIN »</strong> (code invalide) dans une fenêtre rouge, et le pavé numérique s'ouvre de nouveau. Pour renoncer, touchez en dehors du pavé numérique ; le niveau reste ce qu'il était.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-warning"><div class="co-h">AVERTISSEMENT</div>
 <p><strong>Aux niveaux « Agronomist » et « Service », aucune fenêtre d'alarme ne s'affiche.</strong> Quand vous avez terminé, revenez au niveau <strong>« Operator »</strong> : répétez les étapes 1 à 3, glissez vers la gauche jusqu'à <strong>« Operator »</strong> et touchez de nouveau <strong>« User »</strong> — aucun code n'est demandé en descendant. Éteindre puis rallumer le panneau a le même effet.</p>
 </aside>
 <p>Quand vous redescendez, les alarmes encore vraies s'affichent l'une après l'autre. Voir <a href="#what-happens-to-the-alarms-while-the-level-is-high">Niveaux d'accès</a>.</p>
@@ -2394,7 +2394,7 @@
 <li><strong>« User »</strong> (utilisateur) — le niveau d'accès. <a href="#access-levels">Niveaux d'accès</a>.</li>
 </ol>
 <figcaption>Le menu <strong>« Settings »</strong> d'un semoir monograine avec capteur de vitesse en mode <strong>« Precise »</strong>, au niveau <strong>« Operator »</strong>, avec <strong>« Brightness,% »</strong> sélectionné.</figcaption></figure>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-note"><div class="co-h">REMARQUE</div>
 <p><strong>Le menu n'a pas toujours les mêmes éléments.</strong> Le niveau d'accès, la machine déclarée dans le profil et les modes des diagrammes le modifient. Si un élément nommé ici manque, vérifiez ces trois points avant de chercher une panne.</p>
 </aside>
 <h2 id="the-items">Les éléments</h2>
@@ -2611,7 +2611,7 @@
 </tbody>
 </table></div>
 <p>L'engrais ne peut être réglé sur <strong>« Precise »</strong> que si le semis est en <strong>« Precise »</strong>. Sur une machine à deux groupes de capteurs de graines, les deux éléments s'appellent <strong>« Mode of seeding gr.A »</strong> et <strong>« Mode of seeding gr.B »</strong> ; le groupe B ne peut être en <strong>« Precise »</strong> que si le groupe A l'est, donc réglez le groupe B sur <strong>« Flow »</strong> ou <strong>« Hybrid »</strong> avant de sortir le groupe A du mode <strong>« Precise »</strong>.</p>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-caution"><div class="co-h">ATTENTION</div>
 <p><strong>Passer de « Precise » aux deux autres modes, ou l'inverse, exige une remise à zéro des statistiques</strong> si une parcelle a du travail enregistré. Le panneau pose d'abord la question ; <strong>« No »</strong> conserve l'ancien mode.</p>
 </aside>
 <h2 id="liquid-fertilizer-mode">Mode de l'engrais liquide</h2>
@@ -4225,7 +4225,7 @@
 </tr>
 </tbody>
 </table></div>
-<aside class="co co-important"><div class="co-h">IMPORTANT</div>
+<aside class="co co-caution"><div class="co-h">ATTENTION</div>
 <p><strong>Les limites de courant et de température protègent le moteur.</strong> Ce sont les seuils de protection propres au contrôleur : réglez-les d'après la fiche technique du moteur, et non en essayant des valeurs jusqu'à ce que les alarmes cessent.</p>
 </aside>
 <p>Les quatre noms de types et les éléments <strong>« PID kP »</strong>, <strong>« PID kI »</strong>, <strong>« PID kD »</strong>, <strong>« TURBINA »</strong>, <strong>« TIME1 »</strong>, <strong>« SPEED1 »</strong>, <strong>« TIME2 »</strong>, <strong>« SPEED2 »</strong>, <strong>« !! Temp,*C »</strong>, <strong>« I_peak,A »</strong>, <strong>« I_push,A »</strong>, <strong>« I_hilo,A »</strong> et leurs partenaires de durée se lisent de la même façon dans toutes les langues du panneau.</p>
@@ -5792,8 +5792,8 @@
   <div class="search-res" data-empty="Aucun résultat. Essayez un autre mot, ou le libellé affiché à l’écran."></div>
  </div>
 </div>
-<script>window.AW={root:"../../",lang:"fr",product:"five",names:{"one": "Hectare One", "five": "Hectare 5", "mini": "Hectare Mini", "agrigate": "Agrigate", "install": "Montage sur le semoir"}};</script>
-<script src="../../assets/search-fr.js?v=2612101340" defer></script>
-<script src="../../assets/docs.js?v=2612101340" defer></script>
+<script>window.AW={root:"../../",lang:"fr",product:"five",names:{"one": "Hectare One", "five": "Hectare 5", "mini": "Hectare Mini", "agrigate": "Agrigate", "install": "Montage du système sur le semoir"}};</script>
+<script src="../../assets/search-fr.js?v=2612101704" defer></script>
+<script src="../../assets/docs.js?v=2612101704" defer></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 ---
 title: Eine Reihe fehlt auf dem Bildschirm
-product: Montage an der Sämaschine
+product: Montage des Systems an der Sämaschine
 language: de
 firmware: 
 url: https://docs.agriwelt.com/de/install/a-row-is-missing.html

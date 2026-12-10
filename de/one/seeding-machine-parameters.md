@@ -38,7 +38,7 @@ Je drei Modi:
 | **„Hybrid“** | Körner pro Meter | Drillmaschinen – empfohlen |
 | **„Einzelkorn“** | Körner pro Meter, mit gezählten Fehlstellen und Doppeln | Einzelkornsämaschinen |
 
-> **WICHTIG**
+> **VORSICHT**
 >
 > **Der Wechsel zwischen „Einzelkorn“ und den beiden anderen Modi verlangt ein Zurücksetzen der Statistik**, wenn in einem Feld bereits Arbeit aufgezeichnet ist.
 

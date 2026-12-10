@@ -27,7 +27,7 @@ Almost every indicator follows the same rule. Learn it once and you can read an 
 | Icon alternating with a red **?** | A device of the wrong kind answers in its place. The value is shown as **????**. |
 | ![](figures/icons/work-blocked.png){height=32px} **Yellow** icon | Not a fault. A state you have chosen or that needs your attention: implement raised, markers up, ignition off, application locked by hand. |
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **A switched-off indicator is not a quiet one — it is a blind one.** White with **!!!!** means the panel does not watch that device at all. Nothing will be reported about it, however wrong it goes.
 
@@ -108,7 +108,7 @@ The sensors of the engine that drives the fan.
 | Fuel level | Normal | **Red:** little fuel left in the tank. |
 | Air filter | Normal | **Red:** the air filter is clogged; clean or replace it. |
 
-> **IMPORTANT**
+> **NOTE**
 >
 > **Oil pressure and battery charge are watched only while the ignition is on.** Fuel level and air filter are watched always.
 

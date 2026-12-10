@@ -34,7 +34,7 @@ You need the PIN of this panel. It is different for every panel; take it from th
 5. The **“Settings”** menu returns, now with the items of the new level — for example **“Seeding machine parameters”**. Press **“BACK”** to leave.
 :::
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **At “Agronomist” and “Service” no alarm windows are shown.** When you have finished, return to **“Operator”**: repeat steps 1–3, choose **“Operator”** with **“MINUS”** and press **“MENU”** — no PIN is asked going down. Switching the panel off and on does the same.
 

@@ -1,6 +1,6 @@
 ---
 title: Sensoren und Kabel verbinden
-product: Montage an der Sämaschine
+product: Montage des Systems an der Sämaschine
 language: de
 firmware: 
 url: https://docs.agriwelt.com/de/install/connect-the-cables.html
@@ -40,9 +40,11 @@ Die Reihenfolge zählt: **erst Pfeile, dann stecken, zuletzt die Mutter.** Eine 
 
 ![Von hinten gesehen: Die beiden Kabel eines Sensors kreuzen sich über dem Schlauch, und jede Verbindung liegt oben auf dem Bogen zwischen zwei Schläuchen.](figures/sensor-tails-crossed)
 
-Die beiden Kabel eines Sensors treten nebeneinander aus. **Verbinden Sie ein Kabel nicht mit dem Nachbarn auf seiner eigenen Seite.** Führen Sie es hinter dem Schlauch hinüber zum Nachbarn auf der anderen Seite. Die beiden Kabel eines Sensors kreuzen sich dann direkt über ihm.
+Die beiden Kabel eines Sensors treten nebeneinander aus. Wo die Schläuche auseinander stehen, **verbinden Sie ein Kabel nicht mit dem Nachbarn auf seiner eigenen Seite.** Führen Sie es hinter dem Schlauch hinüber zum Nachbarn auf der anderen Seite. Die beiden Kabel eines Sensors kreuzen sich dann direkt über ihm.
 
 So steht das steife Kabel in einem kurzen Bogen von Schlauch zu Schlauch, und die Verbindung liegt **oben auf dem Bogen**. Das Wasser läuft auf beiden Seiten von der Verbindung weg, und nichts hängt durch.
+
+Wo die Schläuche dicht stehen, ist kein Platz zum Kreuzen. Führen Sie dort jedes Kabel gerade nach oben zum Nachbarn, sodass die Leitung in gleichmäßigen Wellen über den Sensoren verläuft. Wo es geht, halten Sie die Wellen mit einem **Kabelbinder aus Kunststoff** oben, damit sie nicht durchhängen.
 
 ## Jede Verbindung prüfen
 

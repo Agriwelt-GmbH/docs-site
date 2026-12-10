@@ -90,6 +90,6 @@ Drücken Sie **„MENU“** oder tippen Sie mit zwei Fingern.
 | **„Auf SD-Karte sichern“** | Schreibt ein Feld oder alle auf die Speicherkarte. Wird angezeigt, solange eine Karte im Steckplatz steckt. |
 | **„Statistik zurücksetzen“** | Löscht die Statistik. |
 
-> **WICHTIG**
+> **VORSICHT**
 >
 > **Die Statistik wird auch durch etwas anderes gelöscht.** Wenn Sie den Überwachungsmodus der Aussaat zwischen „Einzelkorn“ und den anderen wechseln, wird eine Bestätigung verlangt und, wenn Sie bestätigen, die **Statistik jedes Feldes gelöscht**. Speichern Sie vorher auf die Speicherkarte, was Sie brauchen.

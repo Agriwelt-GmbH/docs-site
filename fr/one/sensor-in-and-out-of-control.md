@@ -32,7 +32,7 @@ Un capteur **hors surveillance** n'est pas surveillé : le panneau ne déclench
 
 Procédez de la même façon et choisissez **« Enable control »** (activer la surveillance). Le panneau demande **« Are you sure that you want enable control? »** (voulez-vous vraiment activer la surveillance ?) ; confirmez par **« Yes »**. Un capteur de graines remis sous surveillance affiche un **?** jaune pendant quelques secondes, le temps de recevoir ses réglages.
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Un capteur désactivé est aveugle, pas silencieux.** Rien à son sujet n'est signalé, quelle que soit la gravité de la panne.
 

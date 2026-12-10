@@ -24,7 +24,7 @@ Le verrouillage manuel arrête **toute application de produit** : les moteurs d
 
 Sur le deuxième écran d'accueil, la même action fonctionne avec **« HOME »**, ou en touchant et maintenant la main.
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Le verrouillage n'est annoncé que par l'écran.** Cherchez la main jaune avant de commencer un passage. Une machine verrouillée parcourt un champ entier et ne sème rien.
 

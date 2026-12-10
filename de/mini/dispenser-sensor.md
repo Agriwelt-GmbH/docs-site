@@ -44,7 +44,7 @@ Das Panel verfolgt bis zu drei Produkte nach Gewicht. Dosierer, die dasselbe Pro
 
 Ein Produkt, das bereits ein Elektromotor dosiert, lässt sich hier nicht wählen; das Panel springt zum nächsten freien. Ist kein Produkt frei, bleibt **„Massenüberw.“** auf **„Nein“**.
 
-> **WICHTIG**
+> **VORSICHT**
 >
 > **Das Ändern von „Produkttyp“, das Ein- oder Ausschalten von „Massenüberw.“ oder das Hinein- oder Herausnehmen eines gewichtsüberwachten Dosierersensors in die oder aus der Überwachung kann die Statistik des aktiven Feldes löschen.** Enthält das Feld bereits Daten, fragt das Panel zuvor nach – Statistik des aktiven Feldes löschen; **„MENU“** für **„Ja“**, **„BACK“** für **„Nein“**. Um die Daten zu erhalten, wählen Sie zuerst ein leeres Feld ([Neues Feld beginnen](start-a-new-field.md)).
 

@@ -27,7 +27,7 @@ Fast jede Anzeige folgt derselben Regel. Lernen Sie sie einmal, und Sie können 
 | Symbol im Wechsel mit einem roten **?** | Ein Gerät der falschen Art antwortet an seiner Stelle. Der Wert wird als **????** angezeigt. |
 | ![](figures/icons/work-blocked.png){height=32px} **Gelbes** Symbol | Keine Störung. Ein Zustand, den Sie gewählt haben oder der Ihre Aufmerksamkeit verlangt: Gerät angehoben, Spuranzeiger oben, Zündung aus, Ausbringung von Hand gesperrt. |
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Eine ausgeschaltete Anzeige ist keine ruhige — sie ist eine blinde.** Weiß mit **!!!!** bedeutet, dass das Panel dieses Gerät überhaupt nicht überwacht. Es wird nichts über das Gerät gemeldet, so falsch es auch läuft.
 
@@ -113,7 +113,7 @@ Die Sensoren des Motors, der das Gebläse antreibt.
 | Kraftstoffstand | Normal | **Rot:** Im Tank ist nur noch wenig Kraftstoff. |
 | Luftfilter | Normal | **Rot:** Der Luftfilter ist verstopft; reinigen oder ersetzen Sie ihn. |
 
-> **WICHTIG**
+> **HINWEIS**
 >
 > **Öldruck und Batterieladung werden nur bei eingeschalteter Zündung überwacht.** Bei ausgeschalteter Zündung werden ihre Störungen nicht gemeldet. Siehe [Alarme von Traktor und Motor](alarms-tractor.md).
 

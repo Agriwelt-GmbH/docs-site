@@ -25,7 +25,7 @@ Le menu **« Settings »** (réglages) regroupe les réglages du panneau lui-m
 Le menu **« Settings »** d'un semoir monograine avec capteur de vitesse en mode **« Precise »**, au niveau **« Operator »**, avec **« Brightness,% »** sélectionné.
 :::
 
-> **IMPORTANT**
+> **REMARQUE**
 >
 > **Le menu n'a pas toujours les mêmes éléments.** Le niveau d'accès, la machine déclarée dans le profil et les modes des diagrammes le modifient. Si un élément nommé ici manque, vérifiez ces trois points avant de chercher une panne.
 

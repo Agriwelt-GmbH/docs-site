@@ -1,6 +1,6 @@
 ---
 title: Lay and fasten the cables
-product: Installation on the seeder
+product: Installing the system on the seeder
 language: en
 firmware: 
 url: https://docs.agriwelt.com/en/install/route-and-fasten-cables.html

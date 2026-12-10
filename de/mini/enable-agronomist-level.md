@@ -38,7 +38,7 @@ Sie brauchen die PIN dieses Panels für die jeweilige Ebene. Sie ist bei jedem P
 
 Ist die PIN falsch – oder gehört sie zu einer anderen Ebene als der in Schritt 3 gewählten –, zeigt das Panel kurz **„Ungültige PIN“** und öffnet das PIN-Feld erneut. Geben Sie die PIN noch einmal ein oder drücken Sie **„BACK“**, um abzubrechen; die Ebene bleibt, wie sie war.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Auf den Ebenen „Agronom“ und „Service“ werden keine Alarmfenster angezeigt.** Kehren Sie nach der Arbeit auf **„Fahrer“** zurück: Wiederholen Sie die Schritte 1–3, wählen Sie mit **„MINUS“** den Wert **„Fahrer“** und drücken Sie **„MENU“** – nach unten wird keine PIN abgefragt. Auch Aus- und Einschalten des Panels bewirkt dasselbe.
 

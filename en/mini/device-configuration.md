@@ -12,7 +12,7 @@ What device configuration on the Hectare Mini is for, and how to prepare it — 
 
 Every device on the sensor network answers on its own **address**. A seed sensor's address is the number of its row. A new or replaced sensor must get the right address before the panel can find it. This is **device configuration**, in **“Service”** → **“Sensors Configuration”**.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **This work is for commissioning and for replacing a seed or fertilizer sensor.** It is mostly done at the factory or by an authorised service engineer. A wrong address makes a sensor answer in the place of another. Do not try out unknown items of the **“Service”** menu; follow only this manual or the service engineer of Agriwelt GmbH.
 

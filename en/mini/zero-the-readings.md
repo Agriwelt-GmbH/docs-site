@@ -24,7 +24,7 @@ The figures of the [Seeding table](table-screen.md) — seed counters, quality, 
 
 On **“Yes”** the readings of **all** sensors are zeroed — seed, dry fertilizer and liquid fertilizer — whichever table you are looking at. **Only the readings of this screen**: the field statistics are not touched.
 
-> **IMPORTANT**
+> **CAUTION**
 >
 > **Zeroing cannot be undone.** Do it at the start of a field or a lot, not to tidy the screen.
 

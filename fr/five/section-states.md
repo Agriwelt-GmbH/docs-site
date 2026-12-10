@@ -46,6 +46,6 @@ Les deux commutateurs sont des éléments du menu contextuel du capteur — main
 - **« Disable control »** (désactiver la surveillance) / **« Enable control »** (activer la surveillance), au niveau Operator. Voir [Mettre un capteur sous ou hors surveillance](sensor-in-and-out-of-control.md).
 - **« Product application »** (application du produit), au niveau Agronomist. Voir [Niveaux d'accès](access-levels.md).
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Une colonne blanche avec ! paraît tranquille, mais elle est aveugle.** Quoi qu'il arrive dans ce rang — tube bouché, capteur cassé — le panneau ne signale rien.

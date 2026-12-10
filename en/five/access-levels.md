@@ -26,7 +26,7 @@ The level is changed in one place only: **“Settings”** → **“User”**. G
 
 Ask your dealer or the service support for the PIN.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **At “Agronomist” and “Service” no alarm windows are shown.** When seeding starts at such a level, the panel warns once in a red window — see [User is Agronomist](alarms-access-level.md). Return to **“Operator”** before you work, or switch the panel off and on.
 

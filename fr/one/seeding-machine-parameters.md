@@ -38,7 +38,7 @@ Trois modes dans chaque cas (**« Mode of fertilizers »** : mode d'engrais)�
 | **« Hybrid »** | graines par mètre | semoirs en ligne — recommandé |
 | **« Precise »** | graines par mètre, manques et doubles comptés | semoirs monograine de précision |
 
-> **IMPORTANT**
+> **ATTENTION**
 >
 > **Le passage entre « Precise » et l'un des deux autres modes exige une remise à zéro des statistiques** si un champ contient déjà du travail enregistré.
 

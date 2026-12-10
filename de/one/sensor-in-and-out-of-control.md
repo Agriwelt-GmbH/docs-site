@@ -32,7 +32,7 @@ Ein Sensor **außerhalb der Überwachung** wird nicht überwacht: Das Panel lös
 
 Gehen Sie ebenso vor und wählen Sie **„Überwachung ein“**. Das Panel fragt **„Überwachung wirklich einschalten?“**; bestätigen Sie mit **„Ja“**. Ein Kornsensor, der wieder in die Überwachung genommen wurde, zeigt einige Sekunden lang ein gelbes **?**, während er seine Einstellungen erhält.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Ein ausgeschalteter Sensor ist blind, nicht ruhig.** Es wird nichts über ihn gemeldet, so falsch er auch läuft.
 

@@ -97,6 +97,6 @@ Une fenêtre d'alarme indique **ce qui s'est passé**, **sur quel type d'apparei
 
 **Touchez « Close » dans la fenêtre.** Cette alarme se ferme et le son s'arrête ; l'alarme suivante de la file apparaît. Rien d'autre ne ferme une fenêtre d'alarme — les touchers ailleurs sont ignorés.
 
-> **IMPORTANT**
+> **REMARQUE**
 >
 > **Fermer la fenêtre arrête le son, pas le défaut.** Les alarmes se ferment une par une, et elles ne s'affichent **qu'au niveau Operator**. Ce que signifie chaque alarme : [Fonctionnement des alarmes](how-alarms-work.md).

@@ -26,7 +26,7 @@ Das Menü **„Einstellungen“** enthält die Einstellungen des Panels selbst. 
 Das Menü **„Einstellungen“** einer Drillmaschine mit Geschwindigkeitssensor auf der Ebene **„Agronom“**.
 :::
 
-> **WICHTIG**
+> **HINWEIS**
 >
 > **Das Menü hat nicht immer dieselben Punkte.** Die Zugriffsebene, die Maschine im Profil und der Darstellungsmodus der Diagramme verändern es. Fehlt ein hier genannter Punkt, prüfen Sie zuerst diese drei, bevor Sie nach einer Störung suchen.
 

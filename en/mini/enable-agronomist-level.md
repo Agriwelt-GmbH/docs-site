@@ -38,7 +38,7 @@ You need the PIN of this panel for that level. It is different for every panel; 
 
 If the PIN is wrong — or is the PIN of another level than the one chosen in step 3 — the panel shows **“Invalid PIN”** for a moment and opens the PIN pad again. Type it again, or press **“BACK”** to give up; the level stays as it was.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **At “Agronomist” and “Service” no alarm windows are shown.** When you have finished, go back to **“Operator”**: repeat steps 1–3, choose **“Operator”** with **“MINUS”** and press **“MENU”** — no PIN is asked going down. Switching the panel off and on does the same.
 

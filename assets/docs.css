@@ -137,7 +137,9 @@ td img.ico{vertical-align:middle;margin-right:6px}
 .co p{margin:0 0 10px}
 .co-h{font-weight:var(--weight-semibold);font-size:var(--text-body);line-height:1.3;color:var(--text-primary);margin-bottom:4px;text-transform:lowercase}
 .co-h::first-letter{text-transform:uppercase}
-.co-note,.co-important,.co-see{--c:var(--accent-blue)}
+/* blue is for what stops the system working; a note or a pointer is neutral */
+.co-important{--c:var(--accent-blue)}
+.co-note,.co-see{--c:var(--text-tertiary)}
 .co-tip{--c:var(--status-ok)}
 .co-warning,.co-caution{--c:var(--status-warning)}
 .co-danger{--c:var(--status-alarm)}

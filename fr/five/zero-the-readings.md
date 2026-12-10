@@ -28,6 +28,6 @@ Pour revenir ensuite à l'écran d'accueil, continuez à glisser vers la gauche 
 
 **Seuls les compteurs de l'écran Table sont remis à zéro.** Les [statistiques de la parcelle](statistics-screen.md) ne sont pas touchées ; elles s'effacent avec **« Zero statistics »** (remettre les statistiques à zéro) dans le menu de l'écran Statistics.
 
-> **IMPORTANT**
+> **ATTENTION**
 >
 > **Une remise à zéro ne peut pas être annulée.** Faites-la quand vous commencez quelque chose de nouveau, pas pour ranger l'écran.

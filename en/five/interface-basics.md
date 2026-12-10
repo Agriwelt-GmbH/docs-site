@@ -97,6 +97,6 @@ An alarm window says **what happened**, **on what kind of device**, and **which 
 
 **Touch “Close” in the window.** This alarm closes and the sound stops; the next alarm in the queue appears. Nothing else closes an alarm window — touches elsewhere are ignored.
 
-> **IMPORTANT**
+> **NOTE**
 >
 > **Closing the window stops the sound, not the fault.** Alarms are closed one at a time, and they are shown **only at the Operator level**. What each alarm means: [How alarms work](how-alarms-work.md).

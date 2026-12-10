@@ -40,7 +40,7 @@ Die Sollmenge stellen Sie auf dem Startbildschirm ein, nicht hier – [Sollmenge
 
 ## Was eine Änderung mit der Statistik macht {#what-a-change-does-to-the-statistics}
 
-> **WICHTIG**
+> **VORSICHT**
 >
 > **Eine neue Breite oder ein Moduswechsel von oder nach „Einzelkorn“ löscht die Statistik aller Felder.** Enthält ein Feld Daten, fragt das Panel zuvor nach – bei der Breite mit **„Statistik muss gelöscht werden!“** und **„PLUS“** für **„Ja“**, beim Modus mit einer Meldung, dass die Statistik gelöscht werden muss, mit **„MENU“** zum Löschen und **„BACK“** zum Abbrechen. **„Nein“** oder **„BACK“** behält den alten Wert. Notieren Sie die Zahlen, die Sie brauchen, bevor Sie etwas ändern.
 

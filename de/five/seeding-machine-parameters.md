@@ -42,7 +42,7 @@ Enthält die Statistik schon Arbeit, verlangt das Panel zuerst, sie zu löschen 
 
 Der Dünger lässt sich nur auf **„Precise“** stellen, solange die Aussaat **„Precise“** ist. An einer Maschine mit zwei Gruppen von Kornsensoren heißen die beiden Punkte **„Mode of seeding gr.A“** und **„Mode of seeding gr.B“** (Modus der Aussaat Gruppe A und B); Gruppe B kann nur **„Precise“** sein, solange Gruppe A es ist. Stellen Sie also Gruppe B auf **„Flow“** oder **„Hybrid“**, bevor Sie Gruppe A aus **„Precise“** nehmen.
 
-> **WICHTIG**
+> **VORSICHT**
 >
 > **Das Umschalten zwischen „Precise“ und den beiden anderen Modi verlangt das Zurücksetzen der Statistik**, wenn auf irgendeinem Schlag Arbeit gespeichert ist. Das Panel fragt zuerst; **„No“** (Nein) behält den alten Modus.
 

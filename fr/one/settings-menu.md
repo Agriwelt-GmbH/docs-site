@@ -26,7 +26,7 @@ Le menu **« Settings »** (réglages) contient les réglages du boîtier lui-
 Le menu **« Settings »** d'un semoir équipé d'un capteur de vitesse, au niveau **« Agronomist »**.
 :::
 
-> **IMPORTANT**
+> **REMARQUE**
 >
 > **Le menu n'a pas toujours les mêmes rubriques.** Le niveau d'accès, la machine déclarée dans le profil et le mode d'affichage des diagrammes le modifient. Si une rubrique citée ici manque, vérifiez ces trois points avant de chercher une panne.
 

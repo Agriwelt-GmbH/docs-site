@@ -27,7 +27,7 @@ Presque tous les indicateurs suivent la même règle. Apprenez-la une fois et vo
 | Icône alternant avec un **?** rouge | Un appareil d'un mauvais type répond à sa place. La valeur s'affiche **????**. |
 | ![](figures/icons/work-blocked.png){height=32px} Icône **jaune** | Pas un défaut. Un état que vous avez choisi ou qui demande votre attention : machine relevée, traceurs relevés, contact coupé, application verrouillée à la main. |
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Un indicateur désactivé n'est pas un indicateur silencieux — c'est un indicateur aveugle.** Blanc avec **!!!!** signifie que le panneau ne surveille pas du tout cet appareil. Rien ne sera signalé à son sujet, quelle que soit la gravité de la panne.
 
@@ -113,7 +113,7 @@ Les capteurs du moteur qui entraîne la turbine.
 | Niveau de carburant | Normal | **Rouge :** il reste peu de carburant dans le réservoir. |
 | Filtre à air | Normal | **Rouge :** le filtre à air est colmaté ; nettoyez-le ou remplacez-le. |
 
-> **IMPORTANT**
+> **REMARQUE**
 >
 > **La pression d'huile et la charge de la batterie ne sont surveillées que contact mis.** Contact coupé, leurs défauts ne sont pas signalés. Voir [Alarmes du tracteur et du moteur](alarms-tractor.md).
 

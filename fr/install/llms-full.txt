@@ -1,4 +1,4 @@
-# Montage sur le semoir — Firmware 
+# Montage du système sur le semoir — Firmware 
 
 # Avant de commencer
 
@@ -116,9 +116,11 @@ L’ordre compte : **flèches d’abord, enfoncer ensuite, écrou en dernier.*
 
 ![Vu de derrière : les deux câbles d’un capteur se croisent au-dessus du tuyau, et chaque raccord repose en haut de l’arc entre deux tuyaux.](figures/sensor-tails-crossed)
 
-Les deux câbles d’un capteur sortent côte à côte. **Ne raccordez pas un câble au voisin de son propre côté.** Faites-le passer derrière le tuyau, vers le voisin de l’autre côté. Les deux câbles d’un capteur se croisent alors juste au-dessus de lui.
+Les deux câbles d’un capteur sortent côte à côte. Là où les tuyaux sont espacés, **ne raccordez pas un câble au voisin de son propre côté.** Faites-le passer derrière le tuyau, vers le voisin de l’autre côté. Les deux câbles d’un capteur se croisent alors juste au-dessus de lui.
 
 Ainsi le câble, rigide, forme un arc court d’un tuyau à l’autre, et le raccord repose **en haut de l’arc**. L’eau s’écoule des deux côtés en s’éloignant du raccord, et rien ne pend.
+
+Là où les tuyaux sont serrés, il n’y a pas la place de croiser les câbles. Menez alors chaque câble droit vers le haut jusqu’à son voisin, de sorte que la ligne forme des vagues régulières au-dessus des capteurs. Là où c’est possible, soutenez ces vagues avec un **collier en plastique**, pour qu’elles ne pendent pas.
 
 ## Contrôlez chaque raccord
 

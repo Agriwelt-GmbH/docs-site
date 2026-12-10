@@ -1,6 +1,6 @@
 ---
 title: Avant de commencer
-product: Montage sur le semoir
+product: Montage du système sur le semoir
 language: fr
 firmware: 
 url: https://docs.agriwelt.com/fr/install/before-you-start.html

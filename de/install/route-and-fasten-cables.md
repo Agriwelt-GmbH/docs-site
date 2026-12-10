@@ -1,6 +1,6 @@
 ---
 title: Die Kabel verlegen und befestigen
-product: Montage an der Sämaschine
+product: Montage des Systems an der Sämaschine
 language: de
 firmware: 
 url: https://docs.agriwelt.com/de/install/route-and-fasten-cables.html

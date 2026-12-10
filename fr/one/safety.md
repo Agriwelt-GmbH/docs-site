@@ -24,7 +24,7 @@ Le panneau n'est pas qu'un afficheur. Les moteurs électriques des doseurs, la p
 
 **Avant de vous approcher de la machine,** arrêtez le tracteur, coupez le contact et emportez la clé. Ne vous fiez pas à ce qu'affiche le panneau : un appareil dont la surveillance a été désactivée ne signale rien de son état.
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Au-dessus du niveau d'accès Operator, le panneau n'affiche aucun message d'alarme.** Un tube bouché, une trémie vide ou une section défaillante ne sont pas signalés. Revenez au niveau **Operator** avant de travailler, ou éteignez puis rallumez le panneau. Voir [Niveaux d'accès](access-levels.md).
 

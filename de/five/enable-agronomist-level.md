@@ -36,7 +36,7 @@ Sie brauchen die PIN der gewünschten Ebene. Eine PIN öffnet nur ihre eigene Eb
 
 Eine falsche PIN zeigt **„Invalid PIN“** (Ungültige PIN) in einem roten Fenster, und das Zahlenfeld öffnet sich erneut. Zum Abbrechen tippen Sie neben das Zahlenfeld; die Ebene bleibt, wie sie war.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Auf den Ebenen „Agronomist“ und „Service“ werden keine Alarmfenster angezeigt.** Kehren Sie danach auf **„Operator“** zurück: Wiederholen Sie die Schritte 1–3, wischen Sie nach links auf **„Operator“** und tippen Sie noch einmal auf **„User“** — nach unten wird keine PIN verlangt. Aus- und Wiedereinschalten des Panels bewirkt dasselbe.
 

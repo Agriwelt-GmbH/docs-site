@@ -24,7 +24,7 @@ Das Panel ist nicht nur eine Anzeige. Die Elektromotoren der Dosierer, die Flüs
 
 **Bevor Sie sich dem Gerät nähern,** halten Sie die Maschine an, schalten Sie die Zündung des Traktors aus und nehmen Sie den Schlüssel mit. Verlassen Sie sich nicht auf die Anzeige des Panels: Ein Gerät, dessen Überwachung ausgeschaltet wurde, meldet nichts über seinen Zustand.
 
-> **WICHTIG**
+> **WARNUNG**
 >
 > **Oberhalb der Zugriffsebene „Fahrer“ zeigt das Panel keine Alarmmeldungen an.** Ein verstopftes Saatrohr, ein leerer Behälter oder eine ausgefallene Sektion werden nicht gemeldet. Stellen Sie die Zugriffsebene vor der Arbeit auf **„Fahrer“** zurück oder schalten Sie das Panel aus und wieder ein. Siehe [Zugriffsebenen](access-levels.md).
 

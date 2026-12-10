@@ -32,7 +32,7 @@ A sensor **out of control** is not watched: the panel raises no alarm about it, 
 
 Do the same and choose **“Enable control”**. The panel asks **“Are you sure that you want enable control?”**; confirm with **“Yes”**. A seed sensor taken back into control shows a yellow **?** for a few seconds while it receives its settings.
 
-> **IMPORTANT**
+> **WARNING**
 >
 > **A switched-off sensor is blind, not quiet.** Nothing about it is reported, however wrong it goes.
 

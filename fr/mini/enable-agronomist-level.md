@@ -38,7 +38,7 @@ Il vous faut le code PIN de ce boîtier pour ce niveau. Il diffère d'un boîtie
 
 Si le code PIN est faux — ou s'il correspond à un autre niveau que celui choisi à l'étape 3 — le boîtier affiche un instant **« Invalid PIN »** (code PIN incorrect) et rouvre le clavier. Saisissez-le de nouveau, ou appuyez sur **« BACK »** pour abandonner ; le niveau reste inchangé.
 
-> **IMPORTANT**
+> **AVERTISSEMENT**
 >
 > **Aux niveaux « Agronomist » et « Service », aucune fenêtre d'alarme n'est affichée.** Une fois terminé, revenez au niveau **« Operator »** : répétez les étapes 1 à 3, choisissez **« Operator »** avec **« MINUS »** et appuyez sur **« MENU »** — aucun code PIN n'est demandé en descendant. Éteindre puis rallumer le boîtier produit le même effet.
 

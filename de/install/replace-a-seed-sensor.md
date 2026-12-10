@@ -1,6 +1,6 @@
 ---
 title: Einen Kornsensor ersetzen
-product: Montage an der Sämaschine
+product: Montage des Systems an der Sämaschine
 language: de
 firmware: 
 url: https://docs.agriwelt.com/de/install/replace-a-seed-sensor.html

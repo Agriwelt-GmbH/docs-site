@@ -28,7 +28,7 @@ Ein **langes Wischen nach links** — ein Finger, über mehr als ein Drittel des
 
 Ohne Motoren und Fahrgassen-Aktuatoren im Profil gibt es keinen Motorenbildschirm, und die Statistik führt direkt zurück zum Startbildschirm.
 
-> **WICHTIG**
+> **HINWEIS**
 >
 > **Tabelle und Statistik haben keinen Weg zurück.** Ein Wischen nach rechts bewirkt dort nichts, ein Dreifingertippen ebenso wenig. Um zum Startbildschirm zurückzukehren, wischen Sie weiter nach links: von der Tabelle über die Statistik (und die Motoren) zum Startbildschirm.
 
