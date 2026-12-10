@@ -20,7 +20,7 @@ Every sensor of a kit already has its row number. It is printed on the **small n
 
 ![The label of a seed sensor with the small sticker that carries its row number.](figures/sensor-label-number)
 
-Lay the sensors out along the machine in the order of their numbers before you fit the first one.
+Rows are counted **from left to right, seen in the direction of travel**: sensor 1 goes on the first row on the left. Lay the sensors out along the machine in the order of their numbers before you fit the first one.
 
 ## Fit the sensor
 

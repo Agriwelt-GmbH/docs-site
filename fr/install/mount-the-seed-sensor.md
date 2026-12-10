@@ -20,7 +20,7 @@ Chaque capteur d’un kit a déjà son numéro de rang. Il est imprimé sur la *
 
 ![L’étiquette d’un capteur de graines avec la petite pastille qui porte son numéro de rang.](figures/sensor-label-number)
 
-Avant de poser le premier, alignez les capteurs le long de la machine dans l’ordre de leurs numéros.
+Les rangs se comptent **de gauche à droite, vu dans le sens d’avancement** : le capteur 1 va sur le premier rang à gauche. Avant de poser le premier, alignez les capteurs le long de la machine dans l’ordre de leurs numéros.
 
 ## Poser le capteur
 

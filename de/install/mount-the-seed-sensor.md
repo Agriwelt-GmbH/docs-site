@@ -20,7 +20,7 @@ Jeder Sensor eines Satzes hat seine Reihennummer schon. Sie steht auf dem **klei
 
 ![Das Etikett eines Kornsensors mit dem kleinen Aufkleber, der seine Reihennummer trägt.](figures/sensor-label-number)
 
-Legen Sie die Sensoren in der Reihenfolge ihrer Nummern an der Maschine aus, bevor Sie den ersten montieren.
+Die Reihen werden **von links nach rechts gezählt, in Fahrtrichtung gesehen**: Sensor 1 kommt an die erste Reihe links. Legen Sie die Sensoren in der Reihenfolge ihrer Nummern an der Maschine aus, bevor Sie den ersten montieren.
 
 ## Den Sensor montieren
 
